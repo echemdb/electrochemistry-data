@@ -132,6 +132,14 @@ fix-identifiers-dry-run = 'python -c "from echemdb_ecdata.fix import fix_identif
 # Rename identifiers (directories and files) after a bib key change
 # Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
 rename-identifiers = "bash util/rename_identifiers.sh"
+# Publication text and context packs (PDFs are not in the repository, see util/pull.sh)
+# Write a .txt file with page markers next to every PDF in literature/ (skips up-to-date files)
+extract-pdf-text = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts()"'
+extract-pdf-text-force = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts(force=True)"'
+# Captions, experimental section and figure page images of one entry, written to build/context/<entry>/
+# Usage: pixi run -e dev context-pack literature/svgdigitizer/<paper>  (or just <paper>)
+context-pack = { args = [ { "arg" = "folder" } ], cmd = "python -c \"from echemdb_ecdata.pdftext import build_context_pack; print(build_context_pack('{{ folder }}').as_posix())\"" }
+context-pack-all = 'python -c "from echemdb_ecdata.pdftext import build_context_packs; build_context_packs()"'
 # Migrate literature metadata YAML files across breaking metadata-schema
 # releases using the migration engine from the metadata-schema repository
 # (mdstools). Requires the dev environment: pixi run -e dev migrate-metadata

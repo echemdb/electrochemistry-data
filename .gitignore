@@ -11,8 +11,9 @@ test/generated/source_data/***.json
 # mac
 **/.DS_Store
 
-# PDF
+# PDF and the text extracted from it (pixi run extract-pdf-text)
 *.pdf
+literature/**/*.txt
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

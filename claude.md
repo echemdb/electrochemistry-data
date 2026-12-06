@@ -184,6 +184,19 @@ Validation commands:
 - Schema validation requires the dev environment (`mdstools` needs Python >= 3.11);
   keep the `mdstools` git tag in `pyproject.toml` in sync with `SCHEMA_VERSION`
 
+### Publication Text and Context Packs
+
+PDFs are not in the repository (`util/pull.sh`). Search the extracted text instead of reading whole PDFs.
+
+```bash
+# Write <pdf>.txt with "=== page N ===" markers next to every PDF (skips up-to-date files)
+pixi run -e dev extract-pdf-text
+# Figure captions, experimental section and figure page PNGs of one entry -> build/context/<entry>/
+# (contains no metadata from the entry's YAML/SVG, so it can be used for blind extraction)
+pixi run -e dev context-pack <paper>
+pixi run -e dev context-pack-all
+```
+
 ### Fix Utilities
 
 ```bash

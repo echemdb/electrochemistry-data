@@ -54,6 +54,8 @@ import yaml
 from pybtex.database import BibliographyData, parse_file
 from svgdigitizer.pdf import Pdf
 
+from echemdb_ecdata.pdftext import extract_pdf_text, load_entry_pages
+
 logger = logging.getLogger("echemdb_ecdata.review")
 
 
@@ -167,30 +169,6 @@ def _build_pdf_urls(landing_url):
     return urls
 
 
-def extract_pdf_text(pdf_path):
-    r"""
-    Extract all text from a PDF file.
-
-    Parameters
-    ----------
-    pdf_path : str or Path
-        Path to the PDF file.
-
-    Returns
-    -------
-    dict
-        Dictionary mapping page number (0-indexed) to extracted text.
-    """
-    import pymupdf  # pylint: disable=import-outside-toplevel
-
-    doc = pymupdf.open(str(pdf_path))
-    pages = {}
-    for i in range(doc.page_count):
-        pages[i] = doc.get_page_text(i)
-    doc.close()
-    return pages
-
-
 def _load_yaml(yaml_path):
     """Load a YAML file and return its contents."""
     with open(yaml_path, "r", encoding="utf-8") as f:
@@ -239,7 +217,9 @@ def review_entry(entry_dir, pdf_text=None):
     entry_dir : str or Path
         Path to the entry directory (e.g., ``literature/svgdigitizer/hirai_2000_in_702``).
     pdf_text : dict or None
-        Pre-extracted PDF text (page_num -> text). If None, will attempt to download.
+        Pre-extracted PDF text (page label -> text). If None, the local PDFs or
+        ``.txt`` files of the entry are used (main text and SI), otherwise the PDF
+        is downloaded via its DOI.
 
     Returns
     -------
@@ -288,12 +268,15 @@ def review_entry(entry_dir, pdf_text=None):
 
     # ── 5. PDF cross-validation ─────────────────────────────────────
     if pdf_text is None:
-        # Check for a local PDF in the entry directory first
-        local_pdfs = sorted(entry_dir.glob("*.pdf"))
-        if local_pdfs:
-            pdf_path = str(local_pdfs[0])
-            logger.info("Using local PDF: %s", pdf_path)
-            pdf_text = extract_pdf_text(pdf_path)
+        # Use all local publications (main text and SI), preferring their .txt files
+        sources = load_entry_pages(entry_dir)
+        if sources:
+            logger.info("Using local publications: %s", ", ".join(sources))
+            pdf_text = {
+                f"{stem} p. {page}": text
+                for stem, pages in sources.items()
+                for page, text in pages.items()
+            }
         else:
             doi_url = yaml_data.get("source", {}).get("url", "")
             doi_match = re.search(r"10\.\d{4,9}/[^\s]+", doi_url)
