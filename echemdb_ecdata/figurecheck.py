@@ -209,7 +209,7 @@ def _ticks(axis):
     return [float(tick.replace(",", ".")) for tick in axis["ticks"]]
 
 
-def _tick_range(axis):
+def tick_range(axis):
     """The range of a figure axis, extended by :data:`TICK_MARGIN` tick spacings."""
     ticks = sorted(_ticks(axis))
     step = min(b - a for a, b in zip(ticks, ticks[1:])) if len(ticks) > 1 else 0
@@ -267,7 +267,7 @@ def check_axis(curated, axis, values=None):
 
 def _check_values(curated, values, factor, axis):
     """Whether values (converted with ``factor``) lie within the ticks of an axis."""
-    low, high = _tick_range(axis)
+    low, high = tick_range(axis)
     ticks = _ticks(axis)
     shown = ", ".join(f"{value:g}" for value in values)
     unit = parse_title(axis["title"] or "")["unit"] or "no unit"
@@ -363,15 +363,15 @@ def find_panels(labels, panel, curve):
     return panels, "all panels"
 
 
-def _split_unit(text):
+def split_unit(text):
     r"""
     Split the unit of an SVG axis point into unit and reference.
 
     EXAMPLES::
 
-        >>> _split_unit("V vs. Zn/Zn2+")
+        >>> split_unit("V vs. Zn/Zn2+")
         ('V', 'Zn/Zn2+')
-        >>> _split_unit("mA / cm2")
+        >>> split_unit("mA / cm2")
         ('mA / cm2', None)
 
     """
@@ -384,23 +384,25 @@ def _split_unit(text):
 def svg_axes(svg_path):
     r"""
     Return the x and y axis of an SVG as dicts with ``name``, ``unit``,
-    ``reference`` and ``values`` (the values of its axis points).
+    ``reference``, ``values`` (the values of its axis points) and ``points``
+    (``(label, value, unit)`` of every axis point, such as ``("E1", 0.0, "V vs RHE")``).
     """
     with open(svg_path, encoding="utf-8") as svg:
         plot = SVGPlot(SVG(svg))
     axes = {}
     for kind, name in (("x", plot.xlabel), ("y", plot.ylabel)):
         points = [
-            (value, unit)
+            (label, value, unit)
             for label, (_, value, unit) in plot.marked_points.items()
             if re.fullmatch(re.escape(name) + r"\d*", label)
         ]
-        unit, reference = _split_unit(points[0][1] if points else "")
+        unit, reference = split_unit(points[0][2] if points else "")
         axes[kind] = {
             "name": name,
             "unit": unit,
             "reference": reference,
-            "values": [value for value, _ in points],
+            "values": [value for _, value, _ in points],
+            "points": points,
         }
     return axes
 
@@ -457,7 +459,7 @@ def csv_columns(yaml_path):
     return columns
 
 
-def _electrode_area(yaml_path):
+def electrode_area(yaml_path):
     """
     The geometric area of the working electrode as astropy quantity and where it
     comes from (``geometricElectrolyteContactArea`` or the disk of ``shape.diameter``),
@@ -516,6 +518,41 @@ def check_headers(columns):
     return findings
 
 
+def implied_area(columns):
+    r"""
+    The electrode area implied by a current and a current density column (median
+    of I / j, in cm2), or ``None`` if the CSV lacks one of them.
+
+    EXAMPLES::
+
+        >>> columns = [{"name": "I", "unit": "mA", "values": [0.1, 0.2]},
+        ...     {"name": "j", "unit": "mA / cm2", "values": [1.0, 2.0]}]
+        >>> implied_area(columns)
+        <Quantity 0.1 cm2>
+
+    """
+    kinds = {}
+    for column in columns:
+        unit = _unit(column["unit"])
+        if unit is not None and column["values"]:
+            kinds.setdefault(str(unit.physical_type), column)
+    current = kinds.get("electrical current")
+    density = kinds.get("electrical current density")
+    if not current or not density:
+        return None
+    ratios = sorted(
+        i / j
+        for i, j in zip(current["values"], density["values"])
+        if abs(j) > 1e-3 * max(abs(v) for v in density["values"])
+    )
+    if not ratios:
+        return None
+    median = ratios[len(ratios) // 2]
+    return (median * u.Unit(current["unit"]) / u.Unit(density["unit"])).to(
+        u.Unit("cm2")
+    )
+
+
 def check_area(columns, area, source="the YAML area"):
     r"""
     Compare the area implied by a current and a current density column with the YAML.
@@ -530,25 +567,9 @@ def check_area(columns, area, source="the YAML area"):
         'error'
 
     """
-    kinds = {}
-    for column in columns:
-        unit = _unit(column["unit"])
-        if unit is not None and column["values"]:
-            kinds.setdefault(str(unit.physical_type), column)
-    current = kinds.get("electrical current")
-    density = kinds.get("electrical current density")
-    if not current or not density or area is None:
+    implied = implied_area(columns)
+    if implied is None or area is None:
         return []
-    ratios = sorted(
-        i / j
-        for i, j in zip(current["values"], density["values"])
-        if abs(j) > 1e-3 * max(abs(v) for v in density["values"])
-    )
-    if not ratios:
-        return []
-    implied = (
-        ratios[len(ratios) // 2] * u.Unit(current["unit"]) / u.Unit(density["unit"])
-    )
     implied = implied.to(area.unit)
     diameter = (2 * (implied / math.pi) ** 0.5).to(u.Unit("mm"))
     message = (
@@ -599,7 +620,8 @@ def check_curve(yaml_path, labels, panel_code, curve):
     Check one curve against the axis labels of its figure (``labels`` may be
     ``None`` for a source data curve, then only the CSV checks run).
 
-    Returns a dict with ``how`` (how the panel was found), ``panel`` and
+    Returns a dict with ``how`` (how the panel was found), ``panel`` (its
+    letter), ``axes`` (its ``x`` and ``y`` axis, ``None`` without labels) and
     ``findings`` (a list of ``(status, message)``).
     """
     yaml_path = Path(yaml_path)
@@ -610,12 +632,13 @@ def check_curve(yaml_path, labels, panel_code, curve):
     else:
         columns = csv_columns(yaml_path)
         findings = check_headers(columns) + check_area(
-            columns, *_electrode_area(yaml_path)
+            columns, *electrode_area(yaml_path)
         )
         if labels is None:
             return {
                 "how": "no axis labels in the PDF",
                 "panel": None,
+                "axes": None,
                 "findings": findings,
             }
         candidates, how = find_panels(labels, panel_code, curve)
@@ -623,7 +646,12 @@ def check_curve(yaml_path, labels, panel_code, curve):
         findings += more
     if len(candidates) > 1:
         how += f" ({len(candidates)} candidates, best: panel {panel['panel'] or '?'})"
-    return {"how": how, "panel": panel["panel"], "findings": findings}
+    return {
+        "how": how,
+        "panel": panel["panel"],
+        "axes": {"x": panel.get("x"), "y": panel.get("y")},
+        "findings": findings,
+    }
 
 
 def figure_labels(entry_dir, sources, figure):
