@@ -197,6 +197,9 @@ pixi run -e dev extract-pdf-text
 # (contains no metadata from the entry's YAML/SVG, so it can be used for blind extraction)
 pixi run -e dev context-pack <paper>
 pixi run -e dev context-pack-all
+# Compare units, references and values of the curves with the axis labels in the PDF text
+# layer (vector figures), and CSV headers / I/j area of source data -> build/figure-check/report.md
+pixi run -e dev check-figure-labels
 ```
 
 ### Fix Utilities

@@ -414,12 +414,14 @@ def _panels(axes):
     return panels
 
 
+def _panel_box(panel):
+    """The rectangle spanned by the tick values of a panel."""
+    return (panel["x"] or panel["y"])["bbox"] | (panel["y"] or panel["x"])["bbox"]
+
+
 def _name_panels(panels, letters):
     """Set the letter of every panel; return the letters that were not used."""
-    boxes = [
-        (panel["x"] or panel["y"])["bbox"] | (panel["y"] or panel["x"])["bbox"]
-        for panel in panels
-    ]
+    boxes = [_panel_box(panel) for panel in panels]
     names = _match(
         letters,
         boxes,
@@ -452,8 +454,9 @@ def axis_labels(page, rect):
     The result is a dict with ``panels``, a list of dicts with ``panel`` (the
     panel letter or ``None``), ``x`` and ``y`` (each ``None`` or a dict with
     ``title``, ``shared`` and ``ticks``; a ``shared`` title is taken from a
-    parallel axis of a stacked panel), and ``other``, the remaining text
-    (legends, annotations).
+    parallel axis of a stacked panel) and ``box`` (the rectangle spanned by its
+    tick values), and ``other``, the remaining text (legends, annotations) as
+    dicts with ``text`` and ``box``.
     """
     labels = text_labels(page, rect)
     axes = _axes(
@@ -480,13 +483,18 @@ def axis_labels(page, rect):
             "panel": panel["panel"],
             "x": _axis_dict(panel["x"]),
             "y": _axis_dict(panel["y"]),
+            "box": tuple(_panel_box(panel)),
         }
         for panel in panels
     ]
     result.sort(
         key=lambda panel: (panel["panel"] is None, (panel["panel"] or "").lower())
     )
-    other = [label["text"] for label in texts if any(label is r for r in rest)]
+    other = [
+        {"text": label["text"], "box": tuple(label["bbox"])}
+        for label in texts
+        if any(label is r for r in rest)
+    ]
     return {"panels": result, "other": other}
 
 
@@ -524,7 +532,7 @@ def format_axis_labels(labels):
     EXAMPLES::
 
         >>> format_axis_labels({"panels": [{"panel": "a", "x": {"title": "E / V",
-        ...     "ticks": ["0", "1"]}, "y": None}], "other": ["0.1 M HClO_4"]})
+        ...     "ticks": ["0", "1"]}, "y": None}], "other": [{"text": "0.1 M HClO_4"}]})
         ['- panel a: x `E / V`, ticks 0, 1; y -', '- other text: `0.1 M HClO_4`']
         >>> format_axis_labels({"panels": [], "other": []})
         ['None (no text in the figure, a raster image or labels drawn as shapes).']
@@ -541,6 +549,7 @@ def format_axis_labels(labels):
     ]
     if labels["other"]:
         lines.append(
-            "- other text: " + ", ".join(f"`{text}`" for text in labels["other"])
+            "- other text: "
+            + ", ".join(f"`{other['text']}`" for other in labels["other"])
         )
     return lines

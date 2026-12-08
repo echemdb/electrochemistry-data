@@ -140,6 +140,9 @@ extract-pdf-text-force = 'python -c "from echemdb_ecdata.pdftext import extract_
 # Usage: pixi run -e dev context-pack literature/svgdigitizer/<paper>  (or just <paper>)
 context-pack = { args = [ { "arg" = "folder" } ], cmd = "python -c \"from echemdb_ecdata.pdftext import build_context_pack; print(build_context_pack('{{ folder }}').as_posix())\"" }
 context-pack-all = 'python -c "from echemdb_ecdata.pdftext import build_context_packs; build_context_packs()"'
+# Compare units, references and values of the curated curves with the axis labels in the
+# PDF text layer, and the CSV headers and areas of source data -> build/figure-check/report.md
+check-figure-labels = 'python -c "from echemdb_ecdata.figurecheck import check_figure_labels; check_figure_labels()"'
 # Migrate literature metadata YAML files across breaking metadata-schema
 # releases using the migration engine from the metadata-schema repository
 # (mdstools). Requires the dev environment: pixi run -e dev migrate-metadata
