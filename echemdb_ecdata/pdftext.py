@@ -9,7 +9,8 @@ text of every PDF is extracted once into a ``.txt`` file next to it, with one
 A *context pack* collects, for one literature entry, the passages needed to
 extract or verify the metadata of its curves: the figure captions, the experimental
 section, a crop of every figure (rendered at a resolution that keeps axis labels
-legible) and images of the pages that show the figures. It is written to
+legible), the axis labels of vector figures read from the text layer, and images
+of the pages that show the figures. It is written to
 ``build/context/<entry>/``. It deliberately contains no metadata from the entry's
 YAML or SVG files, so that values extracted from it can be compared with the
 existing metadata without being influenced by it.
@@ -54,6 +55,7 @@ from pathlib import Path
 import pymupdf
 import yaml
 
+from echemdb_ecdata.pdfaxes import format_axis_labels, read_axis_labels
 from echemdb_ecdata.pdffigures import render_figure
 
 logger = logging.getLogger("echemdb_ecdata.pdftext")
@@ -542,7 +544,11 @@ def _figure_section(entry_dir, sources, figure, outdir):
             f"(score {caption['score']}): {caption['text']}"
         )
     lines += ["", "### Figure crop", ""]
-    lines += _figure_crop(entry_dir, captions, figure, Path(outdir) / "figures")
+    crop, location = _figure_crop(entry_dir, captions, figure, Path(outdir) / "figures")
+    lines += crop
+    if location:
+        lines += ["", "### Axis labels from the text layer", ""]
+        lines += _axis_labels(*location, figure)
     lines += ["", "### Page images", ""]
     rendered = set()
     for caption in captions:
@@ -559,7 +565,10 @@ def _figure_section(entry_dir, sources, figure, outdir):
 
 
 def _figure_crop(entry_dir, captions, figure, outdir):
-    """Markdown lines linking the crop of a figure (first likely caption that works)."""
+    """
+    Markdown lines linking the crop of a figure (first likely caption that works),
+    and the ``(pdf, page)`` of the crop or ``None``.
+    """
     reasons = []
     for caption in captions:
         pdf = Path(entry_dir) / f"{caption['source']}.pdf"
@@ -570,11 +579,26 @@ def _figure_crop(entry_dir, captions, figure, outdir):
             return [
                 f"- [{image.name}](figures/{image.name}) ({caption['source']}, "
                 f"page {caption['page']}, relative to the caption: {position})"
-            ]
+            ], (pdf, caption["page"])
         reasons.append(f"page {caption['page']}: {position}")
     if not reasons:
-        return ["None (no PDF or no likely caption)."]
-    return [f"Not located ({'; '.join(reasons)}). Use the page images."]
+        return ["None (no PDF or no likely caption)."], None
+    return [f"Not located ({'; '.join(reasons)}). Use the page images."], None
+
+
+def _axis_labels(pdf, page, figure):
+    """Markdown lines with the axis labels of a figure read from the text layer."""
+    labels = read_axis_labels(pdf, page, figure)
+    if labels is None:
+        return ["None (scanned page)."]
+    lines = format_axis_labels(labels)
+    if labels["panels"] or labels["other"]:
+        lines += [
+            "",
+            "Read from the PDF text layer: `^` marks superscripts, `_` subscripts, `?` a",
+            "glyph without a Unicode mapping. Panels without a letter are marked `?`.",
+        ]
+    return lines
 
 
 def _experimental_section(sources):

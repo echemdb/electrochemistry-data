@@ -54,6 +54,9 @@ PAGE_FRACTION = 0.7
 #: Top fraction of the page holding the running head.
 HEADER_FRACTION = 0.07
 
+#: Running heads (repeated on neighbouring pages) are searched in this top fraction.
+HEAD_FRACTION = 0.15
+
 #: Largest gap (in pt) between a caption and the nearest graphic of its figure.
 MAX_CAPTION_GAP = 200
 
@@ -100,6 +103,62 @@ def _text_blocks(page):
 def _is_running_text(texts):
     """Whether the lines of a block are running text (several lines, most of them long)."""
     return len(texts) >= 3 and sum(len(text.strip()) > 40 for text in texts) >= 2
+
+
+def running_text_rects(page):
+    """Rectangles of the lines of running text on a page (paragraphs, not labels)."""
+    return [
+        rect
+        for block in _text_blocks(page)
+        if _is_running_text([text for text, _ in block])
+        for _, rect in block
+    ]
+
+
+def _top_lines(page):
+    """Text lines in the top band of a page as ``(text without digits, rect)``."""
+    band = pymupdf.Rect(page.rect)
+    band.y1 = page.rect.y0 + HEAD_FRACTION * page.rect.height
+    lines = []
+    for block in page.get_text("dict", clip=band)["blocks"]:
+        for line in block.get("lines", []):
+            key = re.sub(r"[\d\s]", "", _line_text(line))
+            if len(key) >= 4:
+                lines.append((key, pymupdf.Rect(line["bbox"])))
+    return lines
+
+
+def running_heads(page):
+    r"""
+    Rectangles of the running heads of a page: lines in the top band that repeat
+    (ignoring page numbers) at the same height on one of the two pages before or after.
+
+    EXAMPLES::
+
+        >>> doc = pymupdf.open()
+        >>> for number in range(3):
+        ...     page = doc.new_page(width=300, height=400)
+        ...     _ = page.insert_text((50, 30), f"J. Electroanal. Chem. {number + 100}", fontsize=8)
+        ...     _ = page.insert_text((50, 50), ["E / V", "j / mA", "t / s"][number], fontsize=8)
+        >>> [round(rect.y1) for rect in running_heads(doc[1])]
+        [32]
+
+    """
+    doc = page.parent
+    others = []
+    for number in range(page.number - 2, page.number + 3):
+        if number != page.number and 0 <= number < doc.page_count:
+            others += _top_lines(doc[number])
+    return [
+        rect
+        for key, rect in _top_lines(page)
+        if any(key == other and abs(rect.y0 - box.y0) <= 3 for other, box in others)
+    ]
+
+
+def header_limit(page):
+    """The lower edge of the running head zone at the top of a page."""
+    return page.rect.y0 + HEADER_FRACTION * page.rect.height
 
 
 def find_caption_rects(page):
@@ -254,7 +313,7 @@ def _assign_graphics(page, captions, running_text):
     ``(gap, position, rect)``. Graphics in the running head, backgrounds behind
     running text and graphics separated from a caption by running text are skipped.
     """
-    header = page.rect.y0 + HEADER_FRACTION * page.rect.height
+    header = header_limit(page)
     owner = {}
     for graphic in find_graphics(page):
         if graphic.y1 <= header or sum(r in graphic for r in running_text) >= 2:
@@ -287,7 +346,8 @@ def _is_label(line, text, body_size):
 
 def _label_lines(page):
     """Yield the rectangles of the text lines of a page that can be labels."""
-    header = page.rect.y0 + HEADER_FRACTION * page.rect.height
+    header = header_limit(page)
+    heads = running_heads(page)
     body_size = _body_font_size(page)
     for block in page.get_text("dict")["blocks"]:
         lines = block.get("lines", [])
@@ -296,7 +356,11 @@ def _label_lines(page):
             continue
         for line, text in zip(lines, texts):
             rect = pymupdf.Rect(line["bbox"])
-            if rect.y1 > header and _is_label(line, text, body_size):
+            if (
+                rect.y1 > header
+                and not any(rect.intersects(head) for head in heads)
+                and _is_label(line, text, body_size)
+            ):
                 yield rect
 
 
@@ -381,12 +445,7 @@ def locate_figure(page, figure):
     ours = [i for i, (fig, _) in enumerate(captions) if fig.upper() == figure.upper()]
     if not ours:
         return None, "no caption on this page"
-    running_text = [
-        rect
-        for block in _text_blocks(page)
-        if _is_running_text([text for text, _ in block])
-        for _, rect in block
-    ]
+    running_text = running_text_rects(page)
 
     if is_scanned_page(page):
         others = [rect for i, (_, rect) in enumerate(captions) if i not in ours]

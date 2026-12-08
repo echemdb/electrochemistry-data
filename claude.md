@@ -191,7 +191,8 @@ PDFs are not in the repository (`util/pull.sh`). Search the extracted text inste
 ```bash
 # Write <pdf>.txt with "=== page N ===" markers next to every PDF (skips up-to-date files)
 pixi run -e dev extract-pdf-text
-# Figure captions, experimental section, figure crops (figures/) and figure page PNGs (pages/)
+# Figure captions, experimental section, figure crops (figures/), axis labels of vector
+# figures (text layer) and figure page PNGs (pages/)
 # of one entry -> build/context/<entry>/
 # (contains no metadata from the entry's YAML/SVG, so it can be used for blind extraction)
 pixi run -e dev context-pack <paper>
