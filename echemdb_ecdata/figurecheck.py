@@ -183,7 +183,7 @@ def parse_title(title):
     text = text.replace("[", "(").replace("]", ")")
     text, reference = _take_reference(text)
     quantity, unit = _split_unit(text)
-    if unit and _unit(_clean_unit(unit)) is None:
+    if unit and as_unit(_clean_unit(unit)) is None:
         # "E/V RHE": the reference follows the unit without a separator
         head, _, last = unit.strip().rpartition(" ")
         if head and _is_reference(last):
@@ -206,13 +206,13 @@ def _is_reference(text):
     return (
         0 < len(text) <= 25
         and reference_family(text) in known
-        and _unit(_clean_unit(text)) is None
+        and as_unit(_clean_unit(text)) is None
     )
 
 
 def _electrical(text):
     """Whether a text is a unit of potential, current or current density."""
-    unit = _unit(_clean_unit(text)) if text.strip() else None
+    unit = as_unit(_clean_unit(text)) if text.strip() else None
     return unit is not None and str(unit.physical_type) in (
         "electrical potential",
         "electrical current",
@@ -259,8 +259,8 @@ def _split_unit(text):
 def _clean_unit(unit):
     """A unit of an axis title written for astropy (``µA cm^-2`` -> ``uA cm-2``)."""
     # "µ A", "µ.A.cm", "µAcm", "Amps" (spacing and dots of scanned or old figures)
-    unit = re.sub(r"([µμ])[\s.·]+(?=[A-Za-z])", r"\1", unit)
-    unit = re.sub(r"(?<=[A-Za-z])[.·]\s*(?=[A-Za-z])", " ", unit)
+    unit = re.sub(r"([µμ])[\s.·•]+(?=[A-Za-z])", r"\1", unit)
+    unit = re.sub(r"(?<=[A-Za-z])[.·•]\s*(?=[A-Za-z])", " ", unit)
     unit = re.sub(r"(?<=[AFCVW])(?=cm)", " ", unit)
     unit = re.sub(r"(?<=[µμ])Amps?\b|\bAmps?\b", "A", unit)
     unit = unit.replace("^", "").replace("µ", "u").replace("μ", "u")
@@ -268,8 +268,8 @@ def _clean_unit(unit):
     return " ".join(re.sub(r"/\s*([A-Za-z]+)-(\d+)", r"/ \1\2", unit).split())
 
 
-def _unit(text):
-    """An astropy unit, or ``None`` if ``text`` is not a unit."""
+def as_unit(text):
+    """An astropy unit, or ``None`` if ``text`` is not a unit (``uA cm-2``, ``mV``)."""
     if not text:
         return None
     try:
@@ -295,7 +295,7 @@ def compare_units(curated, other, where=("data", "figure")):
         'unknown'
 
     """
-    one, two = _unit(curated), _unit(other)
+    one, two = as_unit(curated), as_unit(other)
     both = f"{curated} in the {where[0]}, {other} in the {where[1]}"
     if one is None or two is None:
         return "unknown", f"{both} (not comparable)", None
@@ -634,10 +634,10 @@ def electrode_area(yaml_path):
         if electrode.get("function") != "working electrode":
             continue
         area = electrode.get("geometricElectrolyteContactArea") or {}
-        if "value" in area and _unit(area.get("unit")):
+        if "value" in area and as_unit(area.get("unit")):
             return area["value"] * u.Unit(area["unit"]), "the YAML area"
         diameter = (electrode.get("shape") or {}).get("diameter") or {}
-        if "value" in diameter and _unit(diameter.get("unit")):
+        if "value" in diameter and as_unit(diameter.get("unit")):
             radius = diameter["value"] * u.Unit(diameter["unit"]) / 2
             return (math.pi * radius**2).to(
                 u.Unit("cm2")
@@ -696,7 +696,7 @@ def implied_area(columns):
     """
     kinds = {}
     for column in columns:
-        unit = _unit(column["unit"])
+        unit = as_unit(column["unit"])
         if unit is not None and column["values"]:
             kinds.setdefault(str(unit.physical_type), column)
     current = kinds.get("electrical current")
@@ -751,12 +751,12 @@ def _check_source(columns, panel):
     """Findings of the CSV columns of a source data curve against one panel."""
     findings = []
     for column in columns:
-        unit = _unit(column["unit"])
+        unit = as_unit(column["unit"])
         if unit is None or not column["values"]:
             continue
         for kind in ("x", "y"):
             axis = panel.get(kind)
-            other = _unit(parse_title(axis["title"] or "")["unit"]) if axis else None
+            other = as_unit(parse_title(axis["title"] or "")["unit"]) if axis else None
             if other is not None and other.physical_type == unit.physical_type:
                 curated = {**column, "values": None}
                 findings += check_axis(curated, axis)
