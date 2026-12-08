@@ -5,6 +5,7 @@
 * Added figure crops to the context packs: every figure is located next to its caption (images, vector drawings and axis labels, or the gap next to the caption on scanned pages) and rendered at a resolution that keeps axis labels legible.
 * Added the axis labels of vector figures to the context packs: axis titles, tick values, panel letters and legend text are read from the PDF text layer, with super- and subscripts marked.
 * Added `pixi run check-figure-labels`, which compares the units, reference electrodes and axis values of the curated curves with the axis labels in the PDF text layer, and checks the CSV column headers and the electrode area (current divided by current density) of source data.
+* Added `echemdb_ecdata.scanrate`, which finds the scan rates printed for a figure (its caption, the caption it refers to, the sentences citing it and the experimental section), including units misread in scanned PDFs.
 
 **Changed:**
 
