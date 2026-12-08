@@ -75,7 +75,10 @@ MIN_FILL = 0.2
 #: Largest relative deviation of the area implied by I / j from the YAML area.
 AREA_TOLERANCE = 0.02
 
-REFERENCE = re.compile(r"\b(?:vs\.?|versus)\s*([A-Za-z](?:[\w|+\-^]|/\s*|\([^()]*\))*)")
+REFERENCE = re.compile(
+    r"\b(?:vs\.?|versus)\s*([A-Za-z](?:[\w|+\-^]|/\s*|\([^()]*\))*"
+    r"(?:\s+(?:ref\.|RE\b|reference electrode\b|reference\b))?)"
+)
 
 #: Reference electrodes by a characteristic part of their name, most specific first.
 REFERENCE_FAMILIES = (
@@ -99,7 +102,7 @@ REFERENCE_FAMILIES = (
 
 #: Largest ratio between the largest and the smallest step of usable tick values.
 TICK_STEP_RATIO = 1.15
-SUBSCRIPT_REFERENCE = re.compile(r"\bV_\(?([A-Za-z]+)\)?")
+SUBSCRIPT_REFERENCE = re.compile(r"\bV_(?:\(([A-Za-z]+)\)|([A-Za-z]+))")
 POSITIONS = {"tl", "tr", "bl", "br", "t", "b", "l", "r"}
 SEVERITY = {"error": 3, "warning": 2, "unknown": 1, "ok": 0}
 
@@ -153,41 +156,116 @@ def parse_title(title):
         >>> parse_title("E / V vs. Ag|AgCl|KCl(sat.)")
         {'quantity': 'E', 'unit': 'V', 'reference': 'Ag|AgCl|KCl(sat.)'}
 
+    Square brackets, a reference in brackets, after a comma or without a
+    separator, and a title that is only the unit (scanned and older figures)::
+
+        >>> parse_title("E [mV] vs SCE")
+        {'quantity': 'E', 'unit': 'mV', 'reference': 'SCE'}
+        >>> parse_title("E [V vs Ag/AgCl]")
+        {'quantity': 'E', 'unit': 'V', 'reference': 'Ag/AgCl'}
+        >>> [parse_title(t)["reference"] for t in ("E / V (SCE)", "E ( V, RHE)", "E/V RHE")]
+        ['SCE', 'RHE', 'RHE']
+        >>> [parse_title(t)["unit"] for t in ("E / V (SCE)", "E ( V, RHE)", "E/V RHE")]
+        ['V', 'V', 'V']
+        >>> parse_title("E [V_RHE]")
+        {'quantity': 'E', 'unit': 'V', 'reference': 'RHE'}
+        >>> parse_title("V / RHE")
+        {'quantity': '', 'unit': 'V', 'reference': 'RHE'}
+        >>> parse_title("V vs RHE")
+        {'quantity': '', 'unit': 'V', 'reference': 'RHE'}
+        >>> parse_title("E / V vs. Pt-quasi ref.")
+        {'quantity': 'E', 'unit': 'V', 'reference': 'Pt-quasi ref.'}
+        >>> parse_title("Current (µ Amps/cm^2)")["unit"]
+        'uA/cm2'
+
     """
-    text, reference = _origin_markup(title), None
+    text = _origin_markup(title).replace("", "µ")  # µ of the Symbol font
+    text = text.replace("[", "(").replace("]", ")")
+    text, reference = _take_reference(text)
+    quantity, unit = _split_unit(text)
+    if unit and _unit(_clean_unit(unit)) is None:
+        # "E/V RHE": the reference follows the unit without a separator
+        head, _, last = unit.strip().rpartition(" ")
+        if head and _is_reference(last):
+            unit, reference = head, reference or last
+    if unit and _is_reference(unit) and _electrical(quantity):
+        quantity, unit, reference = "", quantity, reference or unit.strip()
+    if not unit and _electrical(quantity):
+        quantity, unit = "", quantity
+    return {
+        "quantity": quantity.strip(" ,/"),
+        "unit": _clean_unit(unit) if unit else None,
+        "reference": reference,
+    }
+
+
+def _is_reference(text):
+    """Whether a short text names a known reference electrode (and is no unit)."""
+    known = set(dict(REFERENCE_FAMILIES).values())
+    text = text.strip()
+    return (
+        0 < len(text) <= 25
+        and reference_family(text) in known
+        and _unit(_clean_unit(text)) is None
+    )
+
+
+def _electrical(text):
+    """Whether a text is a unit of potential, current or current density."""
+    unit = _unit(_clean_unit(text)) if text.strip() else None
+    return unit is not None and str(unit.physical_type) in (
+        "electrical potential",
+        "electrical current",
+        "electrical current density",
+    )
+
+
+def _take_reference(text):
+    """Remove the reference electrode from an axis title: ``(text, reference)``."""
     match = SUBSCRIPT_REFERENCE.search(text)
     if match:
-        reference = match.group(1)
-        text = text[: match.start()] + "V" + text[match.end() :]
-    else:
-        match = REFERENCE.search(text)
-        if match:
-            reference = match.group(1)
-            text = text[: match.start()] + text[match.end() :]
-    quantity, unit = text, None
+        reference = match.group(1) or match.group(2)
+        return text[: match.start()] + "V" + text[match.end() :], reference
+    match = REFERENCE.search(text)
+    if match:
+        text = text[: match.start()] + text[match.end() :]
+        return re.sub(r"\(\s*\)", "", text), match.group(1)
+    for match in re.finditer(r"\(([^()]*)\)", text):
+        inner = match.group(1)
+        unit, _, last = inner.rpartition(",")
+        if unit and _is_reference(last):
+            return text.replace(inner, unit), last.strip()
+        if _is_reference(inner):
+            return text[: match.start()] + text[match.end() :], inner.strip()
+    return text, None
+
+
+def _split_unit(text):
+    """Split an axis title without reference into ``(quantity, unit)``."""
     parentheses = [
         inner for inner in re.findall(r"\(([^()]*)\)", text) if inner.strip()
     ]
     if parentheses:
-        unit = parentheses[-1]
-        quantity = text[: text.rfind("(")]
-    elif "/" in text:
+        return text[: text.rfind("(")], parentheses[-1]
+    if "/" in text:
         quantity, unit = text.split("/", 1)
-    elif "," in text:
+        return quantity, unit
+    if "," in text:
         quantity, unit = text.rsplit(",", 1)
-    if unit:
-        # "µ A", "µ.A.cm", "µAcm" (spacing and dots of scanned or old figures)
-        unit = re.sub(r"([µμ])[\s.·]+(?=[A-Za-z])", r"\1", unit)
-        unit = re.sub(r"(?<=[A-Za-z])[.·]\s*(?=[A-Za-z])", " ", unit)
-        unit = re.sub(r"(?<=[AFCVW])(?=cm)", " ", unit)
-        unit = unit.replace("^", "").replace("µ", "u").replace("μ", "u")
-        # "uA/cm-2" means uA per cm2 (a common sloppy notation)
-        unit = " ".join(re.sub(r"/\s*([A-Za-z]+)-(\d+)", r"/ \1\2", unit).split())
-    return {
-        "quantity": quantity.strip(" ,/"),
-        "unit": unit or None,
-        "reference": reference,
-    }
+        return quantity, unit
+    return text, None
+
+
+def _clean_unit(unit):
+    """A unit of an axis title written for astropy (``µA cm^-2`` -> ``uA cm-2``)."""
+    # "µ A", "µ.A.cm", "µAcm", "Amps" (spacing and dots of scanned or old figures)
+    unit = re.sub(r"([µμ])[\s.·]+(?=[A-Za-z])", r"\1", unit)
+    unit = re.sub(r"(?<=[A-Za-z])[.·]\s*(?=[A-Za-z])", " ", unit)
+    unit = re.sub(r"(?<=[AFCVW])(?=cm)", " ", unit)
+    unit = re.sub(r"(?<=[µμ])Amps?\b|\bAmps?\b", "A", unit)
+    unit = unit.replace("^", "").replace("µ", "u").replace("μ", "u")
+    # "uA/cm-2" means uA per cm2 (a common sloppy notation)
+    return " ".join(re.sub(r"/\s*([A-Za-z]+)-(\d+)", r"/ \1\2", unit).split())
 
 
 def _unit(text):
