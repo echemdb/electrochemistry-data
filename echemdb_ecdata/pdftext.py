@@ -8,7 +8,8 @@ text of every PDF is extracted once into a ``.txt`` file next to it, with one
 
 A *context pack* collects, for one literature entry, the passages needed to
 extract or verify the metadata of its curves: the figure captions, the experimental
-section, and images of the pages that show the figures. It is written to
+section, a crop of every figure (rendered at a resolution that keeps axis labels
+legible) and images of the pages that show the figures. It is written to
 ``build/context/<entry>/``. It deliberately contains no metadata from the entry's
 YAML or SVG files, so that values extracted from it can be compared with the
 existing metadata without being influenced by it.
@@ -52,6 +53,8 @@ from pathlib import Path
 
 import pymupdf
 import yaml
+
+from echemdb_ecdata.pdffigures import render_figure
 
 logger = logging.getLogger("echemdb_ecdata.pdftext")
 
@@ -538,6 +541,8 @@ def _figure_section(entry_dir, sources, figure, outdir):
             f"- {caption['source']}, page {caption['page']} "
             f"(score {caption['score']}): {caption['text']}"
         )
+    lines += ["", "### Figure crop", ""]
+    lines += _figure_crop(entry_dir, captions, figure, Path(outdir) / "figures")
     lines += ["", "### Page images", ""]
     rendered = set()
     for caption in captions:
@@ -551,6 +556,25 @@ def _figure_section(entry_dir, sources, figure, outdir):
     if not rendered:
         lines.append("None (no PDF or no likely caption).")
     return lines + [""]
+
+
+def _figure_crop(entry_dir, captions, figure, outdir):
+    """Markdown lines linking the crop of a figure (first likely caption that works)."""
+    reasons = []
+    for caption in captions:
+        pdf = Path(entry_dir) / f"{caption['source']}.pdf"
+        if caption["score"] < 2 or not pdf.exists():
+            continue
+        image, position = render_figure(pdf, caption["page"], figure, outdir)
+        if image:
+            return [
+                f"- [{image.name}](figures/{image.name}) ({caption['source']}, "
+                f"page {caption['page']}, relative to the caption: {position})"
+            ]
+        reasons.append(f"page {caption['page']}: {position}")
+    if not reasons:
+        return ["None (no PDF or no likely caption)."]
+    return [f"Not located ({'; '.join(reasons)}). Use the page images."]
 
 
 def _experimental_section(sources):
