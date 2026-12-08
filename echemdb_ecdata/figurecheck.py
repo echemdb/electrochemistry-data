@@ -76,7 +76,9 @@ MIN_FILL = 0.2
 AREA_TOLERANCE = 0.02
 
 REFERENCE = re.compile(
-    r"\b(?:vs\.?|versus)\s*([A-Za-z](?:[\w|+\-^]|/\s*|\([^()]*\))*"
+    r"\b(?:vs\.?|versus)\s*([A-Za-z](?:[\w|+\-^]|/\s*|\([^()]*\)"
+    # "Ag / Ag^+", but not "RHE / V": after a spaced slash only an element and its ion
+    r"|\s+/\s*(?=[A-Z][a-z]?[\^+A-Z(]))*"
     r"(?:\s+(?:ref\.|RE\b|reference electrode\b|reference\b))?)"
 )
 
@@ -179,6 +181,10 @@ def parse_title(title):
         'uA/cm2'
         >>> parse_title("I µA")
         {'quantity': 'I', 'unit': 'uA', 'reference': None}
+        >>> parse_title("Potential V vs Ag / Ag^+")
+        {'quantity': 'Potential', 'unit': 'V', 'reference': 'Ag / Ag^+'}
+        >>> parse_title("E vs. Hg / HgO / V")
+        {'quantity': 'E', 'unit': 'V', 'reference': 'Hg / HgO'}
 
     """
     text = _origin_markup(title).replace("", "µ")  # µ of the Symbol font
