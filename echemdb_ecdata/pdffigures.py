@@ -80,11 +80,24 @@ MIN_SCAN_GAP = 80
 CROP_PIXELS = 1600
 CROP_DPI = (150, 400)
 
+#: Characters that OCR reads instead of a digit (``Fig. I.`` for ``Fig. 1.``).
+OCR_DIGITS = {"1": "1Il|", "0": "0Oo"}
+
+#: After a figure number: a panel letter only after a real digit, and no letter
+#: after a look-alike of a digit (``Fig. In this`` is no figure 1).
+NUMBER_END = r"(?![0-9])(?:(?<=[0-9])[a-z]?|(?<=[Il|Oo])(?![A-Za-z]))"
+
+
 _ANY_CAPTION = re.compile(
-    r"^[ \t]*(?:Fig(?:ure)?s?\.?|FIG(?:URE)?S?\.?)\s*(?P<figure>S?\s*\d+)[a-z]?[ \t]*"
-    r"(?P<after>.?)",
+    r"^[ \t]*(?:Fig(?:ure)?s?\.?|FIG(?:URE)?S?\.?)\s*"
+    r"(?P<figure>S?\s*[0-9][0-9Il|Oo]*|S?\s*[Il|][0-9Il|Oo]*)"
+    + NUMBER_END
+    + r"[ \t]*(?P<after>.?)",
     re.MULTILINE,
 )
+
+#: OCR look-alikes of digits in figure numbers (see :data:`OCR_DIGITS`).
+_DIGITS = str.maketrans("Il|Oo", "11100")
 
 
 def _line_text(line):
@@ -190,7 +203,8 @@ def find_caption_rects(page):
             rect = pymupdf.Rect(block[index][1])
             for _, line_rect in block[index + 1 :]:
                 rect |= line_rect
-            found.append((re.sub(r"\s", "", match.group("figure")), rect))
+            number = re.sub(r"\s", "", match.group("figure"))
+            found.append((number.translate(_DIGITS), rect))
     return found
 
 

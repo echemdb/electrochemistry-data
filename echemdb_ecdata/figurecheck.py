@@ -177,6 +177,8 @@ def parse_title(title):
         {'quantity': 'E', 'unit': 'V', 'reference': 'Pt-quasi ref.'}
         >>> parse_title("Current (µ Amps/cm^2)")["unit"]
         'uA/cm2'
+        >>> parse_title("I µA")
+        {'quantity': 'I', 'unit': 'uA', 'reference': None}
 
     """
     text = _origin_markup(title).replace("", "µ")  # µ of the Symbol font
@@ -192,6 +194,11 @@ def parse_title(title):
         quantity, unit, reference = "", quantity, reference or unit.strip()
     if not unit and _electrical(quantity):
         quantity, unit = "", quantity
+    if not unit:
+        # "I µA": the unit follows the quantity without a separator
+        head, _, last = quantity.strip().rpartition(" ")
+        if head and _electrical(last):
+            quantity, unit = head, last
     return {
         "quantity": quantity.strip(" ,/"),
         "unit": _clean_unit(unit) if unit else None,

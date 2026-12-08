@@ -56,7 +56,7 @@ import pymupdf
 import yaml
 
 from echemdb_ecdata.pdfaxes import format_axis_labels, read_axis_labels
-from echemdb_ecdata.pdffigures import render_figure
+from echemdb_ecdata.pdffigures import NUMBER_END, OCR_DIGITS, render_figure
 
 logger = logging.getLogger("echemdb_ecdata.pdftext")
 
@@ -346,15 +346,42 @@ def figure_from_stem(stem):
     return parsed[0], parsed[1], match.group(2)
 
 
+def ocr_number(number):
+    r"""
+    Regular expression for a figure number as OCR may have read it.
+
+    EXAMPLES::
+
+        >>> import re
+        >>> [bool(re.fullmatch(ocr_number("10"), t)) for t in ("10", "lO", "I0", "1a")]
+        [True, True, True, False]
+
+    """
+    return "".join(
+        f"[{re.escape(OCR_DIGITS[d])}]" if d in OCR_DIGITS else re.escape(d)
+        for d in number
+    )
+
+
 def _caption_pattern(figure):
-    """Regular expression for a line starting a caption of ``figure`` (e.g. ``S5``)."""
-    number = re.escape(figure.lstrip("S"))
+    r"""
+    Regular expression for a line starting a caption of ``figure`` (e.g. ``S5``).
+
+    EXAMPLES::
+
+        >>> bool(_caption_pattern("1").search("Fig I Voltammograms of Cu"))
+        True
+        >>> bool(_caption_pattern("1").search("Figure In this work"))
+        False
+
+    """
     prefix = r"S\s*" if figure.startswith("S") else ""
     return re.compile(
         r"^[ \t]*(?:Fig(?:ure)?s?\.?|FIG(?:URE)?S?\.?)\s*"
         + prefix
-        + number
-        + r"(?![0-9])[a-z]?[ \t]*(?P<after>.?)",
+        + ocr_number(figure.lstrip("S"))
+        + NUMBER_END
+        + r"[ \t]*(?P<after>.?)",
         re.MULTILINE,
     )
 
