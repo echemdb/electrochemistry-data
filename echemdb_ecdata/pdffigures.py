@@ -66,6 +66,7 @@ POSITION_PENALTY = {"above": 0, "below": 30, "side": 40}
 #: Text lines this close (in pt, sides and above/below) to a figure are axis labels.
 LABEL_MARGIN = (25, 40)
 
+
 #: Text lines longer than this are never labels.
 MAX_LABEL_CHARS = 60
 
@@ -345,7 +346,11 @@ def _is_label(line, text, body_size):
 
 
 def _label_lines(page):
-    """Yield the rectangles of the text lines of a page that can be labels."""
+    """
+    Yield ``(rect, rotated)`` of the text lines of a page that can be labels.
+
+    ``rotated`` is true for lines that do not run horizontally (y axis titles).
+    """
     header = header_limit(page)
     heads = running_heads(page)
     body_size = _body_font_size(page)
@@ -361,18 +366,29 @@ def _label_lines(page):
                 and not any(rect.intersects(head) for head in heads)
                 and _is_label(line, text, body_size)
             ):
-                yield rect
+                yield rect, abs(line["dir"][1]) > 0.5
 
 
 def _add_labels(page, region, captions):
-    """Extend a figure region by the text labels next to it."""
+    """
+    Extend a figure region by the text labels next to it.
+
+    A second pass adds rotated labels (y axis titles) that are printed beyond
+    the tick labels found in the first pass.
+    """
     dx, dy = LABEL_MARGIN
-    zone = region + (-dx, -dy, dx, dy)
+    labels = [
+        (rect, rotated)
+        for rect, rotated in _label_lines(page)
+        if not any(rect.intersects(caption) for caption in captions)
+    ]
     extended = pymupdf.Rect(region)
-    for rect in _label_lines(page):
-        centre = pymupdf.Point((rect.x0 + rect.x1) / 2, (rect.y0 + rect.y1) / 2)
-        if centre in zone and not any(rect.intersects(c) for c in captions):
-            extended |= rect
+    for only_rotated in (False, True):
+        zone = extended + (-dx, -dy, dx, dy)
+        for rect, rotated in labels:
+            centre = pymupdf.Point((rect.x0 + rect.x1) / 2, (rect.y0 + rect.y1) / 2)
+            if centre in zone and (rotated or not only_rotated):
+                extended |= rect
     return extended
 
 
