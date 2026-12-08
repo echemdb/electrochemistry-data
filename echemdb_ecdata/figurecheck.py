@@ -75,7 +75,30 @@ MIN_FILL = 0.2
 #: Largest relative deviation of the area implied by I / j from the YAML area.
 AREA_TOLERANCE = 0.02
 
-REFERENCE = re.compile(r"\b(?:vs\.?|versus)\s*([A-Za-z][\w/+\-^]*)")
+REFERENCE = re.compile(r"\b(?:vs\.?|versus)\s*([A-Za-z](?:[\w|+\-^]|/\s*|\([^()]*\))*)")
+
+#: Reference electrodes by a characteristic part of their name, most specific first.
+REFERENCE_FAMILIES = (
+    ("hg2so4", "MSE"),
+    ("mse", "MSE"),
+    ("hgo", "Hg/HgO"),
+    ("agcl", "Ag/AgCl"),
+    ("sce", "SCE"),
+    ("calomel", "SCE"),
+    ("hg2cl2", "SCE"),
+    ("rhe", "RHE"),
+    ("she", "SHE"),
+    ("nhe", "SHE"),
+    ("fc", "Fc/Fc+"),
+    ("zn", "Zn/Zn2+"),
+    ("li", "Li/Li+"),
+    ("i3", "I-/I3-"),
+    ("pt", "Pt"),
+    ("ag", "Ag"),
+)
+
+#: Largest ratio between the largest and the smallest step of usable tick values.
+TICK_STEP_RATIO = 1.15
 SUBSCRIPT_REFERENCE = re.compile(r"\bV_\(?([A-Za-z]+)\)?")
 POSITIONS = {"tl", "tr", "bl", "br", "t", "b", "l", "r"}
 SEVERITY = {"error": 3, "warning": 2, "unknown": 1, "ok": 0}
@@ -125,6 +148,10 @@ def parse_title(title):
         'uA/ cm2'
         >>> parse_title("Current density")
         {'quantity': 'Current density', 'unit': None, 'reference': None}
+        >>> [parse_title(t)["unit"] for t in ("j / µ A cm^-2", "I/µ.A.cm^-2", "j/µAcm^-2")]
+        ['uA cm-2', 'uA cm-2', 'uA cm-2']
+        >>> parse_title("E / V vs. Ag|AgCl|KCl(sat.)")
+        {'quantity': 'E', 'unit': 'V', 'reference': 'Ag|AgCl|KCl(sat.)'}
 
     """
     text, reference = _origin_markup(title), None
@@ -149,6 +176,10 @@ def parse_title(title):
     elif "," in text:
         quantity, unit = text.rsplit(",", 1)
     if unit:
+        # "µ A", "µ.A.cm", "µAcm" (spacing and dots of scanned or old figures)
+        unit = re.sub(r"([µμ])[\s.·]+(?=[A-Za-z])", r"\1", unit)
+        unit = re.sub(r"(?<=[A-Za-z])[.·]\s*(?=[A-Za-z])", " ", unit)
+        unit = re.sub(r"(?<=[AFCVW])(?=cm)", " ", unit)
         unit = unit.replace("^", "").replace("µ", "u").replace("μ", "u")
         # "uA/cm-2" means uA per cm2 (a common sloppy notation)
         unit = " ".join(re.sub(r"/\s*([A-Za-z]+)-(\d+)", r"/ \1\2", unit).split())
@@ -204,6 +235,60 @@ def _norm(text):
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
+def reference_family(text):
+    r"""
+    The reference electrode a name stands for, ignoring the spelling and the
+    electrolyte of the electrode.
+
+    EXAMPLES::
+
+        >>> [reference_family(t) for t in ("Hg|Hg_2SO_4", "MSE-sat", "Ag/AgCl-3M",
+        ...     "Ag|AgCl|KCl(sat.)", "Pt-quasi ref.", "E_1/2(Fc^0/Fc^+)")]
+        ['MSE', 'MSE', 'Ag/AgCl', 'Ag/AgCl', 'Pt', 'Fc/Fc+']
+
+    """
+    compact = re.sub(r"[\s_^]", "", text.lower()).replace("|", "/")
+    for key, family in REFERENCE_FAMILIES:
+        if key in compact:
+            return family
+    return _norm(text)
+
+
+def same_reference(one, other):
+    """Whether two names stand for the same reference electrode."""
+    return reference_family(one or "") == reference_family(other or "")
+
+
+def reliable_ticks(axis):
+    r"""
+    Whether the tick values of an axis can be used to check values: at least
+    three numbers, monotonic and evenly spaced, and not marked as uncertain.
+
+    EXAMPLES::
+
+        >>> reliable_ticks({"ticks": ["-0.4", "0.0", "0.4"]})
+        True
+        >>> reliable_ticks({"ticks": ["100", "20", "20", "100"]})  # minus signs lost
+        False
+        >>> reliable_ticks({"ticks": ["0", "20", "60"]})  # a label is missing
+        False
+        >>> reliable_ticks({"ticks": ["0", "100"]})
+        False
+
+    """
+    if axis.get("uncertain"):
+        return False
+    try:
+        ticks = _ticks(axis)
+    except ValueError:
+        return False
+    steps = [b - a for a, b in zip(ticks, ticks[1:])]
+    if len(ticks) < 3 or not (all(s > 0 for s in steps) or all(s < 0 for s in steps)):
+        return False
+    sizes = [abs(s) for s in steps]
+    return max(sizes) <= TICK_STEP_RATIO * min(sizes)
+
+
 def _ticks(axis):
     """The tick values of a figure axis as floats."""
     return [float(tick.replace(",", ".")) for tick in axis["ticks"]]
@@ -227,7 +312,7 @@ def _check_reference(name, curated, title):
         ]
     if not figure:
         return [("unknown", f"{name}: reference {curated}, none in the figure title")]
-    if _norm(curated) == _norm(figure):
+    if same_reference(curated, figure):
         return [("ok", f"{name}: reference {curated}")]
     return [
         ("error", f"{name}: reference {curated} in the data, {figure} in the figure")
@@ -258,7 +343,7 @@ def check_axis(curated, axis, values=None):
     status, message, factor = compare_units(curated["unit"], title["unit"])
     findings = [(status, f"{name}: unit {message}")]
     findings += _check_reference(name, curated.get("reference"), title)
-    if values:
+    if values and reliable_ticks(axis):
         findings.append(
             _check_values(curated, values, 1.0 if factor is None else factor, axis)
         )
@@ -597,8 +682,9 @@ def _check_source(columns, panel):
             if other is not None and other.physical_type == unit.physical_type:
                 curated = {**column, "values": None}
                 findings += check_axis(curated, axis)
-                factor = float(unit.to(other))
-                findings += _check_fill(column, column["values"], factor, axis)
+                if reliable_ticks(axis):
+                    factor = float(unit.to(other))
+                    findings += _check_fill(column, column["values"], factor, axis)
                 break
     return findings
 
