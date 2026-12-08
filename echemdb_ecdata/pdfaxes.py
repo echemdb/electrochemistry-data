@@ -33,8 +33,8 @@ EXAMPLES::
     >>> for line in format_axis_labels(labels):
     ...     print(line)
     - panel ?: x `E / V vs. RHE`, ticks 0.0, 0.5, 1.0; y `j / mA cm^-2`, ticks -1, 0, 1
-    >>> labels["panels"][0]["y"]
-    {'title': 'j / mA cm^-2', 'shared': False, 'ticks': ['-1', '0', '1']}
+    >>> labels["panels"][0]["y"]["ticks"], labels["panels"][0]["y"]["positions"]
+    (['-1', '0', '1'], [197.67, 132.67, 67.67])
 
 """
 
@@ -318,11 +318,19 @@ def _axes(numbers):
 
 
 def _axis(kind, labels):
-    """An axis from its tick labels (y ticks from bottom to top)."""
+    """An axis from its tick labels (y ticks from bottom to top), with the centre of every tick
+    label along the axis (``positions``, PDF points on the page)."""
     bbox = pymupdf.Rect(labels[0]["bbox"])
     for label in labels[1:]:
         bbox |= label["bbox"]
-    return {"kind": kind, "ticks": [label["text"] for label in labels], "bbox": bbox}
+    return {
+        "kind": kind,
+        "ticks": [label["text"] for label in labels],
+        "positions": [
+            round(_centre(label, 0 if kind == "x" else 1), 2) for label in labels
+        ],
+        "bbox": bbox,
+    }
 
 
 def _distance(a, b):
@@ -444,6 +452,7 @@ def _axis_dict(axis):
         "title": axis.get("title"),
         "shared": axis.get("shared", False),
         "ticks": axis["ticks"],
+        "positions": axis["positions"],
     }
 
 
