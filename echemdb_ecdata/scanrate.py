@@ -109,6 +109,7 @@ def scan_rates(text):
         rates.append(
             {
                 "text": match.group(0),
+                "start": match.start(),
                 "numbers": numbers,
                 "prefix": match.group("prefix"),
                 "range": bool(re.search(r"\bto\b|\bbetween\b|[-–]", numbers)),
@@ -227,13 +228,159 @@ def caption_texts(sources, figure):
     return texts
 
 
-#: Where scan rates of a figure are looked for, most specific first.
-SOURCES = ("caption", "figure", "text", "experimental", "paper")
+#: A panel label in a caption: "(a)", "(B)", "a)". Not a reference to a panel of a
+#: figure ("Fig. 1(a)", "Figs. l(b)-7(b)") and not part of a word ("Pt(a)").
+_PANEL = re.compile(
+    r"(?<![\w.])\((?P<paren>[a-hA-H])\)|(?:(?<=^)|(?<=[\s;,:]))(?P<bare>[a-h])\)(?=\s)"
+)
+#: An inset without a panel label of its own ("The inset shows", not "Inset (a)").
+_INSET = re.compile(r"\b[Ii]nsets?\b(?!\s*\(?[a-hA-H]\))")
+#: Abbreviations that end with a period inside a sentence.
+_ABBREVIATION = re.compile(
+    r"\b(?:Figs?|FIGS?|vs|ref|refs|Ref|Refs|Eq|eq|Eqs|ca|al|approx|resp|No)\.$"
+)
 
 
-def figure_rates(sources, figure, figure_text=""):
+def _sentences(text):
     r"""
-    Return the scan rates found for a figure, by source: its ``caption`` (and the
+    Split a caption into sentences.
+
+    EXAMPLES::
+
+        >>> _sentences("Fig. 1. CVs vs. RHE at 0.1 V/s. (b) Detail as in Fig. 2.")
+        ['Fig. 1.', 'CVs vs. RHE at 0.1 V/s.', '(b) Detail as in Fig. 2.']
+
+    """
+    sentences = []
+    for part in re.split(r"(?<=\.)\s+(?=[A-Z(])", text):
+        if sentences and _ABBREVIATION.search(sentences[-1]):
+            sentences[-1] += " " + part
+        else:
+            sentences.append(part)
+    return sentences
+
+
+def _markers(sentence):
+    r"""
+    Return the panel labels of a sentence as ``(position, panel)``, panels in lower
+    case, ``inset`` for an inset without a label.
+
+    EXAMPLES::
+
+        >>> _markers("(a) Rh(111) and (B) Rh(100), as in Fig. 1(c); the inset shows a)")
+        [(0, 'a'), (16, 'b'), (50, 'inset')]
+
+    """
+    found = [
+        (m.start(), (m.group("paren") or m.group("bare")).lower())
+        for m in _PANEL.finditer(sentence)
+        if not re.search(r"Figs?\.?\s*\S{0,3}\s*$", sentence[: m.start()])
+    ]
+    found += [(m.start(), "inset") for m in _INSET.finditer(sentence)]
+    return sorted(found)
+
+
+def _split_values(rate):
+    r"""
+    Split a scan rate that lists several values into one scan rate per value.
+
+    EXAMPLES::
+
+        >>> [r["numbers"] for r in _split_values(scan_rates("at 20 and 0.2 mV/s")[0])]
+        ['20', '0.2']
+
+    """
+    if rate["range"]:
+        return [rate]
+    numbers = re.findall(_OCR_NUMBER, rate["numbers"])
+    return [dict(rate, numbers=number) for number in numbers]
+
+
+def panel_rates(caption):
+    r"""
+    Return the scan rates of a caption by panel: ``{panel: [rate, ...]}`` with the
+    panels in lower case (``inset`` for an inset without a label) and ``""`` for the
+    rates that are tied to no panel.
+
+    A sentence with one panel label gives its scan rates to that panel::
+
+        >>> def show(caption):
+        ...     return {k: [r["numbers"] for r in v] for k, v in panel_rates(caption).items()}
+        >>> show("Fig. 6. The CV (10 mV/s) is shown in (a). The X-ray scans (1 mV/s) in (b).")
+        {'a': ['10'], 'b': ['1']}
+
+    Panels and scan rates are paired in order when the sentence says
+    "respectively"::
+
+        >>> show("Fig. 1. CVs in (a) the absence and (b) the presence of Cu at "
+        ...      "20 mV s- 1 and 0.2 mV s- 1 respectively.")
+        {'a': ['20'], 'b': ['0.2']}
+        >>> show("CVs of (a) Au and (b) Pt at 50 and 10 mV/s, respectively.")
+        {'a': ['50'], 'b': ['10']}
+
+    Otherwise a scan rate belongs to the panel label before it::
+
+        >>> show("Fig I. CVs (a) dipping technique, scan rate lO mV s - ' "
+        ...      "(b) XAS cell, scan rate 20 mV s - '")
+        {'a': ['lO'], 'b': ['20']}
+        >>> show("Fig. 1. CVs at 20 mV/s. Inset (a) shows the double layer at 10 mV/s.")
+        {'': ['20'], 'a': ['10']}
+        >>> show("Figure 1. CVs, s = 5 mV s-1. The inset presents Pt(111), s = 50 mV s-1.")
+        {'': ['5'], 'inset': ['50']}
+        >>> show("Fig. 2. CVs of (a) Au and (b) Pt. The scan rate was 50 mV/s.")
+        {'': ['50']}
+
+    """
+    found = {}
+    for sentence in _sentences(caption):
+        markers = _markers(sentence)
+        rates = scan_rates(sentence)
+        panels = list(dict.fromkeys(panel for _, panel in markers))
+        values = [v for r in rates for v in _split_values(r)]
+        if not markers:
+            found.setdefault("", []).extend(rates)
+        elif len(panels) == 1:
+            found.setdefault(panels[0], []).extend(rates)
+        elif re.search(r"respectiv", sentence) and len(values) == len(panels):
+            for panel, value in zip(panels, values):
+                found.setdefault(panel, []).append(value)
+        else:
+            for rate in rates:
+                before = [panel for start, panel in markers if start < rate["start"]]
+                found.setdefault(before[-1] if before else "", []).append(rate)
+    return {k: v for k, v in found.items() if v}
+
+
+def caption_panel_rates(captions, panel):
+    r"""
+    Return the scan rates that the captions of a figure tie to one ``panel`` (``a``,
+    ``inset``; an empty list for no panel, ``main`` or a panel without a rate of its
+    own).
+
+    EXAMPLES::
+
+        >>> captions = ["Fig. 4. As Fig. 1 for Pt(544).",
+        ...             "Fig. 1. CVs of (a) Au and (b) Pt at 20 and 0.2 mV/s respectively."]
+        >>> [r["numbers"] for r in caption_panel_rates(captions, "b")]
+        ['0.2']
+        >>> caption_panel_rates(captions, "main")
+        []
+
+    """
+    if not panel:
+        return []
+    panel = panel.lower()
+    return [r for caption in captions for r in panel_rates(caption).get(panel, [])]
+
+
+#: Where scan rates of a figure are looked for, most specific first.
+SOURCES = ("panel", "caption", "figure", "text", "experimental", "paper")
+
+
+def figure_rates(sources, figure, figure_text="", panel=None):
+    r"""
+    Return the scan rates found for a figure, by source: the rates its caption ties
+    to the ``panel`` of the curve (see :func:`panel_rates`), its ``caption`` (and the
     caption it refers to), the text printed in the ``figure`` (``figure_text``,
     read from the image), the sentences of the running ``text`` that cite it, the
     ``experimental`` section, and the whole ``paper``.
@@ -251,8 +398,10 @@ def figure_rates(sources, figure, figure_text=""):
     """
     experimental = " ".join(s["text"] for s in find_experimental_section(sources))
     paper = " ".join(pages_to_text(pages) for pages in sources.values())
+    captions = caption_texts(sources, figure)
     return {
-        "caption": [r for t in caption_texts(sources, figure) for r in scan_rates(t)],
+        "panel": caption_panel_rates(captions, panel),
+        "caption": [r for t in captions for r in scan_rates(t)],
         "figure": scan_rates(figure_text),
         "text": [r for s in citing_sentences(sources, figure) for r in scan_rates(s)],
         "experimental": scan_rates(experimental),

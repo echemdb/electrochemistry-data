@@ -56,7 +56,12 @@ import pymupdf
 import yaml
 
 from echemdb_ecdata.pdfaxes import format_axis_labels, read_axis_labels
-from echemdb_ecdata.pdffigures import NUMBER_END, OCR_DIGITS, render_figure
+from echemdb_ecdata.pdffigures import (
+    ANY_CAPTION,
+    NUMBER_END,
+    OCR_DIGITS,
+    render_figure,
+)
 
 logger = logging.getLogger("echemdb_ecdata.pdftext")
 
@@ -395,6 +400,25 @@ def _cut_caption(text):
     return text[: cut + 1] if cut > 0 else text[:MAX_CAPTION_CHARS]
 
 
+def _next_caption(text, start):
+    r"""
+    Return the position of the first line after ``start`` that starts a likely
+    caption of any figure (see :func:`find_figure_captions`), else the end of the text.
+
+    EXAMPLES::
+
+        >>> text = "Fig. 1. CVs.\nas in\nFig. 1(a) shown\nFigure 2 Cyclic CVs\n"
+        >>> text[_next_caption(text, 7):]
+        'Figure 2 Cyclic CVs\n'
+
+    """
+    for match in ANY_CAPTION.finditer(text, start):
+        after = match.group("after")
+        if after in ".:|" or after.isupper():
+            return match.start()
+    return len(text)
+
+
 def find_figure_captions(sources, figure):
     r"""
     Return candidate captions of a figure in the publications of an entry.
@@ -406,7 +430,8 @@ def find_figure_captions(sources, figure):
     ``Figure 2:``, ``Figure 1 |``) or by a capitalized word (``Fig. 8 Cyclic
     voltammetry``). References in the running text continue with a lowercase word
     (``Fig. 3 shows``) and get score 1. Candidates are sorted by score, then by
-    position.
+    position. A candidate ends where the caption of another figure starts (a line
+    starting with ``Fig. 3.``, ``Figure 3 Cyclic``, ...).
 
     EXAMPLES::
 
@@ -418,12 +443,18 @@ def find_figure_captions(sources, figure):
         >>> for c in find_figure_captions(sources, "2"):
         ...     print(c["source"], c["page"], c["score"], c["text"][:30].strip())
         paper 3 2 Fig. 2. Cyclic voltammograms o
-        paper 4 2 Fig. 2 CVs of Pt(111). Figure
-        paper 4 2 Figure 2 | CVs. Fig. 2b Detail
+        paper 4 2 Fig. 2 CVs of Pt(111).
+        paper 4 2 Figure 2 | CVs.
         paper 4 2 Fig. 2b Detail.
         paper 1 1 Fig. 2 the peaks shift.
         >>> find_figure_captions(sources, "12")
         []
+
+    The caption of the next figure is not part of the caption::
+
+        >>> sources = {"paper": {1: "Fig. 1. CVs at 50 mV/s.\nFig. 2. CVs at 2 mV/s.\n"}}
+        >>> [c["text"] for c in find_figure_captions(sources, "1")]
+        ['Fig. 1. CVs at 50 mV/s.']
 
     """
     pattern = _caption_pattern(figure)
@@ -438,7 +469,9 @@ def find_figure_captions(sources, figure):
                         "source": source,
                         "page": page,
                         "score": score,
-                        "text": _cut_caption(text[match.start() :]),
+                        "text": _cut_caption(
+                            text[match.start() : _next_caption(text, match.end())]
+                        ),
                     }
                 )
     return sorted(candidates, key=lambda c: -c["score"])

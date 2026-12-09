@@ -88,7 +88,8 @@ OCR_DIGITS = {"1": "1Il|", "0": "0Oo"}
 NUMBER_END = r"(?![0-9])(?:(?<=[0-9])[a-z]?|(?<=[Il|Oo])(?![A-Za-z]))"
 
 
-_ANY_CAPTION = re.compile(
+#: A line starting a caption of any figure (see :func:`find_caption_rects`).
+ANY_CAPTION = re.compile(
     r"^[ \t]*(?:Fig(?:ure)?s?\.?|FIG(?:URE)?S?\.?)\s*"
     r"(?P<figure>S?\s*[0-9][0-9Il|Oo]*|S?\s*[Il|][0-9Il|Oo]*)"
     + NUMBER_END
@@ -195,7 +196,7 @@ def find_caption_rects(page):
     found = []
     for block in _text_blocks(page):
         text = "\n".join(line for line, _ in block)
-        for match in _ANY_CAPTION.finditer(text):
+        for match in ANY_CAPTION.finditer(text):
             after = match.group("after")
             if not (after in ".:|(" or after.isupper()):
                 continue
