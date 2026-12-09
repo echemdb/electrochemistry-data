@@ -6,6 +6,7 @@
 * Added the axis labels of vector figures to the context packs: axis titles, tick values, panel letters and legend text are read from the PDF text layer, with super- and subscripts marked. The position of every tick label on the page is returned as well, so that axis points can be checked against the tick scale.
 * Added `pixi run check-figure-labels`, which compares the units, reference electrodes and axis values of the curated curves with the axis labels in the PDF text layer, and checks the CSV column headers and the electrode area (current divided by current density) of source data.
 * Added `echemdb_ecdata.scanrate`, which finds the scan rates printed for a figure (its caption, the caption it refers to, the sentences citing it and the experimental section), including units misread in scanned PDFs. Rates that a caption ties to a panel ("(a) ... and (b) ... at 20 and 0.2 mV/s respectively", "the inset ... at 50 mV/s") are assigned to that panel.
+* Added `echemdb_ecdata.tags`, which derives the tags of a curve from its electrolyte components (`BCV` without a reactant, `SHA` for halides, `UPD` for salts of metals deposited at underpotential, `COOR`, `FAOR` and `MOR` for reactants) and compares them with the curated tags.
 
 **Changed:**
 

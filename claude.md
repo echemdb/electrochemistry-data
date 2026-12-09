@@ -291,8 +291,10 @@ Examples:
 
 Tag inference rules used for SVG curation:
 - Start from baseline `BCV` when no explicit reactant oxidation tag applies.
-- Add `SHA` when electrolyte components include specific halide additives (e.g., `KCl`, `NaBr`, `KI`, `CsI`; but not oxyanions like `HClO4`/`KClO4`).
+- Add `SHA` when electrolyte components include halide salts or acids, fluoride included (e.g., `KCl`, `NaBr`, `KI`, `CsI`, `NaF`; but not oxyanions like `HClO4`/`KClO4`).
+- Add `UPD` (not `Cu UPD`) when the electrolyte contains a salt of a metal deposited at underpotential (e.g., `CuSO4*5H2O`).
 - Add reactant tags based on component names: `FAOR` (formic acid/formate), `COOR` (CO), `MOR` (methanol).
+- `echemdb_ecdata.tags` implements these rules (`expected_tags`, `compare_tags`).
 - Keep reaction-focused tags (e.g., `HER`, `OER`, `ORR`) only when explicitly justified by the entry context.
 
 Practical reproducible workflow (no tables in repo docs):
