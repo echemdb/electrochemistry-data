@@ -104,6 +104,7 @@ source:
   figure: 5a
   curve: green
   originalFilename: 2017-03-03T13-19-23.000_0006_AUT84422.tsv
+  comment: The caption of Figure 5 calls 0.1 M HAc green. In the figure HAc is orange and green is H3PO4, as in the text, which calls phosphate green. The authors confirmed the figure.
 experimental:
   tags:
     - FAOR

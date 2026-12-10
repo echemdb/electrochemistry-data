@@ -45,6 +45,7 @@ source:
   url: https://doi.org/10.1016/S0013-4686(02)00073-7
   techniques:
     - EIS
+  comment: The caption of Figure 4 assigns 0.1 mM K2SO4 to a dotted line, which is not printed. The arrow in the figure labels the thick solid line 0.1 mM SO4 2-.
 curation:
   process:
     - role: curator
