@@ -19,7 +19,7 @@ experimental:
       model: EG&G PAR model 175
   operationParameters:
     temperature:
-      value: 293
+      value: 293.2
       unit: K
 source:
   citationKey: gomez_2004_effect_228

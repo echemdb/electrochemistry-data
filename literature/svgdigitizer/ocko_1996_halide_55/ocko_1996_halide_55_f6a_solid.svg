@@ -4,8 +4,8 @@
    version="1.1"
    width="3615px"
    id="svg59384"
-   sodipodi:docname="ocko_1997_halide_55_f6a_solid.svg"
-   inkscape:version="1.1.2 (b8e25be833, 2022-02-05)"
+   sodipodi:docname="ocko_1996_halide_55_f6a_solid.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -34,15 +34,17 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      showgrid="false"
-     inkscape:zoom="0.1968397"
-     inkscape:cx="894.12857"
-     inkscape:cy="1442.7984"
-     inkscape:window-width="1920"
-     inkscape:window-height="1017"
-     inkscape:window-x="-8"
-     inkscape:window-y="32"
+     inkscape:zoom="0.3936794"
+     inkscape:cx="1425.0174"
+     inkscape:cy="1319.6017"
+     inkscape:window-width="2880"
+     inkscape:window-height="1718"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="svg59384" />
+     inkscape:current-layer="svg59384"
+     inkscape:showpageshadow="2"
+     inkscape:deskcolor="#d1d1d1" />
   <defs
      id="defs59380" />
   <image
@@ -88,38 +90,38 @@
          y="1421.1611">E2: -0.4 V vs Ag/AgCl</tspan></text>
   </g>
   <g
-     id="g69288">
+     id="g1">
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 1439.1114,729.64185 -269.3985,-43.1079"
+       d="M 1439.1215,729.40749 1146.802,652.19246"
        id="path59425" />
     <text
        xml:space="preserve"
        style="font-size:85.3333px;line-height:1.25;font-family:sans-serif"
-       x="448.646515"
-       y="686.53395"
+       x="448.64651"
+       y="686.53394"
        id="text66229"><tspan
          sodipodi:role="line"
          id="tspan66227"
-         x="448.646515"
-         y="686.53395">j2: 15 uA / cm2</tspan></text>
+         x="448.64651"
+         y="686.53394">j2: 15 uA / cm2</tspan></text>
   </g>
   <g
-     id="g69303">
+     id="g2">
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 1437.3157,1210.9942 -382.5725,16.1727"
+       d="m 1437.3034,1212.1679 -323.2749,78.4865"
        id="path59427" />
     <text
        xml:space="preserve"
        style="font-size:85.3333px;line-height:1.25;font-family:sans-serif"
-       x="406.80347"
-       y="1243.7416"
+       x="392.43427"
+       y="1318.2817"
        id="text68279"><tspan
          sodipodi:role="line"
          id="tspan68277"
-         x="406.80347"
-         y="1243.7416">j1: -15 uA / cm2</tspan></text>
+         x="392.43427"
+         y="1318.2817">j1: -15 uA / cm2</tspan></text>
   </g>
   <text
      xml:space="preserve"
@@ -153,11 +155,11 @@
   <text
      xml:space="preserve"
      style="font-size:80px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px"
-     x="-660.43585"
-     y="381.02069"
+     x="1524.0828"
+     y="429.28333"
      id="text4088"><tspan
        sodipodi:role="line"
        id="tspan4086"
-       x="-660.43585"
-       y="381.02069">Figure: 6a</tspan></text>
+       x="1524.0828"
+       y="429.28333">Figure: 6a</tspan></text>
 </svg>

@@ -4,7 +4,7 @@
    version="1.1"
    width="4961px"
    id="svg6"
-   sodipodi:docname="bi_2018_minimizing_1_f3b_blue_4.svg"
+   sodipodi:docname="bi_2018_minimizing_1_f3b_blue.svg"
    inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -20,15 +20,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      showgrid="false"
-     inkscape:zoom="0.35051674"
-     inkscape:cx="3103.9887"
-     inkscape:cy="1128.3341"
-     inkscape:window-width="1536"
-     inkscape:window-height="953"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
+     inkscape:zoom="0.7010335"
+     inkscape:cx="2245.2565"
+     inkscape:cy="571.29937"
+     inkscape:window-width="2880"
+     inkscape:window-height="1718"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g8147"
+     inkscape:current-layer="svg6"
      inkscape:showpageshadow="2"
      inkscape:deskcolor="#d1d1d1" />
   <defs
@@ -41,41 +41,6 @@
      xlink:href="bi_2018_minimizing_1_p4.png"
      y="0"
      id="image4" />
-  <g
-     id="g955"
-     transform="translate(0.01734432,-279.39976)">
-    <g
-       id="g8076">
-      <g
-         id="g8147">
-        <path
-           style="fill:none;stroke:#ff0000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-           d="m 3358.8479,1291.2596 c 0,0 44.3223,-3.3078 88.1357,-6.3719 16.6967,-1.1677 33.4954,-6.2234 48.455,-6.8271 12.5119,-0.5048 23.1742,-3.3516 28.9581,-5.6368 4.4819,-1.7708 18.0401,-6.361 31.3377,-3.2031 13.9288,3.3078 36.9307,-1.4619 57.0553,-4.2969 12.7053,-1.7898 19.4159,-2.8783 30.6713,-1.2844 18.9166,2.6789 35.4718,-0.5261 58.0785,-5.8474 23.1379,-5.4462 60.4352,-39.2877 77.1331,-55.5228 11.7745,-11.4482 47.7499,-45.852 57.4938,-55.2721 12.2998,-11.8911 27.0756,-68.0173 27.0756,-68.0173 0,0 -6.2866,66.8976 -12.8269,110.2627 -3.4376,22.7929 -15.6346,48.281 -18.4774,52.9825 -13.4352,22.2196 -30.9365,39.4204 -78.7815,46.7831 -23.6798,3.644 -63.5899,11.0843 -110.2472,23.1967 -25.6011,6.6461 -52.4585,15.5686 -74.9574,22.4953 -22.4944,6.9252 -40.6323,11.8551 -47.3762,14.7981 -23.7639,10.3702 -29.4103,-1.1485 -82.2489,-5.4 -9.8633,-0.7936 -30.7307,-4.4141 -51.0035,-12.1245 -17.0396,-6.4808 -37.388,-6.3152 -46.1125,-9.3451 -30.2742,-10.5139 -35.8576,-12.196 -61.4531,-13.0401 -26.1857,-0.8635 -44.5202,-2.128 -64.8101,-3.0274 -15.7509,-0.6983 -29.6423,-0.24 -38.2929,-2.0158 -14.9041,-3.0597 -44.9295,-1.1156 -78.2344,0.6521 -40.5896,2.1544 -82.0815,16.3952 -97.4479,23.6021 -50.6947,23.7761 -62.3546,25.1222 -118.3904,23.29 -9.3192,-0.3047 -16.6097,3.5486 -23.6271,7.8157 -6.7103,4.0805 -13.7362,6.7992 -21.9249,6.0285 -18.6799,-1.7582 -25.458,5.1439 -35.0579,12.0036 -21.3087,15.2266 -37.5862,87.1271 -37.5862,87.1271 0,0 10.1318,-102.5605 56.5313,-136.4904 16.9799,-12.4166 49.9049,-16.6466 84.6512,-17.7636 59.6245,-1.9168 109.1073,-8.026 129.7338,-16.5199 28.4464,-11.7142 50.2119,-6.8189 76.0657,-5.2928 39.322,2.321 111.425,2.2153 145.8008,-4.1945 17.0627,-3.1815 34.3472,0.084 59.3321,-1.1127 23.5656,-1.129 39.6348,-2.9051 39.6348,-2.9051"
-           id="path858"
-           sodipodi:nodetypes="cssssssssscsssssssssssssssssscssssssc" />
-        <text
-           xml:space="preserve"
-           style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
-           x="2843.5054"
-           y="1401.8849"
-           id="text7618"><tspan
-             sodipodi:role="line"
-             id="tspan7616"
-             x="2843.5054"
-             y="1401.8849">curve: blue</tspan></text>
-      </g>
-    </g>
-  </g>
-  <text
-     xml:space="preserve"
-     style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
-     x="3126.8999"
-     y="823.03107"
-     id="text8612"><tspan
-       sodipodi:role="line"
-       id="tspan8610"
-       x="3126.8999"
-       y="823.03107">Figure: 3b</tspan></text>
   <text
      xml:space="preserve"
      style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
@@ -116,11 +81,11 @@
   </g>
   <path
      style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-     d="m 2657.0636,1016.0072 c 1303.6357,0 1305.2158,0 1305.2158,0"
+     d="m 2657.0636,736.0072 c 1303.6357,0 1305.2158,0 1305.2158,0"
      id="path21510" />
   <g
      id="g25133"
-     transform="translate(1540.6704,-92.356476)">
+     transform="translate(1540.6704,-372.35648)">
     <g
        id="g8098">
       <path
@@ -142,13 +107,13 @@
   <text
      xml:space="preserve"
      style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
-     x="2323.7998"
-     y="838.72211"
+     x="2327.3301"
+     y="856.37372"
      id="text22755"><tspan
        sodipodi:role="line"
        id="tspan22753"
-       x="2323.7998"
-       y="838.72211">comment: The zero-current baseline (j-axis offset) is not given in the figure and was estimated by the curator.</tspan></text>
+       x="2327.3301"
+       y="856.37372">comment: The zero-current baseline (j-axis offset) is not given in the figure and was estimated by the curator.</tspan></text>
   <g
      id="g29434"
      transform="translate(1472.0986,2.8756904)">
@@ -190,5 +155,33 @@
            x="2370.7854"
            y="1741.7144">E2: 2.0 V vs Ag</tspan></text>
     </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
+     x="3132.6057"
+     y="791.6488"
+     id="text8612"><tspan
+       sodipodi:role="line"
+       id="tspan8610"
+       x="3132.6057"
+       y="791.6488">Figure: 3b</tspan></text>
+  <g
+     id="g1">
+    <text
+       xml:space="preserve"
+       style="font-size:21.3333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px"
+       x="2843.5054"
+       y="1122.4851"
+       id="text8613"><tspan
+         sodipodi:role="line"
+         id="tspan8611"
+         x="2843.5054"
+         y="1122.4851">curve: blue</tspan></text>
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:1.33333"
+       d="m 3305.4769,734.27306 c 0,0 253.6716,0.3888 381.9362,-8.91541 19.2031,-1.39298 33.9202,-5.59481 55.0233,-21.29995 10.8063,-8.04212 27.0339,-11.43351 40.3663,-11.50875 13.0096,-0.0734 22.2755,-6.21019 35.1319,-8.20218 14.7513,-2.28559 29.5798,-1.31684 43.2532,-7.30538 11.1043,-4.86334 26.5746,-23.93335 27.292,-22.863 3.087,4.60579 -12.0104,46.76425 -29.1598,60.5636 -22.6438,18.22044 -54.1113,18.6433 -83.1095,20.60092 -49.0666,3.3124 -100.1385,1.80653 -147.9958,3.92278 -24.3688,1.07759 -36.7164,8.22308 -56.5938,10.2949 -16.6723,1.73777 -35.7154,-0.99121 -52.1741,2.18667 -20.3594,3.93104 -23.6901,10.75301 -54.2057,10.69849 -24.5107,-0.0438 -48.1502,-5.43018 -72.7498,-10.69849 -21.6699,-4.64088 -43.4562,-10.73725 -65.6174,-10.69849 -89.0004,0.15567 -170.2474,-2.20388 -256.0505,1.42647 -32.6736,1.38242 -62.3838,5.58816 -94.2042,13.13362 -18.2919,4.33748 -36.4825,16.04667 -55.2792,15.74859 -28.4749,-0.45155 -57.4252,-10.36042 -85.8834,-8.55508 -16.1708,1.02585 -36.0819,0.21974 -47.0734,12.12496 -13.792,14.93852 -30.51,53.97517 -32.0126,54.08517 -1.5025,0.11 22.7559,-59.77597 46.9905,-75.43889 19.0606,-12.3189 44.7109,-10.87923 67.4005,-10.38514 33.3016,0.72518 61.746,0.58243 94.86,-0.35661 14.4776,-0.41055 29.5171,-12.16646 43.9324,-13.56935 12.8374,-1.24933 21.9823,4.53072 34.8798,4.65394 84.4357,0.80665 252.8625,-2.03154 252.8625,-2.03154"
+       id="path1"
+       sodipodi:nodetypes="csssssssssssssssssssssssssc" />
   </g>
 </svg>

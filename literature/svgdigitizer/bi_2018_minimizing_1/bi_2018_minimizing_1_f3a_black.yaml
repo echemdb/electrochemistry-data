@@ -21,7 +21,9 @@ system:
         type: wire
     - name: REF
       function: reference electrode
+      type: pseudo-reference
       material: Ag
+      description: A silver wire was used as the reference electrode. The paper gives no calibration.
       source:
         manufacturer: homemade
       shape:

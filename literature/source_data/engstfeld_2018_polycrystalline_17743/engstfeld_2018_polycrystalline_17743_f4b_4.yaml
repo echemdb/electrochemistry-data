@@ -43,6 +43,10 @@ system:
         type: head shaped
       source:
         manufacturer: Mateck
+      geometricElectrolyteContactArea:
+        value: 0.1521
+        unit: cm2
+        comment: The area of a disk with the inner O-ring diameter of 4.4 mm.
   electrolyte:
     components:
       - name: water

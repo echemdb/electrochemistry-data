@@ -9,6 +9,7 @@ source:
   citationKey: wang_2001_situ_2809
   techniques:
   - CV
+  comment: The caption of Figure 2 describes a dashed line. In panel c this curve is drawn dash-dotted.
 experimental:
   tags: 
   - BCV

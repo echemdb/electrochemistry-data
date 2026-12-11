@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="6600px"
+   version="1.1"
+   width="5100px"
+   id="svg1"
+   sodipodi:docname="feng_2017_new_1003_f9_dashed.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.62996785"
+     inkscape:cx="1400.0714"
+     inkscape:cy="3389.8555"
+     inkscape:window-width="2880"
+     inkscape:window-height="1718"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <image
+     height="6600px"
+     sodipodi:insensitive="true"
+     width="5100px"
+     x="0"
+     xlink:href="feng_2017_new_1003_p6.png"
+     y="0"
+     id="image1" />
+  <g
+     id="g10"
+     transform="translate(1.9642857,-4.489796)">
+    <text
+       xml:space="preserve"
+       style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000"
+       x="190.8163"
+       y="4586.3267"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="190.8163"
+         y="4586.3267">E1: 0 V vs SHE</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000"
+       d="m 797.65974,4552.6132 70.63853,-64.289"
+       id="path4" />
+  </g>
+  <g
+     id="g9"
+     transform="translate(-8.6989797,-5.3316327)">
+    <text
+       xml:space="preserve"
+       style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000"
+       x="1883.4694"
+       y="4584.082"
+       id="text4"><tspan
+         sodipodi:role="line"
+         id="tspan4"
+         x="1883.4694"
+         y="4584.082">E2: 0.6 V vs SHE</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000"
+       d="m 1891.3663,4553.4069 -74.6069,-65.4795"
+       id="path5" />
+  </g>
+  <g
+     id="g7"
+     transform="translate(-10.663265,5.3316327)">
+    <text
+       xml:space="preserve"
+       style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000"
+       x="2098.9795"
+       y="3562.6531"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         x="2098.9795"
+         y="3562.6531">I2: 30 uA</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000"
+       d="m 2103.2819,3532.7199 -50.7962,84.5281"
+       id="path7" />
+  </g>
+  <g
+     id="g11">
+    <text
+       xml:space="preserve"
+       style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none"
+       x="1481.6327"
+       y="3697.3469"
+       id="text10"><tspan
+         sodipodi:role="line"
+         id="tspan10"
+         x="1481.6327"
+         y="3697.3469">curve: dashed</tspan></text>
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:1.33333"
+       d="m 888.5374,3792.257 c 10.74378,-29.7818 41.8493,-41.5664 64.68585,-63.4953 21.32165,-20.4742 50.44825,-63.8999 60.71745,-61.9079 11.3626,2.2041 22.3445,59.9825 44.0498,92.8618 18.0767,27.3827 33.5894,61.0037 77.7817,63.4954 22.5144,1.2695 50.7218,-14.9007 62.7017,-33.3351 9.2557,-14.2424 22.4134,-38.9323 30.9539,-40.4782 20.8212,-3.7688 26.3958,88.3009 49.2089,133.3401 20.7033,40.8742 60.9315,59.8789 117.4663,62.7016 47.3164,2.3625 94.7058,6.1451 142.0707,7.1433 17.0105,0.3585 34.5109,-7.4776 50.7963,-3.9685 11.9081,2.5659 23.609,11.7523 35.7161,13.0959 65.4209,7.26 112.9373,9.9642 173.0247,9.1275 50.3624,-0.7012 129.0693,-6.8321 153.1824,-5.9527 0,0 1.3238,10.4159 1.4828,22.0466 0.1096,8.013 3.6392,23.5696 -7.227,26.3885 -107.3298,27.8435 -222.3364,23.6901 -329.1935,42.4425 -22.0865,3.876 -36.402,20.0962 -58.7249,22.2234 -23.4282,2.2325 -16.2855,-12.7053 -76.5796,-8.9149 -58.8886,3.702 -130.6067,-3.5378 -173.4414,22.4076 -53.9063,32.6517 -59.4344,74.9587 -76.0582,115.3178 -10.5722,25.6669 -15.322,66.5454 -28.0997,68.8502 -7.5874,1.3686 -17.9941,-40.8855 -33.9444,-56.2557 -15.4217,-14.8608 -35.2703,-21.3554 -56.5846,-19.2646 -27.551,2.7026 -53.0286,19.5725 -67.047,48.5032 -13.6676,28.2069 -23.2961,54.5894 -33.5193,84.5 -5.7787,16.907 -11.3653,39.2367 -22.92076,38.6418 -16.40416,-0.8446 -41.03347,-40.5048 -65.97266,-61.2339 -14.6899,-12.21 -50.1263,-26.4885 -50.33131,-31.3308 -3.3717,-79.6381 -2.95558,-171.0734 -1.25863,-257.5728 1.50144,-76.5339 -7.44941,-161.4245 17.06436,-229.3768 z"
+       id="path6"
+       sodipodi:nodetypes="sssssssssssssssssssssssssssssss" />
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none"
+     x="276.12244"
+     y="3450.4082"
+     id="text11"><tspan
+       sodipodi:role="line"
+       id="tspan11"
+       x="276.12244"
+       y="3450.4082">scan rate: 10 V / s</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none"
+     x="332.2449"
+     y="3555.9185"
+     id="text12"><tspan
+       sodipodi:role="line"
+       id="tspan12"
+       x="332.2449"
+       y="3555.9185">figure: 9</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none"
+     x="101.76336"
+     y="2909.2075"
+     id="text14"><tspan
+       sodipodi:role="line"
+       id="tspan14"
+       x="101.76336"
+       y="2909.2075">comment: The E-axis was possibly erroneously denoted as SHE instead of RHE.</tspan></text>
+  <g
+     id="g2"
+     transform="translate(-11.785714,-5.612245)">
+    <text
+       xml:space="preserve"
+       style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000"
+       x="2104.0305"
+       y="4444.8979"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="2104.0305"
+         y="4444.8979">I1: -30 uA</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000"
+       d="m 2112.449,4414.0307 -59.4898,-49.949"
+       id="path2" />
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:80px;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:#000000"
+     x="1228.6342"
+     y="3435.0959"
+     id="text5"><tspan
+       sodipodi:role="line"
+       id="tspan5"
+       x="1228.6342"
+       y="3435.0959">linked: ohmic microscopy</tspan></text>
+</svg>

@@ -176,4 +176,14 @@
          stroke-width="2" />
     </g>
   </g>
+  <text
+     xml:space="preserve"
+     style="font-size:80px;line-height:1.25;font-family:sans-serif"
+     x="3446.2900"
+     y="5808.5100"
+     id="text-comment-review"><tspan
+       sodipodi:role="line"
+       id="tspan-comment-review"
+       x="3446.2900"
+       y="5808.5100">comment: The anodic peak exceeds the y-axis limits and is cut off.</tspan></text>
 </svg>
