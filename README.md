@@ -179,6 +179,9 @@ pixi run -e dev validate-generated-identifiers    # Generated data identifiers
 pixi run -e dev validate-bib-keys  # Check bib keys match expected identifiers
 pixi run -e dev validate-bib-utf8  # Check for LaTeX accent encodings
 pixi run -e dev validate-bib-dois  # Check bib DOIs match source.url of the YAMLs
+
+# Marker lines of axis points and scale bars that svgdigitizer reads from the end at the label
+pixi run -e dev validate-label-placement
 ```
 
 Validate against a specific schema version:
@@ -202,6 +205,10 @@ pixi run -e dev fix-bib-utf8-dry-run   # Preview only
 # Auto-fix identifier mismatches (detects dir name != YAML citationKey)
 pixi run -e dev fix-identifiers          # Apply changes
 pixi run -e dev fix-identifiers-dry-run  # Preview only
+
+# Move labels reported by validate-label-placement
+pixi run -e dev fix-label-placement          # Apply changes
+pixi run -e dev fix-label-placement-dry-run  # Preview only
 
 # Rename directories and files after a bib key change (manual)
 pixi run -e dev rename-identifiers OLD_NAME NEW_NAME
