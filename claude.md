@@ -170,6 +170,10 @@ pixi run -e dev validate-citation-keys  # Check every YAML citationKey exists in
 # Every input YAML must end with echemdbSchemaVersion == SCHEMA_VERSION
 pixi run -e dev validate-schema-version-stamps
 
+# svgdigitizer must take the end of each axis/scale bar marker line away from its
+# label (it measures the distance to the baseline of the label, svgdigitizer#287)
+pixi run -e dev validate-label-placement
+
 # Use specific schema version (default: echemdb_ecdata.validate.SCHEMA_VERSION)
 # The version is a metadata-schema release tag (e.g. 0.8.0) or branch name (e.g. main)
 pixi run -e dev validate-input --version 0.8.0
@@ -217,6 +221,11 @@ pixi run -e dev fix-bib-utf8-dry-run   # Preview only
 # Renames directories and files in both literature/svgdigitizer/ and data/generated/svgdigitizer/
 pixi run -e dev fix-identifiers          # Apply changes
 pixi run -e dev fix-identifiers-dry-run  # Preview only
+
+# Move labels that validate-label-placement reports (baseline to the height of the
+# line end next to the text, text box clear of that end)
+pixi run -e dev fix-label-placement          # Apply changes
+pixi run -e dev fix-label-placement-dry-run  # Preview only
 
 # Rename directories and files after a bib key change (manual)
 # Renames in both literature/svgdigitizer/ and data/generated/svgdigitizer/

@@ -135,13 +135,13 @@
       <text
          xml:space="preserve"
          style="font-size:42.6667px;line-height:0;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-opacity:1"
-         x="634.19513"
-         y="732.85345"
+         x="612.45445"
+         y="718.00288"
          id="text3"><tspan
            sodipodi:role="line"
            id="tspan3"
-           x="634.19513"
-           y="732.85345">I1: 0 uA</tspan></text>
+           x="612.45445"
+           y="718.00288">I1: 0 uA</tspan></text>
       <path
          style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-opacity:1"
          d="m 808.72127,718.00288 95.61781,22.60057"
@@ -154,13 +154,13 @@
     <text
        xml:space="preserve"
        style="font-size:42.6667px;line-height:0;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.5"
-       x="453.93692"
-       y="821.10181"
+       x="428.91224"
+       y="805.5328"
        id="text1"><tspan
          sodipodi:role="line"
          id="tspan1"
-         x="453.93692"
-         y="821.10181">I_scale_bar: 10 uA</tspan></text>
+         x="428.91224"
+         y="805.5328">I_scale_bar: 10 uA</tspan></text>
     <path
        style="fill:#b5121a;fill-opacity:1;stroke:#e15656;stroke-width:0.5;stroke-opacity:1"
        d="M 860.51644,803.29769 989.48216,741.60872"

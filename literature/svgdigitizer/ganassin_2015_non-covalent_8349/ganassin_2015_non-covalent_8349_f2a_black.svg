@@ -44,13 +44,13 @@
     <text
        xml:space="preserve"
        style="font-size:80px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px"
-       x="185.31709"
-       y="586.47418"
+       x="76.31796"
+       y="554.98866"
        id="text1773"><tspan
          sodipodi:role="line"
          id="tspan1771"
-         x="185.31709"
-         y="586.47418">j2: 90 uA / cm2</tspan></text>
+         x="76.31796"
+         y="554.98866">j2: 90 uA / cm2</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 752.31796,554.98866 165.82213,9.0571"
@@ -61,13 +61,13 @@
     <text
        xml:space="preserve"
        style="font-size:80px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px"
-       x="116.43583"
-       y="1271.3156"
+       x="-37.05563"
+       y="1248.7245"
        id="text1773-7"><tspan
          sodipodi:role="line"
          id="tspan1771-6"
-         x="116.43583"
-         y="1271.3156">j1: -90 uA / cm2</tspan></text>
+         x="-37.05563"
+         y="1248.7245">j1: -90 uA / cm2</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 682.94437,1248.7245 235.29207,17.6324"
