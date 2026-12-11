@@ -1,4 +1,6 @@
 experimental:
+  tags:
+  - BCV
   instrumentation:
     - name: PAR Versastat II
       type: potentiostat, galvanostat

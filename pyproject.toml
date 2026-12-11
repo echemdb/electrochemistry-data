@@ -133,6 +133,12 @@ fix-identifiers-dry-run = 'python -c "from echemdb_ecdata.fix import fix_identif
 # Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
 rename-identifiers = "bash util/rename_identifiers.sh"
 # Publication text and context packs (PDFs are not in the repository, see util/pull.sh)
+# Move the tags label of every SVG to experimental.tags of its YAML (tags live in the YAML only).
+# Labels that differ from an existing YAML list are reported and left for the curator.
+fix-svg-tags = 'python -c "from echemdb_ecdata.tags import move_svg_tags; raise SystemExit(1 if move_svg_tags() else 0)"'
+fix-svg-tags-dry-run = 'python -c "from echemdb_ecdata.tags import move_svg_tags; move_svg_tags(dry_run=True)"'
+# Fail on tags labels left in SVGs and on SVG curves without experimental.tags
+validate-svg-tags = 'python -c "from echemdb_ecdata.tags import validate_svg_tags; raise SystemExit(1 if validate_svg_tags() else 0)"'
 # Write a .txt file with page markers next to every PDF in literature/ (skips up-to-date files)
 extract-pdf-text = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts()"'
 extract-pdf-text-force = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts(force=True)"'

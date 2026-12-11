@@ -284,8 +284,8 @@ Examples:
 
 ## Agent Workflow Notes (Tagging)
 
-- **Source of truth for svgdigitizer tags**: tags are stored in `literature/svgdigitizer/**/*.svg` as a text field `tags: ...` (comma-separated).
-- **Do not rely on YAML tags for svgdigitizer**: `experimental.tags` is intentionally removed from `literature/svgdigitizer/**/*.yaml`.
+- **Tags live in the YAML only**: `experimental.tags` of each curve's YAML, for svgdigitizer and source data alike. SVGs carry no `tags:` label.
+- **New SVGs with a `tags:` label**: run `pixi run -e dev fix-svg-tags`. It moves the label to the YAML, removes a label that repeats the YAML list, and reports labels that differ from the YAML list (the curator chooses). `pixi run -e dev validate-svg-tags` fails on labels left in SVGs and on curves without `experimental.tags`.
 - **Why digest files are generated during curation**: to review proposed tag updates before bulk edits and to document the inference rationale in a reproducible way.
 - **Do not commit internal digest artifacts** unless explicitly requested.
 
@@ -298,11 +298,9 @@ Tag inference rules used for SVG curation:
 - Keep reaction-focused tags (e.g., `HER`, `OER`, `ORR`) only when explicitly justified by the entry context.
 
 Practical reproducible workflow (no tables in repo docs):
-- Parse `literature/svgdigitizer/**/*.yaml` to read electrolyte component names and electrolyte type (aqueous vs ionic liquid).
-- Detect whether an SVG already has a `tags:` text node.
-- For missing tag nodes, infer tags from components and inject `tags: ...` before `</svg>`.
-- For existing tag nodes, update tag text in place and keep comma-separated format.
-- Run `pixi run -e dev validate-input` after bulk edits.
+- Read the electrolyte component names of each YAML and compare `experimental.tags` with `echemdb_ecdata.tags.compare_tags`.
+- Edit `experimental.tags` in the YAML (list, one tag per item), never an SVG label.
+- Run `pixi run -e dev validate-svg-tags` and `pixi run -e dev validate-input` after bulk edits.
 
 ## News Files (Changelog Fragments)
 

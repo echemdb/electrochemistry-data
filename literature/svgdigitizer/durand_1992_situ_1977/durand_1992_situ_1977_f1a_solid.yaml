@@ -83,6 +83,9 @@ source:
     - in situ XRD
     - EXAFS
 experimental:
+  tags:
+  - BCV
+  - UPD
   operationParameters:
     temperature:
       unit: K

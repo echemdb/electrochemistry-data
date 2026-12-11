@@ -193,7 +193,8 @@ def _extract_svg_metadata(svg_path):
     # Extract labeled text nodes
     for label in ["scan rate", "figure", "tags", "curve", "comment"]:
         pattern = rf"{label}:\s*([^<\n]+)"
-        match = re.search(pattern, content)
+        # svgdigitizer reads the tags label case-insensitively (``Tags: BCV``)
+        match = re.search(pattern, content, re.I if label == "tags" else 0)
         if match:
             metadata[label] = match.group(1).strip()
 
@@ -259,7 +260,13 @@ def review_entry(entry_dir, pdf_text=None):
     # ── 3. SVG checks ───────────────────────────────────────────────
     for svg_file in svg_files:
         svg_meta = _extract_svg_metadata(svg_file)
-        _check_svg(report, svg_file, svg_meta, yaml_data)
+        own_yaml = svg_file.with_suffix(".yaml")
+        _check_svg(
+            report,
+            svg_file,
+            svg_meta,
+            _load_yaml(own_yaml) if own_yaml.exists() else yaml_data,
+        )
 
     # ── 4. YAML checks ──────────────────────────────────────────────
     for yaml_file in yaml_files:
@@ -417,16 +424,49 @@ def _check_bib(report, dir_name, citation_key):
         _add_warning(report, "bib", "Title has leading/trailing whitespace.")
 
 
+def _check_tags(report, fname, svg_meta, yaml_data):
+    r"""
+    Check that the tags of a curve are in ``experimental.tags`` of its YAML and
+    not in a ``tags`` label of the SVG (``pixi run fix-svg-tags`` moves them).
+
+    EXAMPLES::
+
+        >>> def check(svg_meta, yaml_data):
+        ...     report = {"svg": [], "errors": 0, "warnings": 0}
+        ...     _check_tags(report, "x.svg", svg_meta, yaml_data)
+        ...     return report["svg"]
+        >>> check({}, {"experimental": {"tags": ["BCV"]}})
+        [('OK', '[x.svg] Tags in the YAML (experimental.tags): BCV')]
+        >>> [level for level, _ in check({"tags": "BCV"}, {})]
+        ['ERROR', 'ERROR']
+        >>> check({}, {})[0][0]
+        'ERROR'
+
+    """
+    yaml_tags = (yaml_data.get("experimental") or {}).get("tags") or []
+    if "tags" in svg_meta:
+        _add_error(
+            report,
+            "svg",
+            f"[{fname}] Tags label in the SVG ({svg_meta['tags']}): tags belong "
+            "in experimental.tags of the YAML.",
+        )
+    if yaml_tags:
+        _add_ok(
+            report,
+            "svg",
+            f"[{fname}] Tags in the YAML (experimental.tags): {', '.join(yaml_tags)}",
+        )
+    else:
+        _add_error(report, "svg", f"[{fname}] Missing experimental.tags in the YAML.")
+
+
 def _check_svg(report, svg_file, svg_meta, yaml_data):
     # pylint: disable=too-many-branches
     """Validate SVG content."""
     fname = svg_file.name
 
-    # Must have tags
-    if "tags" not in svg_meta:
-        _add_error(report, "svg", f"[{fname}] Missing 'tags' text label.")
-    else:
-        _add_ok(report, "svg", f"[{fname}] Has 'tags' label: {svg_meta['tags']}")
+    _check_tags(report, fname, svg_meta, yaml_data)
 
     # Must have figure label
     if "figure" not in svg_meta:
@@ -934,8 +974,15 @@ def _suggest_fix(msg):
     if "not found in bibliography" in msg.lower():
         return "Add a matching entry to `literature/bibliography/bibliography.bib`."
 
-    if "missing" in msg.lower() and "tags" in msg.lower():
-        return "Add a `tags: BCV` (or appropriate) text label in the SVG file."
+    if "tags label in the svg" in msg.lower():
+        return (
+            "```bash\npixi run -e dev fix-svg-tags\n```\n"
+            "This moves the label to `experimental.tags` (a label that differs from "
+            "an existing YAML list is reported for the curator to choose)."
+        )
+
+    if "missing experimental.tags" in msg.lower():
+        return "Add `experimental.tags` (for example `- BCV`) to the YAML."
 
     if "not lowercase" in msg.lower():
         return "```bash\npixi run -e dev fix-lowercase\n```"

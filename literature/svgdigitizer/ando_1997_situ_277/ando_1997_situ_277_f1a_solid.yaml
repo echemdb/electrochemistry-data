@@ -5,6 +5,8 @@ curation:
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2026-01-11
 experimental:
+  tags:
+  - BCV
   instrumentation:
     - name: PAR Model 273A
       type: potentiostat

@@ -67,6 +67,8 @@ curation:
       date: 2026-02-04
 
 experimental:
+  tags:
+  - BCV
   operationParameters:
     temperature:
       value: 25

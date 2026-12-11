@@ -9,6 +9,9 @@ source:
   citationKey: clavilier_1980_role_211
   techniques:
   - CV
+experimental:
+  tags:
+  - BCV
 system:
   type: electrochemical
   electrolyte:

@@ -42,6 +42,8 @@ system:
           - Chemically polished with a mixed solution of acetic acid and hydrogen peroxide.
           - Washed with ethanol.
 experimental:
+  tags:
+  - BCV
   operationParameters:
     temperature:
       value: rt

@@ -56,6 +56,9 @@ curation:
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-01-21
 experimental:
+  tags:
+  - BCV
+  - SHA
   operationParameters:
     temperature:
       unit: K

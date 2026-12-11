@@ -9,6 +9,9 @@ source:
   url: https://doi.org/10.1002/cphc.201900866
   techniques:
   - CV
+experimental:
+  tags:
+  - BCV
 system:
   type: electrochemical
   electrolyte:
