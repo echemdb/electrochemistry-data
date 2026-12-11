@@ -90,7 +90,7 @@ verify-all = 'python -c "from echemdb_ecdata.digitize import verify_batch_conver
 # Validation
 # ==========
 # Two umbrella tasks run all relevant checks:
-#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, and schema version stamps (for input files in literature/)
+#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, schema version stamps, and label placement in SVGs (for input files in literature/)
 #   validate-generated - JSON schema and identifiers (for generated files in data/generated/)
 # To validate against a specific metadata-schema version use e.g. `--version 0.8.0` (a release tag) or `--version main` (a branch name).
 #
@@ -115,8 +115,10 @@ validate-citation-keys = 'python -c "from echemdb_ecdata.validate import validat
 validate-units = 'python -c "from echemdb_ecdata.validate import validate_units; raise SystemExit(1 if validate_units() else 0)"'
 # Schema version stamps (every YAML in literature/ declares echemdbSchemaVersion == SCHEMA_VERSION)
 validate-schema-version-stamps = 'python -c "from echemdb_ecdata.migrate import validate_schema_version_stamps; raise SystemExit(1 if validate_schema_version_stamps() else 0)"'
+# Label placement (svgdigitizer must take the end of each marker line away from its label as the axis point)
+validate-label-placement = 'python -c "from echemdb_ecdata.labels import validate_label_placement; raise SystemExit(1 if validate_label_placement() else 0)"'
 # Umbrella tasks (used in CI)
-validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps"] }
+validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps", "validate-label-placement"] }
 validate-new-input = { args = [ { "arg" = "base_ref", "default" = "origin/main" } ], depends-on = ["validate-schema-version-stamps"], cmd = "python -c \"from echemdb_ecdata.validate import validate_new_input; validate_new_input('{{ base_ref }}')\"" }
 validate-generated = { depends-on = ["validate-svgdigitizer", "validate-raw", "validate-generated-identifiers"] }
 # Fix utilities
@@ -129,6 +131,9 @@ fix-bib-format-dry-run = 'python -c "from echemdb_ecdata.bibliography import nor
 # Auto-fix identifier mismatches (detects dir name != YAML citationKey and renames)
 fix-identifiers = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers()"'
 fix-identifiers-dry-run = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers(dry_run=True)"'
+# Move labels whose marker line svgdigitizer reads from the wrong end (see validate-label-placement)
+fix-label-placement = 'python -c "from echemdb_ecdata.labels import fix_label_placement; raise SystemExit(1 if fix_label_placement() else 0)"'
+fix-label-placement-dry-run = 'python -c "from echemdb_ecdata.labels import fix_label_placement; fix_label_placement(dry_run=True)"'
 # Rename identifiers (directories and files) after a bib key change
 # Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
 rename-identifiers = "bash util/rename_identifiers.sh"
