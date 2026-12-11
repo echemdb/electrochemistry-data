@@ -90,7 +90,8 @@ verify-all = 'python -c "from echemdb_ecdata.digitize import verify_batch_conver
 # Validation
 # ==========
 # Two umbrella tasks run all relevant checks:
-#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, and schema version stamps (for input files in literature/)
+#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, and schema version stamps (for input files in literature/).
+#                        It also moves tags labels of SVGs to their YAML (fix-svg-tags) and fails when an SVG label differs from the YAML list
 #   validate-generated - JSON schema and identifiers (for generated files in data/generated/)
 # To validate against a specific metadata-schema version use e.g. `--version 0.8.0` (a release tag) or `--version main` (a branch name).
 #
@@ -116,7 +117,7 @@ validate-units = 'python -c "from echemdb_ecdata.validate import validate_units;
 # Schema version stamps (every YAML in literature/ declares echemdbSchemaVersion == SCHEMA_VERSION)
 validate-schema-version-stamps = 'python -c "from echemdb_ecdata.migrate import validate_schema_version_stamps; raise SystemExit(1 if validate_schema_version_stamps() else 0)"'
 # Umbrella tasks (used in CI)
-validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps"] }
+validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps", "fix-svg-tags", "validate-svg-tags"] }
 validate-new-input = { args = [ { "arg" = "base_ref", "default" = "origin/main" } ], depends-on = ["validate-schema-version-stamps"], cmd = "python -c \"from echemdb_ecdata.validate import validate_new_input; validate_new_input('{{ base_ref }}')\"" }
 validate-generated = { depends-on = ["validate-svgdigitizer", "validate-raw", "validate-generated-identifiers"] }
 # Fix utilities
@@ -129,16 +130,16 @@ fix-bib-format-dry-run = 'python -c "from echemdb_ecdata.bibliography import nor
 # Auto-fix identifier mismatches (detects dir name != YAML citationKey and renames)
 fix-identifiers = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers()"'
 fix-identifiers-dry-run = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers(dry_run=True)"'
-# Rename identifiers (directories and files) after a bib key change
-# Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
-rename-identifiers = "bash util/rename_identifiers.sh"
-# Publication text and context packs (PDFs are not in the repository, see util/pull.sh)
 # Move the tags label of every SVG to experimental.tags of its YAML (tags live in the YAML only).
 # Labels that differ from an existing YAML list are reported and left for the curator.
 fix-svg-tags = 'python -c "from echemdb_ecdata.tags import move_svg_tags; raise SystemExit(1 if move_svg_tags() else 0)"'
 fix-svg-tags-dry-run = 'python -c "from echemdb_ecdata.tags import move_svg_tags; move_svg_tags(dry_run=True)"'
 # Fail on tags labels left in SVGs and on SVG curves without experimental.tags
 validate-svg-tags = 'python -c "from echemdb_ecdata.tags import validate_svg_tags; raise SystemExit(1 if validate_svg_tags() else 0)"'
+# Rename identifiers (directories and files) after a bib key change
+# Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
+rename-identifiers = "bash util/rename_identifiers.sh"
+# Publication text and context packs (PDFs are not in the repository, see util/pull.sh)
 # Write a .txt file with page markers next to every PDF in literature/ (skips up-to-date files)
 extract-pdf-text = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts()"'
 extract-pdf-text-force = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts(force=True)"'
