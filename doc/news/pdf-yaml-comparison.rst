@@ -17,4 +17,5 @@
 **Fixed:**
 
 * Fixed tags that broke the curation rules: `SHA` added for halide electrolytes (fluoride included), `UPD` added for salts of metals deposited at underpotential and written `UPD` instead of `Cu UPD`.
+* Fixed the current density of a curve calibrated on the left axis of a figure with two current axes instead of the right axis the curve belongs to.
 * Fixed figure captions found in the PDF text running on into the caption of the next figure.
