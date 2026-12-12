@@ -42,7 +42,7 @@ system:
           value: 2
         type: head shaped
       source:
-        manufacturer: Mateck
+        supplier: Mateck
       geometricElectrolyteContactArea:
         value: 0.2827
         unit: cm2
