@@ -38,9 +38,9 @@
      inkscape:window-height="1718"
      id="namedview8"
      showgrid="false"
-     inkscape:zoom="11.380552"
-     inkscape:cx="1933.4738"
-     inkscape:cy="2670.7403"
+     inkscape:zoom="0.35564225"
+     inkscape:cx="891.34516"
+     inkscape:cy="2495.4853"
      inkscape:window-x="-11"
      inkscape:window-y="-11"
      inkscape:window-maximized="1"
@@ -111,21 +111,25 @@
        id="path859" />
   </g>
   <g
-     id="g866">
+     id="g1">
     <text
        xml:space="preserve"
        style="font-style:italic;font-weight:bold;font-size:48px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold Italic';letter-spacing:0px"
-       x="1003.8177"
-       y="1965.4583"
+       x="573.3609"
+       y="2218.9607"
        id="text849"><tspan
          sodipodi:role="line"
          id="tspan847"
-         x="1003.8177"
-         y="1965.4583">j2: 1819 nA / cm2</tspan></text>
+         x="573.3609"
+         y="2218.9607">j_scale_bar: 500 nA / cm2</tspan></text>
     <path
-       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       d="m 998.1941,1954.211 374.3218,161.2902"
+       style="fill:none;stroke:#000000;stroke-width:0.999998px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 1296.5191,2226.7239 80.8303,-104.0242"
        id="path861" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.999995px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 1296.6255,2227.3108 78.3162,51.2601"
+       id="path861-8" />
   </g>
   <text
      xml:space="preserve"
