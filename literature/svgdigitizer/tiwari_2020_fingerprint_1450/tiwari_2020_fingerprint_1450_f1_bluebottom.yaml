@@ -12,6 +12,7 @@ source:
 experimental:
   tags:
   - BCV
+  - UHV-EC
   instrumentation:
     - name: potentiostat
       supplier: BioLogic
