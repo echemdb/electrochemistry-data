@@ -3,9 +3,12 @@ Locate figures on the pages of publication PDFs and render them as images.
 
 A figure is found next to its caption: every image and every cluster of vector
 drawings on the page of the caption is assigned to the nearest caption, and the
-figure is the union of the graphics of its caption plus the text labels next to them
-(axis labels, tick values, panel letters). On scanned pages, which consist of
-images only, the figure is the gap between the caption and the running text.
+figure is the union of the graphics of its caption plus the labels next to them
+(axis titles, tick values, panel letters, legends), whether they are text or text
+set as outlines. The crop shows the whole figure with all panels: a crop that holds
+a bit more (running text, a neighbouring figure) is preferred to one that misses a
+label. On scanned pages, which consist of images only, the figure is the gap between
+the caption and the running text.
 
 The crops are part of the context packs of :mod:`echemdb_ecdata.pdftext`. They are
 rendered at a higher resolution than the page images, so that axis labels stay
@@ -65,6 +68,23 @@ POSITION_PENALTY = {"above": 0, "below": 30, "side": 40}
 
 #: Text lines this close (in pt, sides and above/below) to a figure are axis labels.
 LABEL_MARGIN = (25, 40)
+
+#: Rounds of adding labels printed beyond the tick values at the sides of a figure
+#: (y axis titles, panel letters), see :func:`_add_labels`.
+LABEL_ROUNDS = 3
+
+#: Lines with letters in the font of the running text on one baseline that make
+#: a row of running text set word by word (see :func:`_word_rows`).
+MIN_ROW_WORDS = 4
+
+#: A text line that is a panel letter: ``a``, ``(b)``, ``c)``.
+PANEL_LETTER = re.compile(r"^\(?[A-Za-z]\)?$")
+
+#: Drawing clusters smaller than a graphic are labels set as outlines (tick values,
+#: titles, panel letters without a text layer), unless they are longer than this
+#: (in pt) or thinner than :data:`MIN_GLYPH_SIZE` (rules, tick marks).
+MAX_GLYPH_SIZE = 150
+MIN_GLYPH_SIZE = 1
 
 
 #: Text lines longer than this are never labels.
@@ -234,18 +254,56 @@ def find_graphics(page):
         [[50, 60, 250, 200]]
 
     """
-    area = page.rect
-    rects = [pymupdf.Rect(info["bbox"]) & area for info in page.get_image_info()]
+    rects = [pymupdf.Rect(info["bbox"]) & page.rect for info in page.get_image_info()]
+    return [rect for rect in rects + _drawing_clusters(page) if _is_graphic(rect)]
+
+
+def _is_graphic(rect):
+    """Whether a rectangle is large enough to be a graphic (see :data:`MIN_GRAPHIC_SIZE`)."""
+    return rect.width >= MIN_GRAPHIC_SIZE and rect.height >= MIN_GRAPHIC_SIZE
+
+
+def _drawing_clusters(page):
+    """Rectangles of the clusters of vector drawings, without backgrounds and frames."""
     drawings = [d for d in page.get_drawings() if not _is_white_box(d)]
-    if drawings:
-        for rect in page.cluster_drawings(drawings=drawings):
-            rect = pymupdf.Rect(rect) & area
-            if rect.get_area() < PAGE_FRACTION * area.get_area():
-                rects.append(rect)
+    if not drawings:
+        return []
+    clusters = [
+        pymupdf.Rect(rect) & page.rect
+        for rect in page.cluster_drawings(drawings=drawings)
+    ]
     return [
         rect
-        for rect in rects
-        if rect.width >= MIN_GRAPHIC_SIZE and rect.height >= MIN_GRAPHIC_SIZE
+        for rect in clusters
+        if rect.get_area() < PAGE_FRACTION * page.rect.get_area()
+    ]
+
+
+def glyph_clusters(page):
+    r"""
+    Return the rectangles of the small drawing clusters on a page that can be labels.
+
+    Some PDFs set the text of a figure as outlines: every tick value, axis title or
+    panel letter is then a small cluster of vector drawings without a text layer.
+    Clusters that are no graphic (see :func:`find_graphics`) count as such labels
+    unless they are long rules or hairlines (see :data:`MAX_GLYPH_SIZE`).
+
+    EXAMPLES::
+
+        >>> page = pymupdf.open().new_page(width=300, height=400)
+        >>> _ = page.draw_rect(pymupdf.Rect(50, 60, 250, 200), color=(0, 0, 0))
+        >>> _ = page.draw_rect(pymupdf.Rect(30, 100, 38, 140), color=(0, 0, 0))
+        >>> _ = page.draw_line((20, 300), (280, 300))
+        >>> [[round(v) for v in rect] for rect in glyph_clusters(page)]
+        [[30, 100, 38, 140]]
+
+    """
+    return [
+        rect
+        for rect in _drawing_clusters(page)
+        if not _is_graphic(rect)
+        and MIN_GLYPH_SIZE <= min(rect.width, rect.height)
+        and max(rect.width, rect.height) <= MAX_GLYPH_SIZE
     ]
 
 
@@ -360,49 +418,135 @@ def _is_label(line, text, body_size):
     return len(text) <= SHORT_LABEL_CHARS or size < 0.95 * body_size
 
 
+def _is_outer_label(line, text, body_size):
+    """
+    Whether a label can be printed beyond the tick values: a y axis title (not
+    running horizontally), a panel letter, or text smaller than the running text.
+
+    Words of running text that pdfminer splits into short lines are none of these,
+    so that the crop does not creep along them (see :func:`_add_labels`).
+    """
+    size = max(span["size"] for span in line["spans"])
+    return (
+        abs(line["dir"][1]) > 0.5
+        or PANEL_LETTER.match(text) is not None
+        or size < 0.95 * body_size
+    )
+
+
+def _word_rows(lines, body_size):
+    """
+    Return the indices of the lines that are words of running text split into one
+    line per word: all horizontal lines in the font size of the running text on a
+    baseline with at least :data:`MIN_ROW_WORDS` words of two letters or more (a row
+    of panel letters is no running text).
+    """
+    rows = {}
+    for index, (line, text) in enumerate(lines):
+        size = max(span["size"] for span in line["spans"])
+        if abs(line["dir"][1]) <= 0.5 and size >= 0.95 * body_size:
+            word = re.search("[A-Za-z]{2}", text) is not None
+            rows.setdefault(round(line["bbox"][3]), []).append((index, word))
+    words = set()
+    for baseline, row in rows.items():
+        row = row + rows.get(baseline - 1, []) + rows.get(baseline + 1, [])
+        if sum(word for _, word in row) >= MIN_ROW_WORDS:
+            words.update(index for index, _ in row)
+    return words
+
+
 def _label_lines(page):
     """
-    Yield ``(rect, rotated)`` of the text lines of a page that can be labels.
+    Yield ``(rect, outer)`` of the text lines of a page that can be labels.
 
-    ``rotated`` is true for lines that do not run horizontally (y axis titles).
+    Lines of running text are skipped, also when every word is a line of its own
+    (see :func:`_word_rows`). ``outer`` is true for labels that can be printed
+    beyond the tick values (see :func:`_is_outer_label`).
+
+    EXAMPLES:
+
+    Words of running text set one by one are no labels, the tick values are::
+
+        >>> page = pymupdf.open().new_page(width=300, height=400)
+        >>> for y in (100, 112, 124):
+        ...     for x, word in zip((40, 80, 120, 160), "words set one by".split()):
+        ...         _ = page.insert_text((x, y), word, fontsize=9)
+        >>> for x, tick in zip((40, 80, 120, 160), ("0.0", "0.2", "0.4", "0.6")):
+        ...     _ = page.insert_text((x, 300), tick, fontsize=9)
+        >>> [round(rect.y1) for rect, _ in _label_lines(page)]
+        [303, 303, 303, 303]
+
     """
     header = header_limit(page)
     heads = running_heads(page)
     body_size = _body_font_size(page)
+    lines = []
     for block in page.get_text("dict")["blocks"]:
-        lines = block.get("lines", [])
-        texts = [_line_text(line).strip() for line in lines]
-        if _is_running_text(texts):
-            continue
-        for line, text in zip(lines, texts):
-            rect = pymupdf.Rect(line["bbox"])
-            if (
-                rect.y1 > header
-                and not any(rect.intersects(head) for head in heads)
-                and _is_label(line, text, body_size)
-            ):
-                yield rect, abs(line["dir"][1]) > 0.5
+        block_lines = block.get("lines", [])
+        texts = [_line_text(line).strip() for line in block_lines]
+        if not _is_running_text(texts):
+            lines += zip(block_lines, texts)
+    words = _word_rows(lines, body_size)
+    for index, (line, text) in enumerate(lines):
+        rect = pymupdf.Rect(line["bbox"])
+        if (
+            index not in words
+            and rect.y1 > header
+            and not any(rect.intersects(head) for head in heads)
+            and _is_label(line, text, body_size)
+        ):
+            yield rect, _is_outer_label(line, text, body_size)
 
 
-def _add_labels(page, region, captions):
+def _centre(rect):
+    """The centre of a rectangle."""
+    return pymupdf.Point((rect.x0 + rect.x1) / 2, (rect.y0 + rect.y1) / 2)
+
+
+def _labels(page, blocked, others):
     """
-    Extend a figure region by the text labels next to it.
+    Return ``(rect, outer)`` of the labels on a page: text lines (see
+    :func:`_label_lines`) and text set as outlines (see :func:`glyph_clusters`,
+    all of them ``outer``).
 
-    A second pass adds rotated labels (y axis titles) that are printed beyond
-    the tick labels found in the first pass.
+    Labels that touch a rectangle of ``blocked`` (captions, running text) and labels
+    inside a rectangle of ``others`` (the graphics of other figures) are skipped.
+    """
+    header = header_limit(page)
+    heads = running_heads(page)
+    glyphs = [
+        (rect, True)
+        for rect in glyph_clusters(page)
+        if rect.y1 > header and not any(rect.intersects(head) for head in heads)
+    ]
+    return [
+        (rect, outer)
+        for rect, outer in list(_label_lines(page)) + glyphs
+        if not any(rect.intersects(other) for other in blocked)
+        and not any(_centre(rect) in other for other in others)
+    ]
+
+
+def _add_labels(region, labels):
+    """
+    Extend a figure region by the labels next to it.
+
+    The first round adds all labels within :data:`LABEL_MARGIN` of the graphics:
+    tick values, axis titles, legends. Further rounds (:data:`LABEL_ROUNDS`) add the
+    outer labels printed beyond those at the sides (y axis titles and panel letters
+    left of the tick values). They do not extend the region up or down, so that the
+    crop does not creep along a column of short lines (line numbers in the margin).
     """
     dx, dy = LABEL_MARGIN
-    labels = [
-        (rect, rotated)
-        for rect, rotated in _label_lines(page)
-        if not any(rect.intersects(caption) for caption in captions)
-    ]
     extended = pymupdf.Rect(region)
-    for only_rotated in (False, True):
-        zone = extended + (-dx, -dy, dx, dy)
-        for rect, rotated in labels:
-            centre = pymupdf.Point((rect.x0 + rect.x1) / 2, (rect.y0 + rect.y1) / 2)
-            if centre in zone and (rotated or not only_rotated):
+    zone = extended + (-dx, -dy, dx, dy)
+    for rect, _ in labels:
+        if _centre(rect) in zone:
+            extended |= rect
+    for _ in range(LABEL_ROUNDS):
+        zone = extended + (-dx, 0, dx, 0)
+        for rect, outer in labels:
+            if outer and _centre(rect) in zone:
                 extended |= rect
     return extended
 
@@ -416,6 +560,30 @@ def _clear_caption(region, caption):
     if region.y0 < caption.y1 < region.y1:
         region.y0 = caption.y1
     return region
+
+
+def _beyond_caption(rect, region, caption):
+    """
+    Whether a label lies on the far side of the caption below (or above) a figure
+    region, such as a line of the caption that is a text block of its own.
+
+    EXAMPLES::
+
+        >>> region = pymupdf.Rect(50, 60, 250, 200)
+        >>> caption = pymupdf.Rect(50, 240, 250, 250)
+        >>> _beyond_caption(pymupdf.Rect(50, 252, 80, 260), region, caption)
+        True
+        >>> _beyond_caption(pymupdf.Rect(120, 205, 150, 212), region, caption)
+        False
+
+    """
+    if _overlap(rect.x0, rect.x1, caption.x0, caption.x1) <= 0:
+        return False
+    if caption.y0 >= region.y1 - 5:
+        return rect.y0 >= caption.y0 - 1
+    if caption.y1 <= region.y0 + 5:
+        return rect.y1 <= caption.y1 + 1
+    return False
 
 
 def _scan_region(page, caption, obstacles):
@@ -456,8 +624,9 @@ def locate_figure(page, figure):
 
     Every image and cluster of vector drawings is assigned to the nearest caption
     on the page; the figure is the union of the graphics of its caption plus the
-    text labels next to them (axis labels, tick values, panel letters). On a scanned
-    page, the figure is the gap between the caption and the running text.
+    labels next to them (axis titles, tick values, panel letters, legends), as text
+    or as outlines (see :func:`_add_labels`), up to the caption. On a scanned page,
+    the figure is the gap between the caption and the running text.
 
     EXAMPLES::
 
@@ -470,6 +639,37 @@ def locate_figure(page, figure):
         ('above', [46, 56, 254, 221])
         >>> locate_figure(page, "2")
         (None, 'no caption on this page')
+
+    Labels set as outlines (small drawings) belong to the figure, also the panel
+    letter left of the y axis title, which is left of the tick values::
+
+        >>> page = pymupdf.open().new_page(width=300, height=400)
+        >>> _ = page.draw_rect(pymupdf.Rect(60, 60, 200, 180), color=(0, 0, 0))
+        >>> def glyph(x0, y0, x1, y1):
+        ...     _ = page.draw_rect(pymupdf.Rect(x0, y0, x1, y1), color=(0, 0, 0), fill=(0, 0, 0))
+        >>> for y in (60, 100, 140, 180):
+        ...     glyph(48, y - 3, 54, y + 3)  # tick values
+        >>> glyph(36, 100, 42, 140)  # y axis title
+        >>> glyph(22, 60, 32, 72)  # panel letter
+        >>> glyph(110, 195, 150, 203)  # x axis title
+        >>> _ = page.insert_text((50, 245), "Fig. 5. A voltammogram of Au(111).", fontsize=8)
+        >>> rect, position = locate_figure(page, "5")
+        >>> position, [round(v) for v in rect]
+        ('above', [18, 53, 204, 207])
+
+    Running text set word by word next to a figure is no label, not even a word
+    that looks like a panel letter::
+
+        >>> page = pymupdf.open().new_page(width=400, height=400)
+        >>> _ = page.draw_rect(pymupdf.Rect(220, 60, 380, 180), color=(0, 0, 0))
+        >>> for y in range(70, 190, 11):
+        ...     for x, word in zip((40, 80, 120, 160, 196), "the peaks shift to a".split()):
+        ...         _ = page.insert_text((x, y), word, fontsize=9)
+        >>> _ = page.insert_text((220, 205), "E / V", fontsize=6)
+        >>> _ = page.insert_text((220, 225), "Fig. 1. A voltammogram of Pt(111).", fontsize=8)
+        >>> rect, position = locate_figure(page, "1")
+        >>> position, [round(v) for v in rect]
+        ('above', [216, 56, 384, 211])
 
     """
     captions = find_caption_rects(page)
@@ -490,8 +690,22 @@ def locate_figure(page, figure):
         region = pymupdf.Rect(assigned[0][2])
         for _, _, rect in assigned[1:]:
             region |= rect
-        region = _add_labels(page, region, [rect for _, rect in captions])
-        region = _clear_caption(region + (-4, -4, 4, 4), captions[index][1])
+        others = [
+            rect
+            for other, graphics in owner.items()
+            if other not in ours
+            for _, _, rect in graphics
+        ]
+        caption = captions[index][1]
+        labels = [
+            (rect, outer)
+            for rect, outer in _labels(
+                page, [rect for _, rect in captions] + running_text, others
+            )
+            if not _beyond_caption(rect, region, caption)
+        ]
+        region = _add_labels(region, labels)
+        region = _clear_caption(region + (-4, -4, 4, 4), caption)
         positions = "+".join(sorted({position for _, position, _ in assigned}))
         return region & page.rect, positions
     return None, "no graphic next to the caption"
