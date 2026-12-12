@@ -67,4 +67,9 @@ system:
       type: single crystal
       material: Pt
       crystallographicOrientation: '111'
+      preparationProcedure:
+        description:
+          - Oriented, cut and polished down to 0.25 µm with diamond paste.
+          - Annealed and cooled down in a hydrogen and argon reductive atmosphere before each experiment.
+        comment: The paper refers to its ref. 9 for the annealing and does not state how the electrode was heated.
 echemdbSchemaVersion: 0.9.1

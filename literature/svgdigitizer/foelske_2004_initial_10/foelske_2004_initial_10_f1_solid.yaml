@@ -38,19 +38,12 @@ system:
     ph:
       value: 13
   electrodes:
-    - name: RE
-      function: reference electrode
-      type: pseudo-reference
-      material: Pt
-    - name: CE
-      function: counter electrode
-      material: Pt
     - name: WE
       function: working electrode
       type: polycrystalline
       material: Co
       crystallographicOrientation: poly
-      geometricElectrolyteContactArea:
-        value: 0.16
-        unit: cm2
+      preparationProcedure:
+        comment: The paper describes the preparation only for the Co(0001) single crystals of the STM cell and for the sputter cleaned polycrystalline samples of the cell attached to the XPS chamber. It does not link the polarization curve of polycrystalline Co in Fig. 1 to either setup.
+      comment: The paper does not say in which cell the polarization curve of Fig. 1 was recorded, so the area, counter and reference electrode of the STM cell are left out.
 echemdbSchemaVersion: 0.9.1
