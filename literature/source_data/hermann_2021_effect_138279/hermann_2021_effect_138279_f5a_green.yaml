@@ -33,7 +33,9 @@ system:
       - name: HClO4
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 7664-93-9
           smiles: Cl(=O)(=O)(=O)O
@@ -43,7 +45,9 @@ system:
       - name: H3PO4
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 7664-38-2
           smiles: OP(=O)(O)O
@@ -53,7 +57,9 @@ system:
       - name: HCOOH
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
           smiles: OC(=O)C

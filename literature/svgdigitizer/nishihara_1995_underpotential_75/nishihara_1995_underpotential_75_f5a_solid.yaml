@@ -28,7 +28,9 @@ system:
         value: 0.5
         unit: mol / l
       source:
-        supplier: Merck Suprapur
+        supplier: Merck
+        purity:
+          grade: Suprapur
       purity:
         grade: suprapur
     - name: Ar

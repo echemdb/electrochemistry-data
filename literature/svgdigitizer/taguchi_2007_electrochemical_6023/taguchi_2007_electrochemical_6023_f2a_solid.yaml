@@ -45,7 +45,9 @@ system:
         cas: 7601-90-3
         smiles: Cl(=O)(=O)(=O)O
       source:
-        supplier: Merck Suprapur
+        supplier: Merck
+        purity:
+          grade: Suprapur
   electrodes:
     - name: REF
       function: reference electrode
