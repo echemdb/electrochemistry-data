@@ -43,6 +43,7 @@ system:
         type: head shaped
       source:
         manufacturer: Mateck
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
       geometricElectrolyteContactArea:
         value: 0.2827
         unit: cm2

@@ -46,6 +46,7 @@ system:
       crystallographicOrientation: '111'
       source:
         manufacturer: Mateck
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
       shape:
         type: cylinder
         diameter:
