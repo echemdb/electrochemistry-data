@@ -42,7 +42,7 @@ system:
       material: Pt
       crystallographicOrientation: '100'
       source:
-        supplier: MaTecK GmbH
+        manufacturer: MaTecK GmbH
       shape:
         type: cylinder
         diameter:

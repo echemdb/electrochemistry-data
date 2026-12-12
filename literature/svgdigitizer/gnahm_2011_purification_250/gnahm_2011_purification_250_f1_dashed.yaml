@@ -35,7 +35,7 @@ system:
           value: 12
         type: disk
       source:
-        supplier: MaTecK GmbH
+        manufacturer: MaTecK GmbH
       preparationProcedure:
         description:
           - stored in an oven at 960°C

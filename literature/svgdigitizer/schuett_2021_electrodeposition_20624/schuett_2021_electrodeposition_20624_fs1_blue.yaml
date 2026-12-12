@@ -44,7 +44,7 @@ system:
           value: 12
         type: disk
       source:
-        supplier: MaTecK GmbH
+        manufacturer: MaTecK GmbH
   electrolyte:
     components:
       - name: MPPip-TFSI
