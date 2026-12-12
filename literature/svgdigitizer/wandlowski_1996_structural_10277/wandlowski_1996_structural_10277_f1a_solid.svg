@@ -165,12 +165,12 @@
        y="528.8595">Figure: 1a</tspan></text>
   <text
      xml:space="preserve"
-     style="font-size:80px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;letter-spacing:0px;word-spacing:0px"
-     x="5513.7871"
-     y="699.45935"
-     id="text4026"><tspan
+     style="font-size:85.3333px;line-height:1.25;font-family:sans-serif"
+     x="3063.6897"
+     y="577.2713"
+     id="text-comment-review"><tspan
        sodipodi:role="line"
-       id="tspan4024"
-       x="5513.7871"
-       y="699.45935">Tags: BCV, SHA</tspan></text>
+       id="tspan-comment-review"
+       x="3063.6897"
+       y="577.2713">comment: The first-scan peak exceeds the y-axis limits and is cut off.</tspan></text>
 </svg>

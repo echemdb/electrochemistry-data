@@ -1,6 +1,8 @@
 # This file is part of echemdb (https://github.com/echemdb/website)
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
+  tags:
+  - BCV
   instrumentation:
     - manufacturer: Ecochemie
       name: Autolab P20
@@ -17,25 +19,20 @@ system:
       crystallographicOrientation: poly
       material: Pt
       shape:
-        type: disk
+        type: wire
     - name: REF
       function: reference electrode
-      material: Li
-      shape:
-        type: wire
+      description: The reference electrode is a Pt electrode in a solution of 15 mM iodine and 60 mM NPr4+I- in the ionic liquid under study (I-/I3- couple), connected to the cell by a glass frit. Its potential is -0.195 V vs ferrocene/ferrocenium in EtMeIm+Tf2N- (caption of Figure 7).
+      material: Pt
     - name: WE
       function: working electrode
-      type: single crystal
-      crystallographicOrientation: '111'
-      material: Au
-      preparationProcedure:
-        description:
-          - Electrochemical polishing and flame annealing.
+      description: A Pt disk sealed in Pyrex tubing.
+      material: Pt
       shape:
-        diameter:
-          unit: mm
-          value: 1
         type: disk
+      geometricElectrolyteContactArea:
+        value: 0.78
+        unit: mm2
   electrolyte:
     components:
       - name: EMIm-TAc

@@ -47,6 +47,8 @@ system:
           - Transferred to the electrochemical cell under 5N argon or in a 6N nitrogen stream.
           - Hanging meniscus configuration.
 experimental:
+  tags:
+  - BCV
   operationParameters:
     temperature:
       value: 20

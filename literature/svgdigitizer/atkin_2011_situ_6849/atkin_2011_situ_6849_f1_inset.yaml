@@ -1,4 +1,6 @@
 experimental:
+  tags:
+  - BCV
   instrumentation:
     - manufacturer: Princeton Applied Research
       name: Parstat 2263

@@ -3,6 +3,7 @@
 experimental:
   tags:
     - BCV
+    - SHA
   instrumentation:
     - name: PotentiostatIV
       type: potentiostat

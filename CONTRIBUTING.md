@@ -148,7 +148,9 @@ Unlike in that workflow, the BibTeX entry goes into the shared
    - a `scan rate:` label (mandatory, possibly taken from the text or caption),
    - a `tags:` label with the type of measurement, e.g. `tags: BCV` or
      `tags: BCV, SHA`. Commonly used tags are `BCV` (blank CV), `SHA` (specific halide
-     adsorption), `COOR`, `FAOR`, `MOR`, `HER`, `OER` and `ORR`,
+     adsorption, for any halide in the electrolyte, fluoride included), `UPD`
+     (underpotential deposition, for a metal salt in the electrolyte), `COOR`, `FAOR`,
+     `MOR`, `HER`, `OER` and `ORR`,
    - a `linked:` label for other measurements shown in the same figure (e.g.
      `linked: DEMS`), if any,
    - a `comment:` label, if needed (see [Comments](#comments)).

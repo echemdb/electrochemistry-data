@@ -104,7 +104,7 @@
          sodipodi:role="line"
          id="tspan843"
          x="3159.0732"
-         y="1850.1737">j2: 1188 mA / cm2</tspan></text>
+         y="1850.1737">j2: 1188 nA / cm2</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 3618.1234,2001.9223 3152.7469,1833.303"
@@ -122,7 +122,7 @@
          sodipodi:role="line"
          id="tspan847"
          x="3270.1401"
-         y="2323.9648">j1: 0 mA / cm2</tspan></text>
+         y="2323.9648">j1: 0 nA / cm2</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 3264.5165,2309.2026 354.8158,-180.4834"
@@ -137,7 +137,7 @@
        sodipodi:role="line"
        x="3000.2058"
        y="3371.3655"
-       id="tspan891">scan rate: 20 mV / s</tspan></text>
+       id="tspan891">scan rate: 0.2 mV / s</tspan></text>
   <g
      id="g898">
     <text
@@ -177,14 +177,4 @@
        id="tspan859"
        x="3000.2737"
        y="3723.9978">Figure: 5b</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-style:italic;font-weight:bold;font-size:48px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold Italic';letter-spacing:0px"
-     x="3038.0505"
-     y="3616.6323"
-     id="text865"><tspan
-       sodipodi:role="line"
-       id="tspan863"
-       x="3038.0505"
-       y="3616.6323">tags: BCV</tspan></text>
 </svg>

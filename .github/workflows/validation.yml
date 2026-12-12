@@ -22,3 +22,10 @@ jobs:
       - name: validate input
         shell: pixi run bash -e {0}
         run: pixi run -e dev validate-input
+      - name: check that tags were moved to the YAML
+        run: |
+          if ! git diff --quiet -- literature/; then
+            git diff --stat -- literature/
+            echo "::error::Tags labels in SVGs must live in experimental.tags of the YAML. Run 'pixi run -e dev validate-input' (or fix-svg-tags) locally and commit the changes."
+            exit 1
+          fi

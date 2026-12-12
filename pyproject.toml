@@ -90,7 +90,8 @@ verify-all = 'python -c "from echemdb_ecdata.digitize import verify_batch_conver
 # Validation
 # ==========
 # Two umbrella tasks run all relevant checks:
-#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, schema version stamps, and label placement in SVGs (for input files in literature/)
+#   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, units, schema version stamps, and label placement in SVGs (for input files in literature/).
+#                        It also moves tags labels of SVGs to their YAML (fix-svg-tags) and fails when an SVG label differs from the YAML list
 #   validate-generated - JSON schema and identifiers (for generated files in data/generated/)
 # To validate against a specific metadata-schema version use e.g. `--version 0.8.0` (a release tag) or `--version main` (a branch name).
 #
@@ -118,7 +119,7 @@ validate-schema-version-stamps = 'python -c "from echemdb_ecdata.migrate import 
 # Label placement (svgdigitizer must take the end of each marker line away from its label as the axis point)
 validate-label-placement = 'python -c "from echemdb_ecdata.labels import validate_label_placement; raise SystemExit(1 if validate_label_placement() else 0)"'
 # Umbrella tasks (used in CI)
-validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps", "validate-label-placement"] }
+validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-units", "validate-schema-version-stamps", "validate-label-placement", "fix-svg-tags", "validate-svg-tags"] }
 validate-new-input = { args = [ { "arg" = "base_ref", "default" = "origin/main" } ], depends-on = ["validate-schema-version-stamps"], cmd = "python -c \"from echemdb_ecdata.validate import validate_new_input; validate_new_input('{{ base_ref }}')\"" }
 validate-generated = { depends-on = ["validate-svgdigitizer", "validate-raw", "validate-generated-identifiers"] }
 # Fix utilities
@@ -131,12 +132,29 @@ fix-bib-format-dry-run = 'python -c "from echemdb_ecdata.bibliography import nor
 # Auto-fix identifier mismatches (detects dir name != YAML citationKey and renames)
 fix-identifiers = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers()"'
 fix-identifiers-dry-run = 'python -c "from echemdb_ecdata.fix import fix_identifiers; fix_identifiers(dry_run=True)"'
+# Move the tags label of every SVG to experimental.tags of its YAML (tags live in the YAML only).
+# Labels that differ from an existing YAML list are reported and left for the curator.
+fix-svg-tags = 'python -c "from echemdb_ecdata.tags import move_svg_tags; raise SystemExit(1 if move_svg_tags() else 0)"'
+fix-svg-tags-dry-run = 'python -c "from echemdb_ecdata.tags import move_svg_tags; move_svg_tags(dry_run=True)"'
+# Fail on tags labels left in SVGs and on SVG curves without experimental.tags
+validate-svg-tags = 'python -c "from echemdb_ecdata.tags import validate_svg_tags; raise SystemExit(1 if validate_svg_tags() else 0)"'
 # Move labels whose marker line svgdigitizer reads from the wrong end (see validate-label-placement)
 fix-label-placement = 'python -c "from echemdb_ecdata.labels import fix_label_placement; raise SystemExit(1 if fix_label_placement() else 0)"'
 fix-label-placement-dry-run = 'python -c "from echemdb_ecdata.labels import fix_label_placement; fix_label_placement(dry_run=True)"'
 # Rename identifiers (directories and files) after a bib key change
 # Usage: bash util/rename_identifiers.sh OLD_NAME NEW_NAME
 rename-identifiers = "bash util/rename_identifiers.sh"
+# Publication text and context packs (PDFs are not in the repository, see util/pull.sh)
+# Write a .txt file with page markers next to every PDF in literature/ (skips up-to-date files)
+extract-pdf-text = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts()"'
+extract-pdf-text-force = 'python -c "from echemdb_ecdata.pdftext import extract_pdf_texts; extract_pdf_texts(force=True)"'
+# Captions, experimental section and figure page images of one entry, written to build/context/<entry>/
+# Usage: pixi run -e dev context-pack literature/svgdigitizer/<paper>  (or just <paper>)
+context-pack = { args = [ { "arg" = "folder" } ], cmd = "python -c \"from echemdb_ecdata.pdftext import build_context_pack; print(build_context_pack('{{ folder }}').as_posix())\"" }
+context-pack-all = 'python -c "from echemdb_ecdata.pdftext import build_context_packs; build_context_packs()"'
+# Compare units, references and values of the curated curves with the axis labels in the
+# PDF text layer, and the CSV headers and areas of source data -> build/figure-check/report.md
+check-figure-labels = 'python -c "from echemdb_ecdata.figurecheck import check_figure_labels; check_figure_labels()"'
 # Migrate literature metadata YAML files across breaking metadata-schema
 # releases using the migration engine from the metadata-schema repository
 # (mdstools). Requires the dev environment: pixi run -e dev migrate-metadata

@@ -5,6 +5,8 @@ curation:
       orcid: https://orcid.org/0000-0002-2911-2925
       date: 2023-03-18
 experimental:
+  tags:
+  - BCV
   instrumentation:
     - name: potentiostat
       type: potentiostat

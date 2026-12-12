@@ -43,6 +43,10 @@ system:
         type: head shaped
       source:
         manufacturer: Mateck
+      geometricElectrolyteContactArea:
+        value: 0.2827
+        unit: cm2
+        comment: The area of a disk with the sample diameter of 6.0 mm.
   electrolyte:
     components:
       - name: water

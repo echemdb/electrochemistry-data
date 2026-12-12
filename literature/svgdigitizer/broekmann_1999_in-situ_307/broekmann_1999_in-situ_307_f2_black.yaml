@@ -12,6 +12,7 @@ source:
 experimental:
   tags:
     - BCV
+    - SHA
 system:
   type: electrochemical
   electrolyte:

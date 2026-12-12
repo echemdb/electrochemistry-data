@@ -52,7 +52,7 @@
          sodipodi:role="line"
          id="tspan2"
          x="253.56674"
-         y="577.9726">j2: 200 uA / cm2</tspan></text>
+         y="577.9726">j2: 20 uA / cm2</tspan></text>
     <path
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-opacity:1"
        d="m 560.72542,566.84776 40.86853,85.22198"
@@ -73,7 +73,7 @@
          x="101.67587"
          y="1842.6377"
          sodipodi:role="line"
-         style="font-size:42.6667px">j1: -300 uA / cm2</tspan></text>
+         style="font-size:42.6667px">j1: -30 uA / cm2</tspan></text>
     <path
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-opacity:1"
        d="m 429.59483,1832.7478 105.81465,54.4914"
@@ -161,16 +161,4 @@
        id="tspan10"
        x="213.69159"
        y="1037.9442">figure: 4a</tspan></text>
-  <text
-     xml:space="preserve"
-     style="font-size:42.6667px;line-height:0;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
-     x="201.57942"
-     y="1102.1498"
-     id="text15"
-     inkscape:label="tags"><tspan
-       sodipodi:role="line"
-       id="tspan15"
-       x="201.57942"
-       y="1102.1498"
-       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1">tags: BCV</tspan></text>
 </svg>

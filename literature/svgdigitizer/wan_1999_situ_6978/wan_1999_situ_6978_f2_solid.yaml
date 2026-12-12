@@ -9,6 +9,9 @@ source:
   citationKey: wan_1999_situ_6978
   techniques:
   - CV
+experimental:
+  tags:
+  - BCV
 system:
   type: electrochemical
   electrolyte:

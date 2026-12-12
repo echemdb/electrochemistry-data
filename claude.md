@@ -188,6 +188,24 @@ Validation commands:
 - Schema validation requires the dev environment (`mdstools` needs Python >= 3.11);
   keep the `mdstools` git tag in `pyproject.toml` in sync with `SCHEMA_VERSION`
 
+### Publication Text and Context Packs
+
+PDFs are not in the repository (`util/pull.sh`). Search the extracted text instead of reading whole PDFs.
+
+```bash
+# Write <pdf>.txt with "=== page N ===" markers next to every PDF (skips up-to-date files)
+pixi run -e dev extract-pdf-text
+# Figure captions, experimental section, figure crops (figures/), axis labels of vector
+# figures (text layer) and figure page PNGs (pages/)
+# of one entry -> build/context/<entry>/
+# (contains no metadata from the entry's YAML/SVG, so it can be used for blind extraction)
+pixi run -e dev context-pack <paper>
+pixi run -e dev context-pack-all
+# Compare units, references and values of the curves with the axis labels in the PDF text
+# layer (vector figures), and CSV headers / I/j area of source data -> build/figure-check/report.md
+pixi run -e dev check-figure-labels
+```
+
 ### Fix Utilities
 
 ```bash
@@ -275,23 +293,23 @@ Examples:
 
 ## Agent Workflow Notes (Tagging)
 
-- **Source of truth for svgdigitizer tags**: tags are stored in `literature/svgdigitizer/**/*.svg` as a text field `tags: ...` (comma-separated).
-- **Do not rely on YAML tags for svgdigitizer**: `experimental.tags` is intentionally removed from `literature/svgdigitizer/**/*.yaml`.
+- **Tags live in the YAML only**: `experimental.tags` of each curve's YAML, for svgdigitizer and source data alike. SVGs carry no `tags:` label.
+- **New SVGs with a `tags:` label**: `pixi run -e dev validate-input` runs `fix-svg-tags` and `validate-svg-tags`, so it moves the label automatically and fails on a conflict. CI fails when a PR still contains a label (commit the moved tags). `fix-svg-tags` alone moves the label to the YAML, removes a label that repeats the YAML list, and reports labels that differ from the YAML list (the curator chooses). `pixi run -e dev validate-svg-tags` fails on labels left in SVGs and on curves without `experimental.tags`.
 - **Why digest files are generated during curation**: to review proposed tag updates before bulk edits and to document the inference rationale in a reproducible way.
 - **Do not commit internal digest artifacts** unless explicitly requested.
 
 Tag inference rules used for SVG curation:
 - Start from baseline `BCV` when no explicit reactant oxidation tag applies.
-- Add `SHA` when electrolyte components include specific halide additives (e.g., `KCl`, `NaBr`, `KI`, `CsI`; but not oxyanions like `HClO4`/`KClO4`).
+- Add `SHA` when electrolyte components include halide salts or acids, fluoride included (e.g., `KCl`, `NaBr`, `KI`, `CsI`, `NaF`; but not oxyanions like `HClO4`/`KClO4`).
+- Add `UPD` (not `Cu UPD`) when the electrolyte contains a salt of a metal deposited at underpotential (e.g., `CuSO4*5H2O`).
 - Add reactant tags based on component names: `FAOR` (formic acid/formate), `COOR` (CO), `MOR` (methanol).
+- `echemdb_ecdata.tags` implements these rules (`expected_tags`, `compare_tags`).
 - Keep reaction-focused tags (e.g., `HER`, `OER`, `ORR`) only when explicitly justified by the entry context.
 
 Practical reproducible workflow (no tables in repo docs):
-- Parse `literature/svgdigitizer/**/*.yaml` to read electrolyte component names and electrolyte type (aqueous vs ionic liquid).
-- Detect whether an SVG already has a `tags:` text node.
-- For missing tag nodes, infer tags from components and inject `tags: ...` before `</svg>`.
-- For existing tag nodes, update tag text in place and keep comma-separated format.
-- Run `pixi run -e dev validate-input` after bulk edits.
+- Read the electrolyte component names of each YAML and compare `experimental.tags` with `echemdb_ecdata.tags.compare_tags`.
+- Edit `experimental.tags` in the YAML (list, one tag per item), never an SVG label.
+- Run `pixi run -e dev validate-input` after bulk edits (it includes the tag checks).
 
 ## News Files (Changelog Fragments)
 

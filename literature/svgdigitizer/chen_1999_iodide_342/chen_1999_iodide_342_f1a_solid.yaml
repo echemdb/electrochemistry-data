@@ -88,6 +88,9 @@ curation:
       orcid: https://orcid.org/0000-0001-7119-1295
       date: 2024-06-15
 experimental:
+  tags:
+  - BCV
+  - SHA
   operationParameters:
     temperature:
       unit: deg_C

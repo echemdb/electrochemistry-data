@@ -9,6 +9,9 @@ source:
   citationKey: ganassin_2015_non-covalent_8349
   techniques:
   - CV
+experimental:
+  tags:
+  - BCV
 system:
   type: electrochemical
   electrolyte:
