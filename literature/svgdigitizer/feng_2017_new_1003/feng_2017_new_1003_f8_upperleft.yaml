@@ -47,7 +47,7 @@ system:
       function: counter electrode
       material: Pt wire
       source:
-        manufacturer: Alfa Aesar
+        supplier: Alfa Aesar
       purity:
         value: 99.9
         unit: pct

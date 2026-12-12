@@ -45,7 +45,7 @@ system:
       material: Au
       crystallographicOrientation: '111'
       source:
-        manufacturer: Mateck
+        supplier: Mateck
       shape:
         type: cylinder
         diameter:

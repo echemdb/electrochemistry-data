@@ -42,7 +42,7 @@ system:
       material: Fe
       crystallographicOrientation: '110'
       source:
-        manufacturer: Monocrystal
+        supplier: Monocrystal
       purity:
          grade: "99.9"
          unit: pct

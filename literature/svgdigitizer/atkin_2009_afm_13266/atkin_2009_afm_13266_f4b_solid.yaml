@@ -38,7 +38,7 @@ system:
           - Annealed at 350°C for 4h under vacuum in a quartz ampule.
       description: Au(111) film on mica.
       source:
-        manufacturer: Molecular Imaging
+        supplier: Molecular Imaging
   electrolyte:
     components:
       - name: EMIm-TFSI
