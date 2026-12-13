@@ -35,7 +35,7 @@ system:
         source:
           supplier: Merck Suprapur
         chemicalIdentifiers:
-          cas: 7664-93-9
+          cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
         concentration:
           value: 0.1
@@ -56,7 +56,7 @@ system:
           supplier: Merck Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
-          smiles: OC(=O)C
+          smiles: OC=O
         concentration:
           value: 0.1
           unit: mol / l
