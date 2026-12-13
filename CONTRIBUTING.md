@@ -104,8 +104,21 @@ Files of a single curve are named
 
 for example `markovic_1996_oxygen_6715_f1_111.svg`. Use `sf` instead of `f` for figures
 in the supporting information (e.g. `_sf2b_`). The figure label must match the article
-(`f2b` for Figure 2b). The curve label is short and unambiguous, e.g. a color
-(`blue`), a label from the legend (`111`), or a number (`1`).
+(`f2b` for Figure 2b). The curve label is short and unambiguous. It describes the
+curve as printed, so that the curve can be found in the figure:
+
+- Use a color (`blue`) only if no other curve in the figure has a similar color.
+  Otherwise use the property that tells the curves apart, such as a label from the
+  legend (`111` for Pt(111), `554` for Pt(554)) or a concentration printed next to the
+  curve (`01` for 0.1 mM).
+- Use the line style as printed: `solid`, `dashed`, `dotted` or `dash-dotted`. A
+  dash-dotted line is never `dashed`. If one trace covers two printed line styles,
+  name both (`solid-dashed`) and explain it in a comment.
+- Use a number only if the figure prints it next to the curve.
+- An inset without its own panel letter is named `f<figure>_inset_<curve>`
+  (`f1a_inset_solid`).
+- Panels without printed letters are counted a, b, ... from left to right, then row by
+  row. Panel letters are lowercase and without hyphens (`a1`, not `a-1`).
 
 **Everything is lowercase**: identifiers, file names and SVG labels
 (`pixi run -e dev fix-lowercase` fixes this for you).
@@ -143,14 +156,11 @@ Unlike in that workflow, the BibTeX entry goes into the shared
      such as `V vs. RHE`),
    - a scaling factor label (e.g. `j_scaling_factor: 10`) if a curve in the figure is
      scaled, e.g. "×10",
+   - a scale bar label (e.g. `j_scale_bar: 200 nA / cm2`), grouped with two lines to
+     the ends of the printed bar, if an axis has a scale bar instead of tick labels,
    - `figure: 2b` (the label as printed in the article, without the `f`),
    - `curve: <curve>` matching the file name,
    - a `scan rate:` label (mandatory, possibly taken from the text or caption),
-   - a `tags:` label with the type of measurement, e.g. `tags: BCV` or
-     `tags: BCV, SHA`. Commonly used tags are `BCV` (blank CV), `SHA` (specific halide
-     adsorption, for any halide in the electrolyte, fluoride included), `UPD`
-     (underpotential deposition, for a metal salt in the electrolyte), `COOR`, `FAOR`,
-     `MOR`, `HER`, `OER` and `ORR`,
    - a `linked:` label for other measurements shown in the same figure (e.g.
      `linked: DEMS`), if any,
    - a `comment:` label, if needed (see [Comments](#comments)).
@@ -160,6 +170,11 @@ Unlike in that workflow, the BibTeX entry goes into the shared
    [`literature/svgdigitizer/`](literature/svgdigitizer). The fields and the allowed
    values are documented in the
    [schema reference](https://echemdb.github.io/metadata-schema/).
+   List the type of measurement in `experimental.tags` of the YAML, not in the SVG.
+   Commonly used tags are `BCV` (blank CV), `SHA` (specific halide adsorption, for any
+   halide in the electrolyte, fluoride included), `UPD` (underpotential deposition, for
+   a metal salt in the electrolyte), `COOR`, `FAOR`, `MOR`, `HER`, `OER` and `ORR`.
+   `pixi run -e dev validate-input` moves a `tags:` label left in an SVG to the YAML.
 4. **Check that the data converts:**
 
    ```sh

@@ -12,6 +12,7 @@ source:
 experimental:
   tags:
   - BCV
+  - UHV-EC
   instrumentation:
     - name: potentiostat
       supplier: BioLogic
@@ -76,4 +77,4 @@ system:
           comment: 'SI: thickness 3 mm.'
       preparationProcedure:
         url: https://doi.org/10.1021/acsenergylett.9b01064
-echemdbSchemaVersion: 0.9.0
+echemdbSchemaVersion: 0.9.1

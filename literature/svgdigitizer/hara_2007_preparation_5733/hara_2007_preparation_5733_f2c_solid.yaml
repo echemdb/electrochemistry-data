@@ -71,4 +71,4 @@ system:
     preparationProcedure:
       description:
         - In a mixture of 1:1 hot H2SO4 and HNO3, followed by rinsing cycles with Milli-Q water.
-echemdbSchemaVersion: 0.9.0
+echemdbSchemaVersion: 0.9.1
