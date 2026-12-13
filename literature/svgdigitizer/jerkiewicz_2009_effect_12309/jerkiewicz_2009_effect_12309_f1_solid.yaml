@@ -49,11 +49,11 @@ system:
           unit: mol / l
         purity:
           grade: BDH Aristar
-      - name: CuSO4*H2O
+      - name: CuSO4*5H2O
         type: salt
         chemicalIdentifiers:
-          cas: 7751-45-6
-          smiles: '[Cu+2].[SO4-2].O'
+          cas: 7758-99-8
+          smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
         concentration:
           value: 5
           unit: mmol / l
