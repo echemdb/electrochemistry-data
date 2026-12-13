@@ -53,7 +53,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7601-89-0
-          smiles: '[Na+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[Na+]'
       - concentration:
           unit: mol / l
           value: 0.0001

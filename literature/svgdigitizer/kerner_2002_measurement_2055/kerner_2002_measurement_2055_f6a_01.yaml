@@ -25,7 +25,7 @@ system:
         type: acid
         chemicalIdentifiers:
           cas: 7778-74-7
-          smiles: '[K+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       - name: water
         type: solvent
         chemicalIdentifiers:

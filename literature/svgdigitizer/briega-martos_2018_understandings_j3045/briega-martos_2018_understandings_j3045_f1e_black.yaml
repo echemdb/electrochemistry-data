@@ -38,7 +38,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
-          smiles: '[K+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
     ph:
       value: 2
     type: aqueous
