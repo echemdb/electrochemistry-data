@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0  # full history needed for git diff against the base branch
       - uses: prefix-dev/setup-pixi@v0.11.3
-        with: { pixi-version: v0.72.2 }
+        with: { pixi-version: v0.86.0 }
       - name: news entries are well-formed
         run: pixi run check-news
       # Changes without a news entry (e.g. CI, typos) use a branch name starting with "silent-fix".
