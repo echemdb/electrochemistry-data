@@ -38,7 +38,7 @@ system:
       type: salt
       chemicalIdentifiers:
         cas: 7758-99-8
-        smiles: '[Cu+2].[SO4-2].O.O.O.O.O'
+        smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
       concentration:
         value: 0.2
         unit: mmol / l
