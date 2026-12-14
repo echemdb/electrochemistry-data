@@ -7,7 +7,7 @@ curation:
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: WE
@@ -53,15 +53,19 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7601-89-0
-          smiles: '[Na+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[Na+]'
       - concentration:
           unit: mol / l
           value: 0.0001
-        name: Cu
+        name: Cu2+
         purity:
           grade: 5N
-        type: salt
-        comment: Cu-ion source not provied.
+        type: solute
+        chemicalIdentifiers:
+          cas: 15158-11-9
+          inchi: InChI=1S/Cu/q+2
+          smiles: '[Cu+2]'
+        comment: The Cu2+ source is not stated in the paper.
       - name: Ar
         pressure:
           unit: bar

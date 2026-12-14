@@ -8,7 +8,7 @@ system:
       material: Au
       shape:
         type: coil
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: WE
@@ -28,7 +28,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
-          smiles: '[K+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       - name: water
         type: solvent
         chemicalIdentifiers:

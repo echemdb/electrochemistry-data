@@ -9,6 +9,7 @@ source:
   url: https://doi.org/10.1016/S0022-0728(02)01471-7
   techniques:
   - CV
+  comment: The caption of Figure 3 calls the curve of Pt(311) in pure perchloric acid the dashed line. The legend of panel b draws it dotted and the dashed line is Pt(511). The text confirms that Figure 3b shows Pt(311) in pure 0.1 M HClO4.
 experimental:
   tags:
   - BCV
@@ -33,11 +34,13 @@ system:
         value: 0.1
         unit: mol / l
       source:
-        supplier: Merck Suprapur
+        supplier: Merck
+        purity:
+          grade: Suprapur
     - name: Ar
       type: gas
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE

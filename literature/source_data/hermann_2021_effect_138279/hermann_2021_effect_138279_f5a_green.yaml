@@ -33,7 +33,9 @@ system:
       - name: HClO4
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
@@ -43,7 +45,9 @@ system:
       - name: H3PO4
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 7664-38-2
           smiles: OP(=O)(O)O
@@ -53,7 +57,9 @@ system:
       - name: HCOOH
         type: acid
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
           smiles: OC=O
@@ -104,6 +110,7 @@ source:
   figure: 5a
   curve: green
   originalFilename: 2017-03-03T13-19-23.000_0006_AUT84422.tsv
+  comment: The caption of Figure 5 calls 0.1 M HAc green. In the figure HAc is orange and green is H3PO4, as in the text, which calls phosphate green. The authors confirmed the figure.
 experimental:
   tags:
     - FAOR

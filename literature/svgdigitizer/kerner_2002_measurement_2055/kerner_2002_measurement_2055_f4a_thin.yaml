@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: WE
@@ -38,7 +38,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-80-5
-          smiles: '[K+].[K+].[SO4-2]'
+          smiles: '[O-]S(=O)(=O)[O-].[K+].[K+]'
     type: aqueous
 source:
   citationKey: kerner_2002_measurement_2055

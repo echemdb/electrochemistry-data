@@ -19,7 +19,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: leakless ag/agcl-3.4m kcl edaq electrode
     - name: WE

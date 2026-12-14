@@ -49,11 +49,13 @@ system:
           value: 0.001
           unit: mol / l
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         purity:
           grade: suprapur
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE
@@ -67,4 +69,9 @@ system:
       type: single crystal
       material: Pt
       crystallographicOrientation: '110'
+      preparationProcedure:
+        description:
+          - Oriented, cut and polished down to 0.25 µm with diamond paste.
+          - Annealed and cooled down in a hydrogen and argon reductive atmosphere before each experiment.
+        comment: The paper refers to its ref. 9 for the annealing and does not state how the electrode was heated.
 echemdbSchemaVersion: 0.9.1

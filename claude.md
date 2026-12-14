@@ -59,7 +59,7 @@ system:
         value: 0.3
         unit: cm2
     - name: CE  # Counter electrode
-    - name: REF  # Reference electrode
+    - name: RE  # Reference electrode
   electrolyte:
     components:
       - name: KOH
@@ -287,6 +287,7 @@ Examples:
 - **Naming must match** - `citationKey` in YAML must match key in `bibliography.bib`, directory name, and filename prefix
 - **DOIs live in both places** - each bib entry holds the bare `doi` (no `https://doi.org/` prefix) and each YAML holds `source.url: https://doi.org/<doi>`; `validate-bib-dois` keeps them in sync. Sources without a DOI keep their URL in the YAML only (pybtex escapes `_` in bib `url` fields when writing)
 - **Bib keys are computed** - Use `svgdigitizer.pdf.Pdf.build_identifier` + `pybtex` to derive expected keys from BibTeX entries
+- **Electrode names** - `system.electrodes[].name` is `WE`, `CE` or `RE`. Number them (`WE1`, `WE2`, `RE1`, ...) only when a curve has several electrodes with the same function
 - **Lowercase enforced** - All identifiers, filenames, and SVG labels must be lowercase (Windows compatibility)
 - **Raw data support** - `literature/source_data/` holds raw experimental data with CSV files and YAML metadata
 - **Batch conversion** - Both SVG and source data conversion run in a single Python process via `echemdb_ecdata.digitize`, avoiding per-file import overhead (~3 s/file). Full rebuild: ~30-50 s instead of ~15 min

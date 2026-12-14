@@ -19,7 +19,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       material: AgCl coated Ag wire
       shape:
@@ -36,6 +36,7 @@ system:
         type: disk
       source:
         manufacturer: MaTecK GmbH
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
       preparationProcedure:
         description:
           - stored in an oven at 960°C
