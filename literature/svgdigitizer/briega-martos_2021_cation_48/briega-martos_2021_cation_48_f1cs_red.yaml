@@ -9,7 +9,7 @@ system:
       material: Pt
       shape:
         type: coiled wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: WE

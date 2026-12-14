@@ -14,7 +14,7 @@ experimental:
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Pt
     - name: WE

@@ -19,7 +19,7 @@ system:
       material: Au
       shape:
         type: mesh
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: homemade

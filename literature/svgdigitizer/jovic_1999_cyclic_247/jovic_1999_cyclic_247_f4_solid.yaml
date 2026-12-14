@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: sheet
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: WE

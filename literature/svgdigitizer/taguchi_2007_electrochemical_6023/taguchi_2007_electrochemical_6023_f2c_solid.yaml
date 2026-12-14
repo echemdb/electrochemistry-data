@@ -49,7 +49,7 @@ system:
         purity:
           grade: Suprapur
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE
