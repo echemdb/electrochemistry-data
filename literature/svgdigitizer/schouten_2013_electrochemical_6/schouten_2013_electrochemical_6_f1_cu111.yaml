@@ -67,8 +67,8 @@ system:
       preparationProcedure:
         url: https://doi.org/10.1016/j.jelechem.2013.03.018
         description:
-          - Bead-type electrodes that were cut and polished with an accuracy down to 0.5°.
-          - Electropolished in 66% H3PO4 at 3 V versus a Cu counter electrode for 10 s, then rinsed with water before each experiment.
+          - Bead electrodes, cut and polished to within 0.5° of the orientation.
+          - Before each experiment, electropolished in 66% H3PO4 for 10 s at 3 V against a Cu counter electrode, then rinsed with water.
   electrochemicalCell:
     type: three-electrode cell
     components:

@@ -42,7 +42,7 @@ system:
       preparationProcedure:
         description:
           - High temperature annealing at about 1900°C in a nitrogen hydrogen atmosphere for 100s.
-          - Transferred to the electrochemical cell under 5N argon or in a 6N nitrogen stream.
+          - Moved to the electrochemical cell either in a stream of 6N nitrogen or under 5N argon.
           - Hanging meniscus configuration.
 experimental:
   tags:
