@@ -22,7 +22,7 @@ system:
           value: 0.01
         name: CsBr
         type: salt
-      - name: water
+      - name: H2O
         type: solvent
     type: aqueous
 source:

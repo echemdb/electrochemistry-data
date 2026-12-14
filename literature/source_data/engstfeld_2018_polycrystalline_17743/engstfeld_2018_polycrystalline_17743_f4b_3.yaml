@@ -54,7 +54,7 @@ system:
         comment: The area of a disk with the inner O-ring diameter of 4.4 mm.
   electrolyte:
     components:
-      - name: water
+      - name: H2O
         proportion:
           unit: volume percent
           value: 100

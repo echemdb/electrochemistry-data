@@ -21,7 +21,7 @@ system:
         chemicalIdentifiers:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
-      - name: water
+      - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

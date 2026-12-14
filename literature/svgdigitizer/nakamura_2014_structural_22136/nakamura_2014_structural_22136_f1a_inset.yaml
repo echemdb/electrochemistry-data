@@ -27,7 +27,7 @@ system:
           value: 0.1
         name: CsBr
         type: salt
-      - name: water
+      - name: H2O
         type: solvent
       - concentration:
           unit: mol / l

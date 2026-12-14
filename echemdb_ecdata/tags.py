@@ -21,9 +21,9 @@ and are kept as they are.
 
 EXAMPLES::
 
-    >>> expected_tags(["water", "HClO4", "KBr"])
+    >>> expected_tags(["H2O", "HClO4", "KBr"])
     ['BCV', 'SHA']
-    >>> compare_tags(["BCV"], ["water", "KCl"])
+    >>> compare_tags(["BCV"], ["H2O", "KCl"])
     ('differs', ['BCV', 'SHA'], 'KCl is a halide (SHA)')
 
 """
@@ -115,7 +115,7 @@ def halide(name):
 
     Oxyanions and ionic liquids are no halides::
 
-        >>> [halide(n) for n in ("KClO4", "HClO4", "BMIm-BF4", "KBrO3", "water")]
+        >>> [halide(n) for n in ("KClO4", "HClO4", "BMIm-BF4", "KBrO3", "H2O")]
         [None, None, None, None, None]
 
     """
@@ -134,7 +134,7 @@ def upd_metal(name):
 
     CO is no cobalt, Cs no metal of this list::
 
-        >>> [upd_metal(n) for n in ("CO", "CsF", "Cs2SO4", "water", "Ar")]
+        >>> [upd_metal(n) for n in ("CO", "CsF", "Cs2SO4", "H2O", "Ar")]
         [None, None, None, None, None]
 
     """
@@ -149,9 +149,9 @@ def reasons(components):
 
     EXAMPLES::
 
-        >>> reasons(["water", "H2SO4", "CuSO4*5H2O", "Ar"])
+        >>> reasons(["H2O", "H2SO4", "CuSO4*5H2O", "Ar"])
         {'UPD': 'CuSO4*5H2O contains Cu (UPD)', 'BCV': 'no reactant (BCV)'}
-        >>> reasons(["water", "HClO4", "HCOOH"])
+        >>> reasons(["H2O", "HClO4", "HCOOH"])
         {'FAOR': 'HCOOH is a reactant (FAOR)'}
 
     """
@@ -176,11 +176,11 @@ def expected_tags(components):
 
     EXAMPLES::
 
-        >>> expected_tags(["water", "HClO4"])
+        >>> expected_tags(["H2O", "HClO4"])
         ['BCV']
-        >>> expected_tags(["water", "NaOH", "NaF"])
+        >>> expected_tags(["H2O", "NaOH", "NaF"])
         ['BCV', 'SHA']
-        >>> expected_tags(["water", "HClO4", "CO"])
+        >>> expected_tags(["H2O", "HClO4", "CO"])
         ['COOR']
         >>> expected_tags(["BMPyr-TFSI", "Li-TFSI"])
         ['BCV']
@@ -214,17 +214,17 @@ def compare_tags(tags, components):
 
     EXAMPLES::
 
-        >>> compare_tags(["BCV", "SHA"], ["water", "HClO4", "KBr"])
+        >>> compare_tags(["BCV", "SHA"], ["H2O", "HClO4", "KBr"])
         ('agree', ['BCV', 'SHA'], 'no reactant (BCV); KBr is a halide (SHA)')
-        >>> compare_tags(["BCV", "HER", "SHA"], ["water", "NaOH", "NaBr"])[:2]
+        >>> compare_tags(["BCV", "HER", "SHA"], ["H2O", "NaOH", "NaBr"])[:2]
         ('agree', ['BCV', 'SHA', 'HER'])
-        >>> compare_tags(["BCV"], ["water", "H2SO4", "CuSO4*5H2O"])
+        >>> compare_tags(["BCV"], ["H2O", "H2SO4", "CuSO4*5H2O"])
         ('differs', ['BCV', 'UPD'], 'CuSO4*5H2O contains Cu (UPD)')
-        >>> compare_tags(["BCV", "Cu UPD"], ["water", "HClO4", "Cu"])
+        >>> compare_tags(["BCV", "Cu UPD"], ["H2O", "HClO4", "Cu"])
         ('differs', ['BCV', 'UPD'], 'spelled UPD instead of Cu UPD')
-        >>> compare_tags(["BCV", "SHA"], ["water", "HClO4"])
+        >>> compare_tags(["BCV", "SHA"], ["H2O", "HClO4"])
         ('differs', ['BCV'], 'no halide in the electrolyte (no SHA)')
-        >>> compare_tags([], ["water", "HClO4"])
+        >>> compare_tags([], ["H2O", "HClO4"])
         ('differs', ['BCV'], 'no reactant (BCV)')
 
     """
