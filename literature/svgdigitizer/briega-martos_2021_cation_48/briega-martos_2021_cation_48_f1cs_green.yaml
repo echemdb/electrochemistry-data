@@ -30,8 +30,9 @@ system:
           value: 0.1
         name: CsF
         source:
-          supplier: Alfa Aesar Puratronic
+          supplier: Alfa Aesar
           purity:
+            grade: Puratronic
             value: 99.99
             unit: pct
         type: salt

@@ -65,7 +65,9 @@ system:
           value: 0.1
         name: KOH
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
