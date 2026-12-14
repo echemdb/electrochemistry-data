@@ -39,6 +39,8 @@ system:
         manufacturer: MaTecK
       shape:
         type: cylinder
+      preparationProcedure:
+        comment: The paper recommends for Au single crystals annealing in the blue flame of a Bunsen burner or in a hydrogen flame for 2 to 3 minutes at red heat, cooling in a stream of inert gas or in air above Milli-Q water to below 100 °C, and protecting the surface with a drop of Milli-Q water. It does not state the preparation used for the curves of Fig. 5.2.1.
 source:
   citationKey: kibler_2003_preparation_1
   url: https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.080/mitarbeiter/Kibler/KiblerSingleCrystals2003.pdf

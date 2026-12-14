@@ -62,4 +62,5 @@ system:
       preparationProcedure:
         description:
           - Surfaces of crystals were polished and metallographically finished with 0.25 µm diamond paste, and sonicated in trichloroethylene, acetone and finally pure water.
+        comment: After the polish, the paper describes two preparations of the surface. One is annealing in a H2 flow at 640 K for 10 h, followed by cooling to room temperature under H2 and transfer through hydrogen-saturated water. The other is electropolishing in 85 wt% H3PO4 followed by anodic dissolution in the Na2SO4 solution. The paper does not say which one was used for this curve.
 echemdbSchemaVersion: 0.9.1
