@@ -29,7 +29,7 @@ system:
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
-      - name: water
+      - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

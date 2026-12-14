@@ -14,22 +14,20 @@ experimental:
   - BCV
   - UHV-EC
   instrumentation:
-    - name: potentiostat
-      supplier: BioLogic
+    - name: Bio-Logic SP200
+      type: potentiostat
+      manufacturer: Bio-Logic
       model: SP200
+      comment: Controlled with the EC-Lab software of Bio-Logic.
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-      - name: water
+      - name: H2O
         type: solvent
         source:
-          supplier: Merck Millipore
-        purity:
-          totalIonConductivity:
-            value: 18.2
-            unit: MOhm cm
+          refinement: Millipore
       - name: KOH
         type: base
         concentration:
@@ -37,10 +35,23 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapure
-          value: 99.995
-    comment: Measurement was done under Ar atmosphere.
+          purity:
+            grade: Suprapur
+            value: 99.995
+            unit: pct
+      - name: Ar
+        type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+    preparationProcedure:
+      description:
+        - Prepared and transferred with PFA flasks and tubing to avoid contamination from glass.
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
   electrochemicalCell:
     type: hanging meniscus cell
     cellDescription: Hanging meniscus cell for UHV-EC transfer measurements; cell body material is Kel-F as documented by related manuscript context.
@@ -51,11 +62,13 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-      type: wire
-      material: Pt
+      material: Au
+      shape:
+        type: wire
     - name: RE
       function: reference electrode
-      type: reversible hydrogen electrode
+      type: RHE
+      description: Named "RHE" in the paper.
     - name: WE
       function: working electrode
       type: single crystal
@@ -76,5 +89,9 @@ system:
           unit: mm
           comment: 'SI: thickness 3 mm.'
       preparationProcedure:
-        url: https://doi.org/10.1021/acsenergylett.9b01064
+        url: https://doi.org/10.1002/cphc.201900588
+        description:
+          - Prepared by cycles of sputtering and annealing in UHV.
+          - Tested for cleanliness and structure by STM in UHV.
+          - Transferred to the EC cell (Kel-F) without exposure to air.
 echemdbSchemaVersion: 0.9.1

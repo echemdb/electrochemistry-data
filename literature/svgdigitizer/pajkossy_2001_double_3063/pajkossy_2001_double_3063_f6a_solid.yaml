@@ -29,7 +29,7 @@ system:
           value: 0.1
         name: NaF
         type: salt
-      - name: water
+      - name: H2O
         type: solvent
     type: aqueous
 source:
