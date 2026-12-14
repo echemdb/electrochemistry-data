@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: SI Analytics
@@ -39,7 +39,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
-          smiles: '[K+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       - name: water
         type: solvent
         chemicalIdentifiers:

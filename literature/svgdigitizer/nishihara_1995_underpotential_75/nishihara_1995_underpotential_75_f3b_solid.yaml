@@ -29,14 +29,16 @@ system:
         value: 0.5
         unit: mol / l
       source:
-        supplier: Merck Suprapur
+        supplier: Merck
+        purity:
+          grade: Suprapur
       purity:
         grade: suprapur
     - name: CuSO4*5H2O
       type: salt
       chemicalIdentifiers:
         cas: 7758-99-8
-        smiles: '[Cu+2].[SO4-2].O.O.O.O.O'
+        smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
       concentration:
         value: 0.2
         unit: mmol / l
@@ -51,7 +53,7 @@ system:
           value: 99.9995
           unit: pct
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: WE

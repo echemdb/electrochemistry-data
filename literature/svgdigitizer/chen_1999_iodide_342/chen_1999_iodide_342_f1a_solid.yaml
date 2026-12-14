@@ -3,7 +3,7 @@
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE-sat
     - name: WE
@@ -27,7 +27,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
-          smiles: '[K+].[ClO4-]'
+          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       # purification: Purified by calcination, recrystallization, and drying.
         source:
           supplier: Fisher

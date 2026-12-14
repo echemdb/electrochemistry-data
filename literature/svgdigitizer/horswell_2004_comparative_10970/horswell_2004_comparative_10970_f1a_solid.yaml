@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: ring
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Hg/HgO/0.1 M NaOH
     - name: WE

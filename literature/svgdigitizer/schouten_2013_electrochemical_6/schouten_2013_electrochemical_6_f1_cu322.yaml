@@ -39,7 +39,9 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: Sigma–Aldrich TraceSelect
+          supplier: Sigma-Aldrich
+          purity:
+            grade: TraceSelect
         purity:
           grade: high purity
       - name: Argon

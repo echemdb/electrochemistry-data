@@ -44,7 +44,7 @@ system:
     - name: Ar
       type: gas
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Ag/AgCl
     - name: CE
@@ -58,7 +58,7 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
       shape:
         type: cylinder
         height:
