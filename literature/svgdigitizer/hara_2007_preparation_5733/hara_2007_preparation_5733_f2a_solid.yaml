@@ -41,7 +41,7 @@ system:
           supplier: Merck
         purity:
           grade: suprapure
-    comment: All electrolytes were deaerated with argon prior to and during each experiment.
+    comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE
       function: counter electrode
@@ -70,5 +70,5 @@ system:
     type: three compartment glass cell
     preparationProcedure:
       description:
-        - In a mixture of 1:1 hot H2SO4 and HNO3, followed by rinsing cycles with Milli-Q water.
+        - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
 echemdbSchemaVersion: 0.9.1

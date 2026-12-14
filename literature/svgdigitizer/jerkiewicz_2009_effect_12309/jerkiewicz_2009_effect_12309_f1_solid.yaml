@@ -69,7 +69,7 @@ system:
     - name: RE
       function: reference electrode
       type: RHE
-      description: H2 gas was bubbled through the reference electrode compartment in which the Pt/Pt-black electrode was immersed
+      description: Pt/Pt-black electrode in its own compartment, with H2 bubbling through that compartment.
     - name: CE
       function: counter electrode
       material: Pt
