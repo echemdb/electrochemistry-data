@@ -45,6 +45,7 @@ source:
   url: https://doi.org/10.1016/S0013-4686(02)00073-7
   techniques:
     - EIS
+  comment: The caption of Figure 3 assigns 0.1 mM KCl to a dotted line and 100 mM KCl to the thick solid line. The arrows in the figure label the thin line 0.1 M Cl- and the thick line 0.1 mM Cl-. The concentrations follow the figure.
 curation:
   process:
     - role: curator
