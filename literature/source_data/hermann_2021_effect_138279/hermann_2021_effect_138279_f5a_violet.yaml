@@ -59,7 +59,7 @@ system:
             grade: Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
-          smiles: OC(=O)C
+          smiles: OC=O
         concentration:
           value: 0.1
           unit: mol / l
