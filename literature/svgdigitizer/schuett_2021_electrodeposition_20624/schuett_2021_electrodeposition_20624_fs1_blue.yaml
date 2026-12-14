@@ -22,11 +22,11 @@ system:
         manufacturer: MaTecK GmbH
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Zn
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
         purity:
           grade: '>99.99%'
       type: sheet
@@ -45,6 +45,7 @@ system:
         type: disk
       source:
         manufacturer: MaTecK GmbH
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
   electrolyte:
     components:
       - name: MPPip-TFSI

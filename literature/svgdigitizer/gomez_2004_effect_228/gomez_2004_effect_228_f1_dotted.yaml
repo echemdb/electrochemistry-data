@@ -49,11 +49,13 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         purity:
           grade: suprapur
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE

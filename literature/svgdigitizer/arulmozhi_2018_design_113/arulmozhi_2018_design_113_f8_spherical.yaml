@@ -49,7 +49,7 @@ system:
         description:
           - Flame and oxygen annealed before measurement.
           - details see https://doi.org/10.1007/s12678-016-0331-0.
-    - name: REF
+    - name: RE
       function: reference electrode
       type: reversible hydrogen electrode
       material: Pt

@@ -19,7 +19,7 @@ system:
       material: Au
       shape:
         type: mesh
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: homemade
@@ -43,6 +43,7 @@ system:
         type: head shaped
       source:
         manufacturer: Mateck
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
       geometricElectrolyteContactArea:
         value: 0.1521
         unit: cm2
@@ -65,7 +66,9 @@ system:
           value: 0.1
         name: KOH
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3

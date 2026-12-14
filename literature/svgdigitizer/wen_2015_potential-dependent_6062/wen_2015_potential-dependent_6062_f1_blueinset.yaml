@@ -14,7 +14,7 @@ experimental:
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Pt
     - name: WE
@@ -22,7 +22,7 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       source:
-        manufacturer: Mateck
+        supplier: Mateck
       material: Au
       preparationProcedure:
         description:

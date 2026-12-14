@@ -20,7 +20,7 @@ system:
       material: Li
       shape:
         type: ring
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Li
       shape:

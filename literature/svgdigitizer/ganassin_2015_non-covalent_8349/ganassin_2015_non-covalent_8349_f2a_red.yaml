@@ -45,7 +45,7 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       source:
-        manufacturer: Mateck
+        supplier: Mateck
       preparationProcedure:
         url: https://doi.org/10.1039/C3CP51998H
       shape:
