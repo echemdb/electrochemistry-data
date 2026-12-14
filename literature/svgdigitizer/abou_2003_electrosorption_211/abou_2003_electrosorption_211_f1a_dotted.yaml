@@ -40,7 +40,7 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
-      - name: water
+      - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

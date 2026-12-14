@@ -21,7 +21,7 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
-      - name: water
+      - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

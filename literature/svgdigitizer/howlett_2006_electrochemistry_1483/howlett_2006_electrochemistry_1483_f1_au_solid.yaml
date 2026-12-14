@@ -45,7 +45,7 @@ system:
       - concentration:
           unit: ppm
           value: 30
-        name: water
+        name: H2O
         type: solute
     type: ionic liquid
 source:

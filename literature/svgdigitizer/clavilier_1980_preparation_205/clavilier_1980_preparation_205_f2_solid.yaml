@@ -17,7 +17,7 @@ system:
   electrolyte:
     type: aqueous
     components:
-      - name: water
+      - name: H2O
         type: solvent
         source:
           refinement: Millipore Super Q

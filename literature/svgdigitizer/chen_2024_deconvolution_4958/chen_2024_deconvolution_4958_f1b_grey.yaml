@@ -39,7 +39,7 @@ system:
   electrolyte:
     type: aqueous
     components:
-    - name: water
+    - name: H2O
       source:
         quality: ultrapure water
       type: solvent
