@@ -36,7 +36,7 @@ system:
             value: 99.99
             unit: pct
         type: salt
-      - name: water
+      - name: H2O
         source:
           quality: ultrapure water
         type: solvent

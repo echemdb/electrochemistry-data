@@ -624,7 +624,7 @@ def _cross_validate_with_pdf(report, yaml_data, pdf_text, svg_files):
     components = electrolyte.get("components", [])
     for comp in components:
         name = comp.get("name", "")
-        if name.lower() == "water":
+        if name.lower() in ("h2o", "water"):
             continue
         if name.lower() in all_text_lower:
             _add_ok(

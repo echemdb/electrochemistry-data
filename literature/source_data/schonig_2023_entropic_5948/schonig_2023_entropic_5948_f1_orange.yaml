@@ -39,7 +39,7 @@ system:
           - Flame annealing with butane flame
   electrolyte:
     components:
-      - name: water
+      - name: H2O
         proportion:
           unit: volume percent
           value: 100

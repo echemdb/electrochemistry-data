@@ -30,7 +30,7 @@ system:
           - Annealed in an H2-O2 flame.
   electrolyte:
     components:
-      - name: water
+      - name: H2O
         proportion:
           unit: volume percent
           value: 100
