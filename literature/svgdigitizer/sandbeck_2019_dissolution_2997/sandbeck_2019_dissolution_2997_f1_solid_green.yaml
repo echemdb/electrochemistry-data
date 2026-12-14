@@ -44,7 +44,7 @@ system:
     - name: Ar
       type: gas
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Ag/AgCl
     - name: CE

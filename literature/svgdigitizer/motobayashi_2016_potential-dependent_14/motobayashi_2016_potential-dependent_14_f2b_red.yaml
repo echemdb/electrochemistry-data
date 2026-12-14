@@ -6,7 +6,7 @@ system:
     - name: CE
       function: counter electrode
       crystallographicOrientation: poly
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: homemade

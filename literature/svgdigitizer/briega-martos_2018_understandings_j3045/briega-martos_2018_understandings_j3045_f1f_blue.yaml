@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: coil
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Ag/AgCl
     - name: WE

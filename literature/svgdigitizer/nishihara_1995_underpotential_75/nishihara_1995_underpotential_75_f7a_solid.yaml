@@ -38,7 +38,7 @@ system:
           value: 99.9995
           unit: pct
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: WE

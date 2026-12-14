@@ -15,7 +15,7 @@ experimental:
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: homemade

@@ -30,7 +30,7 @@ system:
       comment: Estimated with CurTiPot on extraction from publication using a temperature of 25°C.
     comment: The electrolyte was at room temperature.
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: CE

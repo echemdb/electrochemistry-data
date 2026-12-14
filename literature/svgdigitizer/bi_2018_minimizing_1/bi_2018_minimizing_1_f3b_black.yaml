@@ -19,7 +19,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: pseudo-reference
       material: Ag
