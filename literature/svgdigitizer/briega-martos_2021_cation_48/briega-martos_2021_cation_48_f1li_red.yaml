@@ -9,7 +9,7 @@ system:
       material: Pt
       shape:
         type: coiled wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: WE
@@ -30,8 +30,9 @@ system:
           value: 0.04
         name: LiF
         source:
-          supplier: Merck, Suprapur
+          supplier: Merck
           purity:
+            grade: Suprapur
             value: 99.99
             unit: pct
         type: salt

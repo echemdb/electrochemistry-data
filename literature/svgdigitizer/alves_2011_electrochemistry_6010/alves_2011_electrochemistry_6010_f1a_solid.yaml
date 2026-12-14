@@ -3,7 +3,7 @@
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       source:
         manufacturer: homemade
@@ -46,7 +46,9 @@ system:
           value: 0.1
         name: HClO4
         source:
-          supplier: Merck Suprapur
+          supplier: Merck
+          purity:
+            grade: Suprapur
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3

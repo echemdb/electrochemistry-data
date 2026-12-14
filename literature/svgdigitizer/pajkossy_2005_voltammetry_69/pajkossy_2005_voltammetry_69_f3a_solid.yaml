@@ -24,14 +24,16 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: Fluka puriss
+          supplier: Fluka
+          purity:
+            grade: puriss
       - name: N2
         type: gas
         purity:
           grade: 5N
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6
   electrodes:
-    - name: SCE
+    - name: RE
       function: reference electrode
       type: saturated calomel electrode
     - name: WE

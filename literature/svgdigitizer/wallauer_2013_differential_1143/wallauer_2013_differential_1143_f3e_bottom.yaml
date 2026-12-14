@@ -19,7 +19,7 @@ system:
       material: Pt
       shape:
         type: disk
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Ag/agtfsi/emim-tfsi
       source:

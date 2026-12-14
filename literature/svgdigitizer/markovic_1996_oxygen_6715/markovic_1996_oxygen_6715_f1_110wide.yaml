@@ -24,7 +24,9 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: J. T. Baker Reagent
+          supplier: J. T. Baker
+          purity:
+            grade: Reagent
   electrodes:
     - name: WE
       function: working electrode

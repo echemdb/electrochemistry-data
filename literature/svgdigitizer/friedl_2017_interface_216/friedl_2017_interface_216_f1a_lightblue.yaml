@@ -17,7 +17,7 @@ system:
       function: counter electrode
       crystallographicOrientation: poly
       material: Au
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Pt
       shape:

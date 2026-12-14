@@ -16,7 +16,7 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Pt
       shape:

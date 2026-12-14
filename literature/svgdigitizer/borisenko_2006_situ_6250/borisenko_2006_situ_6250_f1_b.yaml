@@ -19,7 +19,7 @@ system:
       material: Pt
       shape:
         type: ring
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Pt
       shape:
