@@ -19,14 +19,14 @@ system:
       crystallographicOrientation: poly
       material: Pt
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
       shape:
         type: wire
     - name: RE
       function: reference electrode
       material: Pt
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
       type: wire
     - name: WE
       function: working electrode
@@ -43,6 +43,7 @@ system:
         type: disk
       source:
         manufacturer: MaTecK GmbH
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
   electrolyte:
     components:
       - name: MPPip-TFSI

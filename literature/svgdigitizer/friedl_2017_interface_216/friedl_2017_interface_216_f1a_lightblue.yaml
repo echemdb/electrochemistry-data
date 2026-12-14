@@ -34,7 +34,7 @@ system:
           comment: Twice the radius of 3 mm given in Fig. 1a and b.
         type: disk
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
   electrolyte:
     components:
       - name: BMPyr-TFSI

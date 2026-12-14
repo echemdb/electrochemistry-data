@@ -58,7 +58,7 @@ system:
       material: Pt
       crystallographicOrientation: '110'
       source:
-        manufacturer: MaTecK GmbH
+        supplier: MaTecK GmbH
       shape:
         type: cylinder
         height:
