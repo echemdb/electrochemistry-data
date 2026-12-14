@@ -35,7 +35,7 @@ system:
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       description: 300 nm thick Au(111) film on mica.
       source:
-        manufacturer: Agilent Technologies
+        supplier: Agilent Technologies
   electrolyte:
     components:
       - name: BMPyr-TFSI

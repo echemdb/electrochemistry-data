@@ -39,6 +39,7 @@ system:
         type: hat shaped
       source:
         manufacturer: MaTecK GmbH
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
   electrolyte:
     components:
       - name: H2O

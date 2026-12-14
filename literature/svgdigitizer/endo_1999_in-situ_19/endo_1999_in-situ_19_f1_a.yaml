@@ -20,7 +20,7 @@ system:
         description:
           - Etched with H2O2 and NaCN solution.
       source:
-        manufacturer: Techno Chemics
+        supplier: Techno Chemics
   electrolyte:
     components:
       - concentration:

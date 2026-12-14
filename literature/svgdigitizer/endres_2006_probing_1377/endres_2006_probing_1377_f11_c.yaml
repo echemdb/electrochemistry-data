@@ -33,7 +33,7 @@ system:
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       description: 300 nm thick Au(111) film on mica.
       source:
-        manufacturer: Molecular Imaging
+        supplier: Molecular Imaging
   electrolyte:
     components:
       - name: EMIm-TFSI

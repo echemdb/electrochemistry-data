@@ -22,7 +22,7 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       source:
-        manufacturer: Mateck
+        supplier: Mateck
       material: Au
       preparationProcedure:
         description:
