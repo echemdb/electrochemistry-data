@@ -78,7 +78,7 @@ This performs the following checks automatically:
 - Source URL is a valid DOI
 - Electrolyte has `type` and `components`
 - Working electrode defined
-- Reference electrode metadata is only required when explicitly stated in the manuscript (or clearly attributable to the exact experiment); do not infer solely from plotted axis conversion labels. **Wording matters:** a phrase like *"all potentials are given against the RHE"* describes the potential *scale*, not necessarily the physical reference electrode used (potentials may have been converted from e.g. Ag/AgCl). Do **not** add a `REF` electrode to the YAML on the basis of such scale wording alone.
+- Reference electrode metadata is only required when explicitly stated in the manuscript (or clearly attributable to the exact experiment); do not infer solely from plotted axis conversion labels. **Wording matters:** a phrase like *"all potentials are given against the RHE"* describes the potential *scale*, not necessarily the physical reference electrode used (potentials may have been converted from e.g. Ag/AgCl). Do **not** add an `RE` electrode to the YAML on the basis of such scale wording alone.
 - Curator has ORCID
 - **Reference electrode notation:** Prefer the unitpackage reference-electrode naming
   (e.g. `Ag/AgCl-3M`, `Ag/AgCl-sat`, `Ag/AgCl-1M`, `Hg/HgO-1M-NaOH`), see
@@ -130,7 +130,7 @@ Key checks to perform by reading the PDF experimental section:
    that its omission is acceptable. Add as VERIFY item.
 5. **Preparation procedure**: Verify the description matches the paper. Check
    that comments are complete sentences ending with a period.
-6. **Reference electrode policy**: If the figure axis is transformed (e.g., plotted vs RHE) but the manuscript does not explicitly define a reference electrode for that experiment, do not force a REF addition; raise as VERIFY/comment only.
+6. **Reference electrode policy**: If the figure axis is transformed (e.g., plotted vs RHE) but the manuscript does not explicitly define a reference electrode for that experiment, do not force an `RE` addition; raise as VERIFY/comment only.
 
 ### Step 5: Generate REVIEW.md Report
 

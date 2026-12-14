@@ -47,7 +47,7 @@ system:
       source:
         supplier: Merck Suprapur
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE

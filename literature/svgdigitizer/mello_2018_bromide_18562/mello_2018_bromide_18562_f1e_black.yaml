@@ -8,7 +8,7 @@ system:
       material: Pt
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: WE

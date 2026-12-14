@@ -7,7 +7,7 @@ curation:
 system:
   type: electrochemical
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: SCE
     - name: WE

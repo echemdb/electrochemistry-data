@@ -37,7 +37,7 @@ system:
     - name: Ar
       type: gas
   electrodes:
-    - name: REF
+    - name: RE
       function: reference electrode
       type: RHE
     - name: CE

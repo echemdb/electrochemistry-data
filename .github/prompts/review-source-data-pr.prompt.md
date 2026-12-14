@@ -69,7 +69,7 @@ Verify the YAML contains the required sections and fields:
 
 #### `system` section
 - `type: electrochemical` is present
-- `electrodes` contains at least a working electrode (`WE`) and reference electrode (`REF`)
+- `electrodes` contains at least a working electrode (`WE`) and reference electrode (`RE`) (numbered `WE1`, `WE2`, ... only when a curve has several electrodes with the same function)
 - Working electrode has `material`, `crystallographicOrientation`
 - Reference electrode has `type`
 - `electrolyte` has `type` and `components`
