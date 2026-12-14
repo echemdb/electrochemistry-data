@@ -50,7 +50,7 @@ system:
     - name: CE
       function: counter electrode
       material: Au
-    - name: REF
+    - name: RE
       function: reference electrode
       type: Hg/HgO
 echemdbSchemaVersion: 0.9.1

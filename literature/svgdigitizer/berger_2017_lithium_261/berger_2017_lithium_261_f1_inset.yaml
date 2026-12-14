@@ -22,7 +22,7 @@ system:
         supplier: MaTecK GmbH
       shape:
         type: wire
-    - name: REF
+    - name: RE
       function: reference electrode
       material: Pt
       source:
