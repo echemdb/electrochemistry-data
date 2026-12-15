@@ -63,7 +63,7 @@ system:
         value: 99.99
         unit: pct
       preparationProcedure:
-        description:
+        steps:
           - POSC prepared by melting the tip of the wire using a hydrogen flame.
           - Annealed in a methane flame continuously for 24 to 48 h.
 source:
@@ -75,4 +75,4 @@ curation:
       name: Valerie Link
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2025-02-21
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

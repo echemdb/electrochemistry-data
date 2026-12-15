@@ -48,7 +48,7 @@ system:
       shape:
         type: bead shaped
       preparationProcedure:
-        description:
+        steps:
           - Annealed in a hydrogen flame for 1 min.
           - Quenched in ultrapure water.
 source:
@@ -66,9 +66,9 @@ curation:
       date: 2022-06-22
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

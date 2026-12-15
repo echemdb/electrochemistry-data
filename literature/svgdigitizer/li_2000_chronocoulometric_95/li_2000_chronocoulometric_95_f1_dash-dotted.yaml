@@ -20,7 +20,7 @@ system:
         unit: cm2
         value: 0.043
       preparationProcedure:
-        description:
+        steps:
           - A Pt single crystal bead was cut along the (111) orientation.
           - The electrode was annealed in a hydrogen+air flame.
           - Cooled in a hydrogen atmosphere.
@@ -74,10 +74,10 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
-  - SHA
+    - BCV
+    - SHA
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

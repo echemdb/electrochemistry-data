@@ -1,48 +1,48 @@
 curation:
   process:
-  - role: curator
-    name: Tobias Schmider
-    orcid: https://orcid.org/0000-0002-2911-2925
-    date: 2023-03-17
+    - role: curator
+      name: Tobias Schmider
+      orcid: https://orcid.org/0000-0002-2911-2925
+      date: 2023-03-17
 source:
   citationKey: sandbeck_2019_dissolution_2997
   url: https://doi.org/10.1002/cphc.201900866
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      type: solvent
-      chemicalIdentifiers:
-        cas: 7732-18-5
-        smiles: O
-      source:
-        refinement: PureLab Plus System, Elga
-      purity:
-        grade: ultrapure
-        totalIonConductivity:
-          value: 18.2
-          unit: MOhm cm
-    - name: HClO4
-      type: acid
-      chemicalIdentifiers:
-        cas: 7601-90-3
-        smiles: Cl(=O)(=O)(=O)O
-      concentration:
-        value: 0.1
-        unit: mol / l
-      source:
-        supplier: Merck
-      purity:
-        grade: Suprapur
-    - name: Ar
-      type: gas
+      - name: H2O
+        type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
+        source:
+          refinement: PureLab Plus System, Elga
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
+      - name: HClO4
+        type: acid
+        chemicalIdentifiers:
+          cas: 7601-90-3
+          smiles: Cl(=O)(=O)(=O)O
+        concentration:
+          value: 0.1
+          unit: mol / l
+        source:
+          supplier: Merck
+        purity:
+          grade: Suprapur
+      - name: Ar
+        type: gas
   electrodes:
     - name: RE
       function: reference electrode
@@ -68,8 +68,8 @@ system:
           value: 5
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - flame annealing in a butane torch, while glowing red hot for at least 30 s
           - cooling in Ar/H2 (ca. 40% H2) for 2 min
           - protecting surface with a drop of Ar/H2 saturated ultrapure water
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

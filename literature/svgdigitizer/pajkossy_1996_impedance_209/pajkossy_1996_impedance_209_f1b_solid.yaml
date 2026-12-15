@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '100'
       material: Au
       preparationProcedure:
-        description:
+        steps:
           - Annealed with a Bunsen burner
           - Cooled in air.
           - Quenched with Milli-Q water.
@@ -61,9 +61,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 293
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

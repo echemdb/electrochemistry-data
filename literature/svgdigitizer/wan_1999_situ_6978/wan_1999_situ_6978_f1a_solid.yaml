@@ -8,10 +8,10 @@ source:
   url: https://doi.org/10.1021/jp991112j
   citationKey: wan_1999_situ_6978
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -47,9 +47,9 @@ system:
         value: 99.999
         unit: pct
       preparationProcedure:
-        description:
+        steps:
           - Made out of a molten ball formed at the end of a Ir wire in a hydrogen-oxygen flame.
           - Mechanical polishing of the '111' surface.
           - For an ordered and clean surface a flame-annealing-quenching technique was used.
           - The detailed procedure is described in the source publication.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

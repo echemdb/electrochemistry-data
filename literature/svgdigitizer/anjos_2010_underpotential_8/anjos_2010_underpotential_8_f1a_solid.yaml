@@ -38,15 +38,15 @@ system:
       source:
         supplier: MaTecK GmbH
       preparationProcedure:
-        description:
+        steps:
           - flame annealed in a hydrogen/oxygen flame.
           - cooled in argon-hydrogen atmosphere.
           - details see https://doi.org/10.1016/S0022-0728(79)80022-4
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 293
       unit: K
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

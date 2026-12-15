@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '544'
       material: Pt
       preparationProcedure:
-        description:
+        steps:
           - Flame annealed.
           - Cooled in a hydrogen/argon atmosphere.
           - Moved to the cell, covered by a drop of ultra-pure water that was saturated with the hydrogen/argon mixture.
@@ -54,9 +54,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

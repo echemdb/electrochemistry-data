@@ -8,10 +8,10 @@ source:
   url: https://doi.org/10.1016/S0022-0728(03)00115-3
   citationKey: kunze_2003_situ_113
   techniques:
-  - CV
+    - CV
 experimental:
-  tags: 
-  - BCV
+  tags:
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -44,10 +44,10 @@ system:
       material: Cu
       crystallographicOrientation: '001'
       preparationProcedure:
-        description:
+        steps:
           - Crystals were oriented with X-ray Laue diffraction.
           - Mechanically polished with diamond spray to a final 0.25 µm grading.
           - Electropolished in 60% ortho-phosphoric acid for 5 min at 1.80 V.
           - Subsequently annealed at 1000 K for 16 h in 6N hydrogen at normal pressure.
         url: https://doi.org/10.1016/S0022-0728(03)00115-3
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

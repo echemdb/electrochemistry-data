@@ -12,7 +12,7 @@ system:
       crystallographicOrientation: '100'
       material: Au
       preparationProcedure:
-        description:
+        steps:
           - Electrodes were annealed and quenched in water. Measurements with hanging meniscus technique.
       shape:
         diameter:
@@ -54,9 +54,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 293
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

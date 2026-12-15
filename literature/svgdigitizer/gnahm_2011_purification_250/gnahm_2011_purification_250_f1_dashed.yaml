@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: Heka PG 310 USB
       type: potentiostat
@@ -38,7 +38,7 @@ system:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
       preparationProcedure:
-        description:
+        steps:
           - stored in an oven at 960°C
           - annealed for 5 min by inductive heating in N2
       geometricElectrolyteContactArea:
@@ -72,4 +72,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

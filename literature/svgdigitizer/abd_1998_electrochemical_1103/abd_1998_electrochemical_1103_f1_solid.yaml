@@ -17,7 +17,7 @@ system:
       type: poly crystal
       material: Ag
       preparationProcedure:
-        description:
+        steps:
           - Ag electrode polished mechanically with fine grade emery paper.
           - rinsed with acetone and distiled water
       geometricElectrolyteContactArea:
@@ -54,9 +54,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

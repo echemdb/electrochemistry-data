@@ -6,7 +6,7 @@ curation:
       date: 2023-03-15
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: potentiostat
       type: potentiostat
@@ -70,8 +70,8 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       preparationProcedure:
-        description:
+        steps:
           - Oriented and cut, then polished with diamond paste, finishing with 0.25 µm.
           - Annealed and cooled down in a hydrogen and argon reductive atmosphere before each experiment.
         comment: The paper refers to its ref. 9 for the annealing and does not state how the electrode was heated.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

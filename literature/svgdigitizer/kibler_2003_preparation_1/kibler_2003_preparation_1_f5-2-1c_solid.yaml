@@ -58,4 +58,4 @@ experimental:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

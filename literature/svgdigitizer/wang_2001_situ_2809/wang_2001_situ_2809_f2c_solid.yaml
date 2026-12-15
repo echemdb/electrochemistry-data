@@ -8,10 +8,10 @@ source:
   url: https://doi.org/10.1021/jp0041757
   citationKey: wang_2001_situ_2809
   techniques:
-  - CV
+    - CV
 experimental:
-  tags: 
-  - BCV
+  tags:
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -44,9 +44,9 @@ system:
           value: 9
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - Preparation was performed in UHV.
           - Sputtered with 1 keV Ar ions at room temperature. Then five cycles of oxygen adsorption and desorption.
           - Flash annealed in UHV at 1400 °C.
         url: https://doi.org/10.1016/0039-6028(75)90409-4
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -19,7 +19,7 @@ system:
         calculation: pi * (6 mm / 2)^2, from the O-ring diameter given in the publication.
         comment: 'effectiveElectrodeSurfaceArea: area of the crystal exposed to the electrolyte, defined by the O-ring gasket (diameter 6 mm, Kalrez) of the flow cell.'
       preparationProcedure:
-        description:
+        steps:
           - Sputtering and flash annealing under UHV conditions with repeated cycles of oxygen adsorption and desorption.
       shape:
         height:
@@ -72,9 +72,9 @@ curation:
       date: 2022-05-31
 experimental:
   tags:
-  - COOR
+    - COOR
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

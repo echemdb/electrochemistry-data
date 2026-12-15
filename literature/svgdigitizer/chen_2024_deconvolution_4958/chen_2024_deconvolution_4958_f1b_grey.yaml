@@ -2,14 +2,14 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
-  - manufacturer: Metrohm
-    name: PGSTAT302N
-    type: potentiostat
-  - manufacturer: Biologic
-    name: VSP-300
-    type: potentiostat
+    - manufacturer: Metrohm
+      name: PGSTAT302N
+      type: potentiostat
+    - manufacturer: Biologic
+      name: VSP-300
+      type: potentiostat
 system:
   type: electrochemical
   electrodes:
@@ -34,39 +34,39 @@ system:
           comment: Approximate value, reported as 'around 3 mm in diameter'.
         type: bead
       preparationProcedure:
-         description:
-         - flame annealing
+        steps:
+          - flame annealing
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      source:
-        quality: ultrapure water
-      type: solvent
-      chemicalIdentifiers:
-        cas: 7732-18-5
-        smiles: O
-    - concentration:
-        value: 0.1
-        unit: mol / l
-      name: HClO4
-      source:
-        supplier: Merck
-      type: acid
-      chemicalIdentifiers:
-        cas: 7601-90-3
-        smiles: Cl(=O)(=O)(=O)O
+      - name: H2O
+        source:
+          quality: ultrapure water
+        type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
+      - concentration:
+          value: 0.1
+          unit: mol / l
+        name: HClO4
+        source:
+          supplier: Merck
+        type: acid
+        chemicalIdentifiers:
+          cas: 7601-90-3
+          smiles: Cl(=O)(=O)(=O)O
 source:
   citationKey: chen_2024_deconvolution_4958
   url: https://doi.org/10.1021/acs.jpclett.4c01056
 curation:
   process:
-  - role: curator
-    name: Nadine Woelfel
-    orcid: https://orcid.org/0009-0008-1149-1534
-    date: 2025-02-11
-  - role: reviewer
-    name: Albert Engstfeld
-    orcid: https://orcid.org/0000-0002-9686-3948
-    date: 2025-08-25 
-echemdbSchemaVersion: 0.9.1
+    - role: curator
+      name: Nadine Woelfel
+      orcid: https://orcid.org/0009-0008-1149-1534
+      date: 2025-02-11
+    - role: reviewer
+      name: Albert Engstfeld
+      orcid: https://orcid.org/0000-0002-9686-3948
+      date: 2025-08-25
+echemdbSchemaVersion: 0.10.0

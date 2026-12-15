@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: pgstat 30 autolab
       type: potentiostat
@@ -31,7 +31,7 @@ system:
         unit: cm2
       material: Au
       preparationProcedure:
-        description:
+        steps:
           - Annealed in butane flame, cooled in an Ar atmosphere.
       shape:
         type: polished bead
@@ -71,4 +71,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2024-02-29
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -1,6 +1,6 @@
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - manufacturer: Princeton Applied Research
       name: Parstat 2263
@@ -33,7 +33,7 @@ system:
         unit: cm2
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       preparationProcedure:
-        description:
+        steps:
           - Annealing in a hydrogen flame.
       description: Au(111) film on mica.
       shape:
@@ -77,4 +77,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

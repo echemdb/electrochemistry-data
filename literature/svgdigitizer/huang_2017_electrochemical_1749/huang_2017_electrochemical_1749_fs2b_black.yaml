@@ -59,7 +59,7 @@ system:
         value: 0.385
         unit: cm2
       preparationProcedure:
-        description:
+        steps:
           - Mechanically and electrochemically polished, diluted acid rinsing.
         url: https://doi.org/10.1021/acscatal.6b03147
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

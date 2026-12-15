@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '111'
       material: Pt
       preparationProcedure:
-        description:
+        steps:
           - The electrode was annealed in a hydrogen or propane gas flame.
           - Cooling in N2 for about 1 min.
           - Immersed in water.
@@ -55,9 +55,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

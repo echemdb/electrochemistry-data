@@ -37,15 +37,15 @@ system:
         value: 0.283
         unit: cm2
       preparationProcedure:
-        description:
+        steps:
           - flame annealed.
           - cooled in hydrogen atmosphere.
         url: https://doi.org/10.1021/j100011a001
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 298
       unit: K
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

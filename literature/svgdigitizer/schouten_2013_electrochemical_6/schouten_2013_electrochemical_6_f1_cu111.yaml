@@ -66,15 +66,15 @@ system:
       crystallographicOrientation: '111'
       preparationProcedure:
         url: https://doi.org/10.1016/j.jelechem.2013.03.018
-        description:
+        steps:
           - Bead electrodes, cut and polished to within 0.5° of the orientation.
           - Before each experiment, electropolished in 66% H3PO4 for 10 s at 3 V against a Cu counter electrode, then rinsed with water.
   electrochemicalCell:
     type: three-electrode cell
-    components:
-      - name: glass
-        part: cell
     preparationProcedure:
-      description:
+      steps:
         - Boiled in ultra clean water.
-echemdbSchemaVersion: 0.9.1
+    parts:
+      - name: glass
+        type: cell
+echemdbSchemaVersion: 0.10.0

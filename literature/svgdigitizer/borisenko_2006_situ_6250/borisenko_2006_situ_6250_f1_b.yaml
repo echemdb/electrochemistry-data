@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: PARSTAT 2263
       type: potentiostat, galvanostat
@@ -34,7 +34,7 @@ system:
         unit: cm2
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       preparationProcedure:
-        description:
+        steps:
           - Annealed at 350 °C for 4h under vacuum.
       description: Au(111) film on mica.
       source:
@@ -77,4 +77,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

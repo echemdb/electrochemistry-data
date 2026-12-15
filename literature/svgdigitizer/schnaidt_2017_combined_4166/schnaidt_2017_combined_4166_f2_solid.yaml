@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - type: bipotentiostat
       model: AFCBP-1
@@ -26,7 +26,7 @@ system:
       crystallographicOrientation: '111'
       material: Pt
       preparationProcedure:
-        description:
+        steps:
           - The electrode was prepared under UHV conditions by sputtering the electrode surface and subsequent controlled heating and cooling cycles, including oxygen adsorption during the cooling process.
           - The final step only involved controlled heating and cooling.
       shape:
@@ -85,4 +85,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-05-23
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

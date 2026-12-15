@@ -65,8 +65,8 @@ system:
         unit: mm2
       crystallographicOrientation: '111'
       preparationProcedure:
-        description:
+        steps:
           - Oriented surface polished with fine alumina down to 0.05 µm.
           - Rinsed with ultrapure water and transfered protected by a water droplet.
           - Rinsed with ultrapure water and transfered protected by a water droplet.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

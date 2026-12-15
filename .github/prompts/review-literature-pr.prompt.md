@@ -89,7 +89,7 @@ This performs the following checks automatically:
   on unitpackage to add that entry. **Use the same notation in both places:** the YAML `RE` `type`
   and the SVG potential-axis labels (`E1`/`E2`, e.g. `E1: -0.8 V vs Ag/AgCl-3M`) must agree.
 - **`description:` list items are capitalized full sentences.** Each entry in a `description:` list
-  (e.g. `preparationProcedure.description`, electrolyte/system comments) is a sentence: start it with a
+  (e.g. `preparationProcedure.steps`, electrolyte/system comments) is a sentence: start it with a
   capital letter and end it with a period. These free-text fields are not machine-parsed, so unit
   symbols such as `°C` may be written directly.
 - **DOIs/URLs belong in a `url` key, not in a `description` sentence.** If a `description:` list item is

@@ -46,7 +46,7 @@ system:
           unit: mm
           value: 12
       preparationProcedure:
-        description:
+        steps:
           - Annealed in a hydrogen flame for 6 min.
           - Cooled down in nitrogen stream.
       comment: The paper describes only the STM setup, in which two Pt wires served as counter and reference electrode. It does not say whether the CVs were recorded in the same cell, so the counter and reference electrode are left out.
@@ -68,9 +68,9 @@ curation:
       date: 2025-08-23
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

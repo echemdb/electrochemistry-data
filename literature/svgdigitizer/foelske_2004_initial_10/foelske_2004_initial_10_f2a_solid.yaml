@@ -8,9 +8,9 @@ source:
   url: https://doi.org/10.1016/j.susc.2003.12.059
   citationKey: foelske_2004_initial_10
   techniques:
-  - CV
+    - CV
 experimental:
-  tags: 
+  tags:
     - BCV
 system:
   type: electrochemical
@@ -54,7 +54,7 @@ system:
         value: 0.16
         unit: cm2
       preparationProcedure:
-        description:
+        steps:
           - Oriented by Laue diffraction, mechanically and chemically polished.
           - Annealed at 653 K for 48 h in ultrapure hydrogen (6 N) at normal pressure (1 atm).
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '111'
       material: Ag
       preparationProcedure:
-        description:
+        steps:
           - Ag surface prepared with NaCN/H2O2 etching.
           - Annealing in an H2 flame under Ar.
   electrolyte:
@@ -60,10 +60,10 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
-  - SHA
+    - BCV
+    - SHA
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0
