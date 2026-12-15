@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '100'
       material: Ag
       preparationProcedure:
-        description:
+        steps:
           - Etched with H2O2 and NaCN solution.
       source:
         supplier: Techno Chemics
@@ -62,11 +62,11 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
-  - HER
-  - SHA
+    - BCV
+    - HER
+    - SHA
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -37,7 +37,7 @@ system:
         comment: Value confirmed by the authors; it is not reported in the publication or its SI.
       material: Au
       preparationProcedure:
-        description:
+        steps:
           - Flame annealing with butane flame
       shape:
         height:
@@ -107,4 +107,4 @@ curation:
       orcid: https://orcid.org/0000-0002-4470-6705
       date: 2026-03-10
 
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

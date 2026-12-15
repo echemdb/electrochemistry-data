@@ -5,13 +5,13 @@ curation:
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2026-02-08
 source:
-  url:  https://doi.org/10.1021/acs.jpclett.9b03728
+  url: https://doi.org/10.1021/acs.jpclett.9b03728
   citationKey: tiwari_2020_fingerprint_1450
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: Bio-Logic SP200
       type: potentiostat
@@ -44,7 +44,7 @@ system:
           value: 100
           unit: volume percent
     preparationProcedure:
-      description:
+      steps:
         - Prepared and transferred with PFA flasks and tubing to avoid contamination from glass.
   atmosphere:
     type: gas
@@ -54,9 +54,9 @@ system:
   electrochemicalCell:
     type: conventional PTFE cell
     cellDescription: Conventional electrochemical PTFE cell used for the top-row measurements after brief air transfer.
-    components:
+    parts:
       - name: cell body
-        part: vessel
+        type: vessel
         description: Conventional PTFE electrochemical cell body.
   electrodes:
     - name: CE
@@ -88,8 +88,8 @@ system:
           unit: mm
           comment: 'SI: thickness 3 mm.'
       preparationProcedure:
-        description:
+        steps:
           - Electropolished for 60 s at 2.0 V vs. RHE in 66% H3PO4.
           - Rinsed with Millipore water (18.2 MOhm cm).
           - Exposed briefly to air on the way from electropolishing to the CV measurement.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -97,7 +97,7 @@ system:
           value: 4
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - oval shape with 4 and 3.95 mm diameter
   electrochemicalCell:
     type: beaker cell
@@ -140,4 +140,4 @@ dataDescription:
       reference: MSE-sat
     - name: I
       unit: A
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

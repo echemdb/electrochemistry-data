@@ -47,7 +47,7 @@ system:
           value: 0.4
           unit: cm
       preparationProcedure:
-        description:
+        steps:
           - flame annealed in a propane flame
           - cooled in an Ar atmosphere
           - mounted in the RRDE setup
@@ -68,9 +68,9 @@ curation:
 
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

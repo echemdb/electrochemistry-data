@@ -38,13 +38,13 @@ system:
       source:
         supplier: MaTeck Co.
       preparationProcedure:
-        description:
+        steps:
           - Chemically polished with a mixed solution of acetic acid and hydrogen peroxide.
           - Washed with ethanol.
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: rt
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

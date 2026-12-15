@@ -12,7 +12,7 @@ system:
       crystallographicOrientation: '100'
       material: Ag
       preparationProcedure:
-        description:
+        steps:
           - Etched with chromic acid.
           - Annealed in H2/Ar in an induction heating furnace.
   electrolyte:
@@ -49,10 +49,10 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
-  - SHA
+    - BCV
+    - SHA
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -8,10 +8,10 @@ source:
   url: https://doi.org/10.2355/isijinternational.40.702
   citationKey: hirai_2000_situ_702
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -44,11 +44,11 @@ system:
       source:
         supplier: Monocrystal
       purity:
-         grade: "99.9"
-         unit: pct
+        grade: "99.9"
+        unit: pct
       preparationProcedure:
-        description:
+        steps:
           - Created from a single crystalline rod.
           - Orientation by Laue backscattering, mechanically polished and etched.
           - details see https://doi.org/10.2355/isijinternational.40.702
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

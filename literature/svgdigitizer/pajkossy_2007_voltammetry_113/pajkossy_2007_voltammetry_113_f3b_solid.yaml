@@ -45,14 +45,14 @@ system:
           value: 4.0
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - High temperature annealing at about 1900°C in a nitrogen-hydrogen atmosphere for 1 min.
           - Cool down in the gas stream for 2 min.
           - Transferred to the electrochemical cell under protecting gas stream.
           - Hanging meniscus configuration.
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 20
@@ -60,4 +60,4 @@ experimental:
       uncertainty:
         value: 1.0
         unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

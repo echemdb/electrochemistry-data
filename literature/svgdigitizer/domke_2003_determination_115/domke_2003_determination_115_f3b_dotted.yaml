@@ -1,44 +1,44 @@
 curation:
   process:
-  - role: curator
-    name: Tobias Schmider
-    orcid: https://orcid.org/0000-0002-2911-2925
-    date: 2023-03-15
+    - role: curator
+      name: Tobias Schmider
+      orcid: https://orcid.org/0000-0002-2911-2925
+      date: 2023-03-15
 source:
   citationKey: domke_2003_determination_115
   url: https://doi.org/10.1016/S0022-0728(02)01471-7
   techniques:
-  - CV
+    - CV
   comment: The caption of Figure 3 calls the curve of Pt(311) in pure perchloric acid the dashed line. The legend of panel b draws it dotted and the dashed line is Pt(511). The text confirms that Figure 3b shows Pt(311) in pure 0.1 M HClO4.
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      type: solvent
-      chemicalIdentifiers:
-        cas: 7732-18-5
-        smiles: O
-      source:
-        refinement: Millipore Milli Q
-    - name: HClO4
-      type: acid
-      chemicalIdentifiers:
-        cas: 7601-90-3
-        smiles: Cl(=O)(=O)(=O)O
-      concentration:
-        value: 0.1
-        unit: mol / l
-      source:
-        supplier: Merck
-        purity:
-          grade: Suprapur
-    - name: Ar
-      type: gas
+      - name: H2O
+        type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
+        source:
+          refinement: Millipore Milli Q
+      - name: HClO4
+        type: acid
+        chemicalIdentifiers:
+          cas: 7601-90-3
+          smiles: Cl(=O)(=O)(=O)O
+        concentration:
+          value: 0.1
+          unit: mol / l
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+      - name: Ar
+        type: gas
   electrodes:
     - name: RE
       function: reference electrode
@@ -57,7 +57,7 @@ system:
         purity:
           grade: 5N
       preparationProcedure:
-        description:
-          - heating for 10 s in a gas-oxygen flame 
+        steps:
+          - heating for 10 s in a gas-oxygen flame
           - cooled in a reductive atmosphere (H2+Ar)
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

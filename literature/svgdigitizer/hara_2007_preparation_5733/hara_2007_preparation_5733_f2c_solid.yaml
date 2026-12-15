@@ -59,7 +59,7 @@ system:
           value: 99.999
           unit: pct
       preparationProcedure:
-        description:
+        steps:
           - Pd wire etched in aqua regia, rinsed with Milli-Q water and dried.
           - Forming of liquid bead by using an electron beam in a vacuum chamber.
           - Polishing of the bead to achieve the desired surface orientation.
@@ -69,6 +69,6 @@ system:
   electrochemicalCell:
     type: three compartment glass cell
     preparationProcedure:
-      description:
+      steps:
         - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

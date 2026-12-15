@@ -6,8 +6,8 @@ curation:
       date: 2023-03-18
 experimental:
   tags:
-  - BCV
-  - UPD
+    - BCV
+    - UPD
   instrumentation:
     - name: potentiostat-galvanostat
       type: potentiostat-galvanostat
@@ -96,8 +96,8 @@ system:
           unit: cm2
         comment: Determined in air. The authors estimate the uncertainty of the area in contact with the electrolyte to be 0.0005-0.0010 cm2.
       preparationProcedure:
-        description:
+        steps:
           - Annealing the Pt(111) electrode in a H2/O2 flame. Cooling in Ar/H2 (2:1) gas atmosphere. Protecting the Pt(111) surface with droplet of high purity water.
   electrochemicalCell:
     type: glass cell
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

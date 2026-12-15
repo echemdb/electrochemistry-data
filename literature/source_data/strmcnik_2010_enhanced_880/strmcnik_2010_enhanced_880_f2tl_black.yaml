@@ -37,7 +37,7 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       preparationProcedure:
-        description:
+        steps:
           - Inductively heated in a mixed 3% hydrogen / argon atmosphere at 1100 K for 10 min.
           - Cooled slowly in that atmosphere.
           - Covered with a droplet of MilliQ water.
@@ -82,4 +82,4 @@ curation:
       orcid: https://orcid.org/0009-0002-2217-7782
       date: 2026-07-01
 
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

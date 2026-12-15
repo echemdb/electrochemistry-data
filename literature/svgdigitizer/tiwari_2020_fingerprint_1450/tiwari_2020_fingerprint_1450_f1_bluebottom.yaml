@@ -5,14 +5,14 @@ curation:
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2026-03-18
 source:
-  url:  https://doi.org/10.1021/acs.jpclett.9b03728
+  url: https://doi.org/10.1021/acs.jpclett.9b03728
   citationKey: tiwari_2020_fingerprint_1450
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
-  - UHV-EC
+    - BCV
+    - UHV-EC
   instrumentation:
     - name: Bio-Logic SP200
       type: potentiostat
@@ -45,7 +45,7 @@ system:
           value: 100
           unit: volume percent
     preparationProcedure:
-      description:
+      steps:
         - Prepared and transferred with PFA flasks and tubing to avoid contamination from glass.
   atmosphere:
     type: gas
@@ -55,9 +55,9 @@ system:
   electrochemicalCell:
     type: hanging meniscus cell
     cellDescription: Hanging meniscus cell for UHV-EC transfer measurements; cell body material is Kel-F as documented by related manuscript context.
-    components:
+    parts:
       - name: cell body
-        part: vessel
+        type: vessel
         description: Kel-F hanging meniscus cell body.
   electrodes:
     - name: CE
@@ -90,8 +90,8 @@ system:
           comment: 'SI: thickness 3 mm.'
       preparationProcedure:
         url: https://doi.org/10.1002/cphc.201900588
-        description:
+        steps:
           - Prepared by cycles of sputtering and annealing in UHV.
           - Tested for cleanliness and structure by STM in UHV.
           - Transferred to the EC cell (Kel-F) without exposure to air.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -1,57 +1,57 @@
 curation:
   process:
-  - role: curator
-    name: Tobias Schmider
-    orcid: https://orcid.org/0000-0002-2911-2925
-    date: 2023-03-17
+    - role: curator
+      name: Tobias Schmider
+      orcid: https://orcid.org/0000-0002-2911-2925
+      date: 2023-03-17
 source:
   citationKey: nishihara_1995_underpotential_75
   url: https://doi.org/10.1016/0022-0728(94)03803-B
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
-  - UPD
+    - BCV
+    - UPD
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      type: solvent
-    - name: H2SO4
-      type: acid
-      chemicalIdentifiers:
-        cas: 7664-93-9
-        smiles: OS(=O)(=O)O
-      concentration:
-        value: 0.5
-        unit: mol / l
-      source:
-        supplier: Merck
+      - name: H2O
+        type: solvent
+      - name: H2SO4
+        type: acid
+        chemicalIdentifiers:
+          cas: 7664-93-9
+          smiles: OS(=O)(=O)O
+        concentration:
+          value: 0.5
+          unit: mol / l
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
         purity:
-          grade: Suprapur
-      purity:
-        grade: suprapur
-    - name: CuSO4*5H2O
-      type: salt
-      chemicalIdentifiers:
-        cas: 7758-99-8
-        smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
-      concentration:
-        value: 0.2
-        unit: mmol / l
-      source:
-        supplier: Aldrich
-      purity:
-        grade: 5N
-    - name: Ar
-      type: gas
-      source:
+          grade: suprapur
+      - name: CuSO4*5H2O
+        type: salt
+        chemicalIdentifiers:
+          cas: 7758-99-8
+          smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
+        concentration:
+          value: 0.2
+          unit: mmol / l
+        source:
+          supplier: Aldrich
         purity:
-          value: 99.9995
-          unit: pct
+          grade: 5N
+      - name: Ar
+        type: gas
+        source:
+          purity:
+            value: 99.9995
+            unit: pct
   electrodes:
     - name: RE
       function: reference electrode
@@ -62,7 +62,7 @@ system:
       material: Pt
       crystallographicOrientation: '955'
       preparationProcedure:
-        description:
+        steps:
           - Annealing in a hydrogen/air flame.
           - Quenched in hydrogen-bubbled water under an argon atmosphere.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

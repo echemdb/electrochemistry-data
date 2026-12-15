@@ -1,12 +1,12 @@
 curation:
   process:
-  - role: curator
-    name: Tobias Schmider
-    orcid: https://orcid.org/0000-0002-2911-2925
-    date: 2023-03-17
+    - role: curator
+      name: Tobias Schmider
+      orcid: https://orcid.org/0000-0002-2911-2925
+      date: 2023-03-17
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: potentiostat
       type: potentiostat
@@ -21,33 +21,33 @@ source:
   citationKey: taguchi_2007_electrochemical_6023
   url: https://doi.org/10.1016/j.electacta.2007.03.057
   techniques:
-  - CV
+    - CV
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      type: solvent
-      chemicalIdentifiers:
-        cas: 7732-18-5
-        smiles: O
-      source:
-        refinement: Elga Purelab Ultra
-        purity:
-          grade: ultra-pure
-          totalIonConductivity:
-            value: 18.2
-            unit: MOhm cm
-    - name: HClO4
-      type: acid
-      chemicalIdentifiers:
-        cas: 7601-90-3
-        smiles: Cl(=O)(=O)(=O)O
-      source:
-        supplier: Merck
-        purity:
-          grade: Suprapur
+      - name: H2O
+        type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
+        source:
+          refinement: Elga Purelab Ultra
+          purity:
+            grade: ultra-pure
+            totalIonConductivity:
+              value: 18.2
+              unit: MOhm cm
+      - name: HClO4
+        type: acid
+        chemicalIdentifiers:
+          cas: 7601-90-3
+          smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
   electrodes:
     - name: RE
       function: reference electrode
@@ -69,8 +69,8 @@ system:
         purity:
           grade: 4N
       preparationProcedure:
-        description:
+        steps:
           - flame-annealing
           - cooling in a gas stream of H2/Ar
           - quenching with ultra-pure water saturated by with H2/Ar gas
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

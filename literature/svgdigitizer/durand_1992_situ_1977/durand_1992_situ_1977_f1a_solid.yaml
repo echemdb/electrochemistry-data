@@ -26,7 +26,7 @@ system:
           value: 3
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - Annealed in an H2-O2 flame.
   electrolyte:
     components:
@@ -88,10 +88,10 @@ source:
     - EXAFS
 experimental:
   tags:
-  - BCV
-  - UPD
+    - BCV
+    - UPD
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

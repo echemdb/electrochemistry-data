@@ -1,45 +1,45 @@
 curation:
   process:
-  - role: curator
-    name: Tobias Schmider
-    orcid: https://orcid.org/0000-0002-2911-2925
-    date: 2023-03-18
+    - role: curator
+      name: Tobias Schmider
+      orcid: https://orcid.org/0000-0002-2911-2925
+      date: 2023-03-18
 source:
   citationKey: gomez_1993_electrochemical_189
   url: https://doi.org/10.1016/0022-0728(93)80333-D
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
     type: aqueous
     components:
-    - name: H2O
-      type: solvent
-      chemicalIdentifiers:
-        cas: 7732-18-5
-        smiles: O
-      source:
-        refinement: Millipore-Super Q
-      purity:
-        grade: ultrapure
-    - name: H2SO4
-      type: acid
-      chemicalIdentifiers:
-        cas: 7664-93-9
-        smiles: OS(=O)(=O)O
-      concentration:
-        value: 0.5
-        unit: mol / l
-      source:
-        supplier: Merck
-      purity:
-        grade: suprapur
-    - name: Ar
-      type: gas
+      - name: H2O
+        type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
+        source:
+          refinement: Millipore-Super Q
+        purity:
+          grade: ultrapure
+      - name: H2SO4
+        type: acid
+        chemicalIdentifiers:
+          cas: 7664-93-9
+          smiles: OS(=O)(=O)O
+        concentration:
+          value: 0.5
+          unit: mol / l
+        source:
+          supplier: Merck
+        purity:
+          grade: suprapur
+      - name: Ar
+        type: gas
   electrodes:
     - name: RE
       function: reference electrode
@@ -50,6 +50,6 @@ system:
       material: Pt
       crystallographicOrientation: '110'
       preparationProcedure:
-        description:
+        steps:
           - Annealed in a gas-oxygen flame. Cooled in air to 200-300 °C, then covered with a water drop equilibrated with air.
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -40,14 +40,14 @@ system:
         supplier: MaTecK GmbH
       crystallographicOrientation: '111'
       preparationProcedure:
-        description:
+        steps:
           - High temperature annealing at about 1900°C in a nitrogen hydrogen atmosphere for 100s.
           - Moved to the electrochemical cell either in a stream of 6N nitrogen or under 5N argon.
           - Hanging meniscus configuration.
 experimental:
   tags:
-  - BCV
-  - SHA
+    - BCV
+    - SHA
   operationParameters:
     temperature:
       value: 20
@@ -55,4 +55,4 @@ experimental:
       uncertainty:
         value: 1.0
         unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

@@ -50,7 +50,7 @@ system:
           value: 4
           unit: mm
       preparationProcedure:
-        description:
+        steps:
           - Annealed in hydrogen or bunsen burner flame.
           - Cooled down in N2 for 1 min.
 source:
@@ -64,9 +64,9 @@ curation:
       date: 2023-02-04
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 20
       unit: deg_C
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

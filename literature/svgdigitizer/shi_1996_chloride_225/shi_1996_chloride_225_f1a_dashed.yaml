@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: '111'
       material: Au
       preparationProcedure:
-        description:
+        steps:
           - The Au electrode was prepared by flame annealing.
   electrolyte:
     components:
@@ -50,9 +50,9 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0

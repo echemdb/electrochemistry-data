@@ -8,10 +8,10 @@ source:
   url: https://doi.org/10.1016/S0022-0728(79)80022-4
   citationKey: clavilier_1980_preparation_205
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -43,7 +43,7 @@ system:
         purity:
           grade: 5 N
       preparationProcedure:
-        description:
+        steps:
           - Annealing and protecting the electrode surface with a droplet of ultra-pure water.
       shape:
         diameter:
@@ -51,4 +51,4 @@ system:
           unit: mm
           comment: Approximate diameter of the single-crystal bead.
 
-echemdbSchemaVersion: 0.9.1
+echemdbSchemaVersion: 0.10.0
