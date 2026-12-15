@@ -35,7 +35,14 @@ system:
       preparationProcedure:
         description:
           - Annealing in a hydrogen flame.
-      description: 300 nm thick Au(111) film on mica.
+      description: Au(111) film on mica.
+      shape:
+        height:
+          value: 300
+          unit: nm
+          comment: Film thickness.
+      source:
+        supplier: Agilent
   electrolyte:
     components:
       - name: BMPyr-FAP

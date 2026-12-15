@@ -27,12 +27,17 @@ system:
       type: microreference
     - name: WE
       function: working electrode
-      type: single crystal
+      type: highly oriented thin film
       crystallographicOrientation: '111'
       material: Au
-      description: Au on mica
+      description: Au(111) film on mica.
+      shape:
+        height:
+          value: 200
+          unit: nm
+          comment: Film thickness, given as approximately 200 nm in the publication.
       source:
-        manufacturer: agilent technologies or phasis
+        supplier: Agilent Technologies or Phasis
   electrolyte:
     components:
       - name: BMPyr-TFSI

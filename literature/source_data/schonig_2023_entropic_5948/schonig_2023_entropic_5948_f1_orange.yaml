@@ -37,6 +37,11 @@ system:
       preparationProcedure:
         description:
           - Flame annealing with butane flame
+      shape:
+        height:
+          value: 200
+          unit: nm
+          comment: Film thickness.
   electrolyte:
     components:
       - name: H2O
