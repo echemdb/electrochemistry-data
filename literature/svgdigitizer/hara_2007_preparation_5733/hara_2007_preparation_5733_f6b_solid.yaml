@@ -27,6 +27,7 @@ system:
           steps:
             - Purified with a Milli-Q system.
         purity:
+          grade: ultrapure
           totalOrganicCarbon:
             value: 3
             unit: ppb

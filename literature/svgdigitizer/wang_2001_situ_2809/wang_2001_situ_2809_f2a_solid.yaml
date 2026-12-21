@@ -22,6 +22,8 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Millipore Milli-Q UV-Plus system.
+        purity:
+          grade: ultrapure
       - name: HClO4
         type: acid
         concentration:

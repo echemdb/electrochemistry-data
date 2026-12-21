@@ -19,6 +19,8 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
+        purity:
+          grade: ultrapure
       - name: HCl
         type: salt
         concentration:

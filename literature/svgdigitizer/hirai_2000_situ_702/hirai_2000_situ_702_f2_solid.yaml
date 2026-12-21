@@ -22,6 +22,8 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
+        purity:
+          grade: ultrapure
       - name: Na2SO4
         type: salt
         concentration:

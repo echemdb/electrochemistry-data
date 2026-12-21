@@ -31,6 +31,7 @@ system:
           steps:
             - Purified with a Millipore MilliQ gradient A10 system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm

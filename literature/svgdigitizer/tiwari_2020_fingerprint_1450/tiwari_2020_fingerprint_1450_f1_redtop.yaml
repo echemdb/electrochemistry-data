@@ -28,6 +28,8 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Millipore system.
+        purity:
+          grade: ultrapure
       - name: KOH
         type: base
         concentration:

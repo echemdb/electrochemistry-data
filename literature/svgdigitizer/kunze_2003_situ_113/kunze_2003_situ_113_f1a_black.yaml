@@ -23,6 +23,7 @@ system:
           steps:
             - Purified with a Millipore system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18
             unit: MOhm cm
