@@ -20,6 +20,11 @@ experimental:
       type: X-Y recorder
       model: PM 8133
       manufacturer: Phillips
+  operationParameters:
+    temperature:
+      value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
 source:
   citationKey: taguchi_2007_electrochemical_6023
   url: https://doi.org/10.1016/j.electacta.2007.03.057

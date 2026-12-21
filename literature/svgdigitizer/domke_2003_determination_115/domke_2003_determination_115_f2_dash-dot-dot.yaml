@@ -12,6 +12,10 @@ source:
 experimental:
   tags:
     - BCV
+  operationParameters:
+    temperature:
+      value: 20
+      unit: deg_C
 system:
   type: electrochemical
   electrolyte:

@@ -53,8 +53,4 @@ curation:
 experimental:
   tags:
     - BCV
-  operationParameters:
-    temperature:
-      value: 25
-      unit: deg_C
 echemdbSchemaVersion: 0.12.0

@@ -56,13 +56,6 @@ system:
 experimental:
   tags:
     - BCV
-  operationParameters:
-    temperature:
-      value: 20
-      unit: deg_C
-      uncertainty:
-        value: 1.0
-        unit: deg_C
   references:
     - https://doi.org/10.1016/j.jelechem.2005.03.019
 echemdbSchemaVersion: 0.12.0

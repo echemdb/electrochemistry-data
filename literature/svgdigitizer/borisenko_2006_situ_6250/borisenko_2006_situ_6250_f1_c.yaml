@@ -8,10 +8,6 @@ experimental:
       type: potentiostat, galvanostat
       model: PARSTAT 2263
       comment: Controlled by PowerCV software.
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:

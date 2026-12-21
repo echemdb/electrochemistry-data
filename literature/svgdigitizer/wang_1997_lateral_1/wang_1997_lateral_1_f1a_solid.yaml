@@ -54,8 +54,4 @@ experimental:
   tags:
     - BCV
     - SHA
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 echemdbSchemaVersion: 0.12.0

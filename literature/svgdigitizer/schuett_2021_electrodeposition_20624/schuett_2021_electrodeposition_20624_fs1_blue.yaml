@@ -13,10 +13,6 @@ experimental:
       manufacturer: MBRAUN
       model: LABstar
       name: MBRAUN LABstar
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:

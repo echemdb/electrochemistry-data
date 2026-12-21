@@ -8,10 +8,6 @@ experimental:
       type: potentiostat
       model: SP-300
       manufacturer: Bio-Logic
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:

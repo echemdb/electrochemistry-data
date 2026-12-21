@@ -59,8 +59,12 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      unit: K
-      value: 298.15
+      value: 25
+      unit: deg_C
+      uncertainty:
+        value: 2
+        unit: deg_C
+      comment: Given as room temperature.
   instrumentation:
     - name: EG&G 273
       type: potentiostat

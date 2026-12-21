@@ -55,8 +55,9 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      unit: K
       value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
   instrumentation:
     - name: EG&G PARC 175
       type: waveform generator

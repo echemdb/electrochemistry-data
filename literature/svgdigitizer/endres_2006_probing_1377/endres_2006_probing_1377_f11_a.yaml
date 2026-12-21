@@ -6,10 +6,6 @@ experimental:
       type: potentiostat, galvanostat
       model: Versastat II
       manufacturer: PAR
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:
