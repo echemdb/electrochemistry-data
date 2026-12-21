@@ -16,6 +16,8 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Pt
+      preparationProcedure:
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:
