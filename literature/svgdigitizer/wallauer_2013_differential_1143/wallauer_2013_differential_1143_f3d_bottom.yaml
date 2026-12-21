@@ -15,7 +15,6 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-      crystallographicOrientation: poly
       material: Pt
       shape:
         type: disk

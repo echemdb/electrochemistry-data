@@ -48,7 +48,6 @@ system:
       type: RHE
     - name: CE
       function: counter electrode
-      crystallographicOrientation: poly
       material: Pt
     - name: WE
       function: working electrode

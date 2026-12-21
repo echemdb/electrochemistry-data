@@ -77,7 +77,6 @@ system:
       material: Pt
       shape:
         type: gauze
-      crystallographicOrientation: poly
     - name: WE
       function: working electrode
       type: single crystal

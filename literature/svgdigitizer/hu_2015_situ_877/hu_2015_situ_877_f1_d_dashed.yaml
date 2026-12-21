@@ -16,7 +16,6 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-      crystallographicOrientation: poly
       material: Li
       shape:
         type: ring
