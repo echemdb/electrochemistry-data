@@ -139,6 +139,34 @@ All references live in a single file,
    pixi run -e dev fix-bib-utf8     # LaTeX accents such as {\"u} → ü
    ```
 
+### Works cited in the metadata
+
+Some fields list other publications by their DOI URLs, for example the
+`preparationProcedure.references` of an electrode (the papers that describe the
+preparation) or the `references` of the `electrochemicalCell`. Every work cited
+with a `https://doi.org/` URL outside the top-level `source.url` must be an entry
+of `bibliography.bib` as well. A work that is a dataset entry itself is already
+there. Add the others from their DOIs:
+
+```sh
+pixi run -e dev add-bib-entries 10.1016/S0022-0728(79)80022-4 [DOI ...]
+```
+
+This downloads each entry from doi.org, sets the key with the identifier
+convention (works without pages, such as theses, get a key without the page),
+and runs `fix-bib-format` and `fix-bib-utf8`. Compare each new entry with the
+reference in the paper: the data of doi.org is sometimes incomplete (missing
+co-authors, given and family names swapped). The task reports leftover markup,
+spaced Miller indices such as `Pt (111)`, and DOIs for which doi.org returned
+another DOI of the same work (the requested one is kept). Works without a DOI
+are not added; mention them in a `comment` instead.
+
+`pixi run -e dev validate-cited-dois` (part of `validate-input`) checks that every
+cited DOI is in the bibliography, that no DOI appears twice, that no entry cites
+its own DOI, and that every entry of the bibliography is used, as a
+`source.citationKey` or as a cited DOI. Only the entries used as
+`source.citationKey` are exported to `data/generated/bibliography/`.
+
 ### Route A: digitized figure
 
 Data traced from a figure goes into

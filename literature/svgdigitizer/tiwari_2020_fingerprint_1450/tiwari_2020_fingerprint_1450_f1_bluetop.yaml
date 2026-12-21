@@ -58,8 +58,8 @@ system:
       - name: cell body
         type: vessel
         description: Conventional PTFE electrochemical cell body.
-    source:
-      url: https://doi.org/10.1021/acsenergylett.9b01064
+    references:
+      - https://doi.org/10.1021/acsenergylett.9b01064
   electrodes:
     - name: CE
       function: counter electrode
@@ -94,4 +94,4 @@ system:
           - Electropolished for 60 s at 2.0 V vs. RHE in 66% H3PO4.
           - Rinsed with Millipore water (18.2 MOhm cm).
           - Exposed briefly to air on the way from electropolishing to the CV measurement.
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

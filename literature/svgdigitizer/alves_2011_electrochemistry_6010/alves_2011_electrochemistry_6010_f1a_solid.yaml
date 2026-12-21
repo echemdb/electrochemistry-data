@@ -21,7 +21,8 @@ system:
       preparationProcedure:
         steps:
           - Sputtering and flash annealing under UHV conditions with repeated cycles of oxygen adsorption and desorption.
-        url: https://doi.org/10.1016/s0039-6028(98)00286-6
+        references:
+          - https://doi.org/10.1016/s0039-6028(98)00286-6
       shape:
         height:
           unit: mm
@@ -81,4 +82,4 @@ experimental:
       unit: K
       value: 298.15
   comment: Experimental details described in Kopatzki, thesis, LMU Muenchen (1994) (ref. 37).
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

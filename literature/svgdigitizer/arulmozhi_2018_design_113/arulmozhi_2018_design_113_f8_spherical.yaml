@@ -64,4 +64,4 @@ experimental:
     temperature:
       value: 293
       unit: K
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

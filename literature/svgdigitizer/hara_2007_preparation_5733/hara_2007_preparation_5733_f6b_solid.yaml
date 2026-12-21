@@ -70,4 +70,4 @@ system:
     preparationProcedure:
       steps:
         - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

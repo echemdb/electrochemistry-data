@@ -40,7 +40,8 @@ system:
         steps:
           - flame annealed.
           - cooled in hydrogen atmosphere.
-        url: https://doi.org/10.1021/j100011a001
+        references:
+          - https://doi.org/10.1021/j100011a001
         comment: Preparation described in Markovic, Gasteiger, Ross, J. Phys. Chem. 99 (1995) 3411 (ref. 4, https://doi.org/10.1021/j100011a001) and Markovic, Hanson, McDougal, Yeager, J. Electroanal. Chem. 241 (1986) 309 (ref. 12).
 experimental:
   tags:
@@ -50,4 +51,4 @@ experimental:
       value: 298
       unit: K
   comment: Experimental details described in Pine Instrument Co. (ref. 13).
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

@@ -60,8 +60,8 @@ system:
         type: solvent
     type: ionic liquid
   electrochemicalCell:
-    source:
-      url: https://doi.org/10.1016/j.electacta.2009.08.031
+    references:
+      - https://doi.org/10.1016/j.electacta.2009.08.031
 source:
   citationKey: gnahm_2011_purification_250
   url: https://doi.org/10.1016/j.jelechem.2010.11.019
@@ -77,4 +77,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2024-02-29
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

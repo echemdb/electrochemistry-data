@@ -51,7 +51,8 @@ system:
         type: solute
     type: ionic liquid
     preparationProcedure:
-      url: https://doi.org/10.1021/je800678e
+      references:
+        - https://doi.org/10.1021/je800678e
   electrochemicalCell:
     comment: Cell described in Schroder et al. (Schroder, Wadhawan, Compton, Marken, Suarez, Consorti, de Souza, Dupont), New J. Chem. 24 (2000) 1009 (ref. 25, https://doi.org/10.1039/b007172m) and Evans et al. (Evans, Klymenko, Price, Davies, Hardacre, Compton), ChemPhysChem 6 (2005) 526 (ref. 26, https://doi.org/10.1002/cphc.200400549).
 source:
@@ -75,9 +76,9 @@ curation:
       date: 2025-08-23
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

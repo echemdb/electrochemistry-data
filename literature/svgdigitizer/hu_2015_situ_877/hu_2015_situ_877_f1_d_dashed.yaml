@@ -33,7 +33,8 @@ system:
       preparationProcedure:
         steps:
           - Electrochemical polishing and flame annealing.
-        url: https://doi.org/10.1016/0022-0728(86)90237-8
+        references:
+          - https://doi.org/10.1016/0022-0728(86)90237-8
       shape:
         type: disk
   electrolyte:
@@ -77,4 +78,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

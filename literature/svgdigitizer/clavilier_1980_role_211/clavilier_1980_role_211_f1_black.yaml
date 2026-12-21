@@ -1,18 +1,19 @@
 curation:
   process:
-  - role: curator
-    name: Albert Engstfeld
-    orcid: https://orcid.org/0000-0002-9686-3948
-    date: 2025-08-23
+    - role: curator
+      name: Albert Engstfeld
+      orcid: https://orcid.org/0000-0002-9686-3948
+      date: 2025-08-23
 source:
   url: https://doi.org/10.1016/S0022-0728(79)80023-6
   citationKey: clavilier_1980_role_211
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
-  url: https://doi.org/10.1016/0013-4686(76)85072-4
+    - BCV
+  references:
+    - https://doi.org/10.1016/0013-4686(76)85072-4
 system:
   type: electrochemical
   electrolyte:
@@ -36,7 +37,8 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       preparationProcedure:
-        url: https://doi.org/10.1016/S0022-0728(79)80022-4
+        references:
+          - https://doi.org/10.1016/S0022-0728(79)80022-4
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 5, https://doi.org/10.1016/s0022-0728(79)80022-4) and Faure, Memoire, Grenoble (1979) (ref. 6).
 
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

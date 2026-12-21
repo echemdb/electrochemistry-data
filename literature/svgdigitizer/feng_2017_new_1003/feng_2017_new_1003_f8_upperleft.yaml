@@ -66,10 +66,11 @@ system:
         steps:
           - POSC prepared by melting the tip of the wire using a hydrogen flame.
           - Annealed in a methane flame continuously for 24 to 48 h.
-        url: https://doi.org/10.1016/s0022-0728(03)00336-x
+        references:
+          - https://doi.org/10.1016/s0022-0728(03)00336-x
   electrochemicalCell:
-    source:
-      url: https://doi.org/10.1016/s0022-0728(03)00336-x
+    references:
+      - https://doi.org/10.1016/s0022-0728(03)00336-x
 source:
   citationKey: feng_2017_new_1003
   url: https://doi.org/10.1134/S1023193517090051
@@ -79,4 +80,4 @@ curation:
       name: Valerie Link
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2025-02-21
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

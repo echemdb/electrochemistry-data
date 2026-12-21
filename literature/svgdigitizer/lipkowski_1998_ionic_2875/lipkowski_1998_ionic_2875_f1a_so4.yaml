@@ -59,4 +59,4 @@ experimental:
       unit: K
       value: 298.15
   comment: Experimental details described in Shi, Lipkowski, Gamboa, Zelenay, Wieckowski, J. Electroanal. Chem. 366 (1994) 317 (ref. 5, https://doi.org/10.1016/0022-0728(93)03008-d) and Shi, Lipkowski, Mirwald, Pettinger, J. Electroanal. Chem. 396 (1995) 115 (ref. 6, https://doi.org/10.1016/0022-0728(95)03989-t).
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0
