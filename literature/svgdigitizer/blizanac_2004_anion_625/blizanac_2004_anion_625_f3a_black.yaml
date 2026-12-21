@@ -35,8 +35,6 @@ system:
       function: working electrode
       material: Au
       crystallographicOrientation: '100'
-      source:
-        manufacturer: homemade
       shape:
         type: cylinder
         length:

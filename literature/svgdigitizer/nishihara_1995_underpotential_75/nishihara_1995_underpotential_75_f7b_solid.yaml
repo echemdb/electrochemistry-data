@@ -67,4 +67,6 @@ system:
           - Quenched in hydrogen-bubbled water under an argon atmosphere.
         references:
           - https://doi.org/10.1016/s0022-0728(79)80022-4
+      source:
+        manufacturer: homemade
 echemdbSchemaVersion: 0.12.0

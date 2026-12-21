@@ -23,8 +23,6 @@ system:
       type: pseudo-reference
       material: Ag
       description: A silver wire was used as the reference electrode. The paper gives no calibration.
-      source:
-        manufacturer: homemade
       shape:
         type: wire
     - name: WE
@@ -36,7 +34,7 @@ system:
         steps:
           - Electrochemical polishing and annealing in an H2 flame.
       source:
-        manufacturer: Homemade by the Clavilier method.
+        manufacturer: homemade
   electrolyte:
     components:
       - name: BMIm-BF4

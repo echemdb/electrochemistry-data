@@ -54,9 +54,8 @@ system:
       crystallographicOrientation: '511'
       material: Pt
       source:
-        manufacturer: Goodfellow
-        purity:
-          grade: 5N
+        manufacturer: homemade
+        comment: The bead was obtained by fusion and slow crystallization of a 99.999 % platinum wire from Goodfellow Metals.
       preparationProcedure:
         steps:
           - heating for 10 s in a gas-oxygen flame

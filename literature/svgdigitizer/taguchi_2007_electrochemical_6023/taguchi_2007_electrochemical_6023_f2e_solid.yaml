@@ -69,6 +69,7 @@ system:
       source:
         purity:
           grade: 4N
+        manufacturer: homemade
       preparationProcedure:
         steps:
           - flame-annealing
