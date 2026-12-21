@@ -43,9 +43,7 @@ system:
       crystallographicOrientation: '110'
       source:
         manufacturer: homemade
-        purity:
-          grade: 5 N
-        supplier: Johnson Matthey
+        comment: The bead was made from 5 N Pt wire of 1 mm diameter supplied by Johnson Matthey.
       preparationProcedure:
         steps:
           - Annealing and protecting the electrode surface with a droplet of ultra-pure water.

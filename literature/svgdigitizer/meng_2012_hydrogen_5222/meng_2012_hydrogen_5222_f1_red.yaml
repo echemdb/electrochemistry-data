@@ -25,7 +25,7 @@ system:
           comment: Nominal diameter of the Au micro-wire used to fabricate the micro-electrode. The electrode radius was calibrated with ferrocene, but the calibrated value is not reported.
       source:
         manufacturer: homemade
-        supplier: Goodfellow
+        comment: The electrode was fabricated from a gold micro-wire (Goodfellow, UK, diameter 0.01 mm, purity >99.99 %).
   electrolyte:
     components:
       - name: EMIm-TFSI
