@@ -55,6 +55,7 @@ system:
       material: Pt
       shape:
         type: wire
+      type: pseudo-reference
     - name: WE
       function: working electrode
       type: single crystal

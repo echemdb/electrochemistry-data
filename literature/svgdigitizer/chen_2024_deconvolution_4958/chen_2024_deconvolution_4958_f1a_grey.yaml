@@ -25,6 +25,7 @@ system:
       source:
         model: Mini HydroFlex
         supplier: Gaskatel
+      description: Named "reversible hydrogen electrode (RHE, Mini HydroFlex, Gaskatel)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

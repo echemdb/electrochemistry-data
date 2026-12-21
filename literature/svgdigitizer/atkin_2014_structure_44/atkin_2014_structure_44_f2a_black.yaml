@@ -31,7 +31,13 @@ system:
         purity:
           value: 99.99
           unit: pct
-      type: wire
+      type: pseudo-reference
+      description: Named "quasi-reference" in the paper.
+      shape:
+        diameter:
+          value: 0.5
+          unit: mm
+        type: wire
     - name: WE
       function: working electrode
       type: highly oriented thin film

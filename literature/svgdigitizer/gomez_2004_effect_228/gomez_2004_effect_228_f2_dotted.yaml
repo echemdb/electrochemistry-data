@@ -66,6 +66,7 @@ system:
     - name: RE
       function: reference electrode
       type: RHE
+      description: Named "reversible hydrogen electrode, RHE" in the paper.
     - name: CE
       function: counter electrode
       material: Pt

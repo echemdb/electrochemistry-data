@@ -5,7 +5,8 @@ system:
   electrodes:
     - name: RE
       function: reference electrode
-      type: Ag/AgCl
+      type: Ag/AgCl-sat
+      description: Named "Ag/AgCl/KCl(sat)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

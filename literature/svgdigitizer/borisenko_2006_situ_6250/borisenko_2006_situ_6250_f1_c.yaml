@@ -25,6 +25,8 @@ system:
       material: Pt
       shape:
         type: wire
+      description: Named "Pt quasi-reference electrode" in the paper. Its potential was referred to the ferrocene/ferrocinium redox couple and all potentials are given vs. ferrocene/ferrocinium.
+      type: pseudo-reference
     - name: WE
       function: working electrode
       type: highly oriented thin film

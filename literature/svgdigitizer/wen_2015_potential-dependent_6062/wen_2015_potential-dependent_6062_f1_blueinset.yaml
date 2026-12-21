@@ -22,7 +22,9 @@ system:
   electrodes:
     - name: RE
       function: reference electrode
-      type: Pt
+      type: pseudo-reference
+      description: Named "Pt quasi-reference electrode" in the paper. Used for both the electrochemical and the STM measurements.
+      material: Pt
     - name: WE
       function: working electrode
       type: single crystal

@@ -26,6 +26,7 @@ system:
       material: Li
       shape:
         type: wire
+      type: Li/Li+
     - name: WE
       function: working electrode
       type: single crystal

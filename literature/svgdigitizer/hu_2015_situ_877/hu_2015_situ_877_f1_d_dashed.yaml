@@ -26,6 +26,8 @@ system:
       material: Li
       shape:
         type: wire
+      type: pseudo-reference
+      comment: The potentials are given against Li+/Li, but the electrolyte of this curve contains no lithium salt.
     - name: WE
       function: working electrode
       type: single crystal

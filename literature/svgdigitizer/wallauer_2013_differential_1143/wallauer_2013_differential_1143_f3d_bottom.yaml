@@ -33,11 +33,12 @@ system:
         supplier: Goldschmiede Meusser
     - name: RE
       function: reference electrode
-      material: Ag/agtfsi/emim-tfsi
+      material: Ag
       source:
         manufacturer: homemade
-      type: microreference
+      type: Ag/Ag+
       comment: Reference electrode described in Huber, Roling, Electrochim. Acta 56 (2011) 6569 (ref. 56, https://doi.org/10.1016/j.electacta.2011.02.055).
+      description: Named "custom-built micro-reference electrode based on Ag | AgTFSI | [EMIm]TFSI" in the paper. Its potential was checked after the EIS part of each experiment. For this, ferrocene (10 mmol L-1 solution in the IL) was added in a small portion and a CV recorded.
     - name: WE
       function: working electrode
       type: highly oriented thin film

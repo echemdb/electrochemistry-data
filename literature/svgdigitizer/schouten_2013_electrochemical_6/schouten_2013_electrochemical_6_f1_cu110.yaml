@@ -59,7 +59,8 @@ system:
       material: Au
     - name: RE
       function: reference electrode
-      material: RHE
+      description: Named "reversible hydrogen electrode (RHE)" in the paper.
+      type: RHE
     - name: WE
       function: working electrode
       type: single crystal

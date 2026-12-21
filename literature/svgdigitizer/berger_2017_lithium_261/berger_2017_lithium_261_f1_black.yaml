@@ -28,7 +28,10 @@ system:
       material: Pt
       source:
         supplier: MaTecK GmbH
-      type: wire
+      type: pseudo-reference
+      description: Named "Pt quasi-reference electrode" in the paper.
+      shape:
+        type: wire
     - name: WE
       function: working electrode
       type: single crystal

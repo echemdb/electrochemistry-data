@@ -52,6 +52,7 @@ system:
       material: Hg/HgO
       source:
         supplier: CHI instruments
+      type: Hg/HgO-0.1M-KOH
     - name: WE
       function: working electrode
       type: single crystal

@@ -47,9 +47,13 @@ system:
   electrodes:
     - name: RE
       function: reference electrode
-      type: Ag/AgCl
+      type: RHE
       source:
         manufacturer: homemade
+      description: Named "RHE" in the paper. Pt wire purged with H2.
+      material: Pt
+      shape:
+        type: wire
     - name: CE
       function: counter electrode
       material: carbon

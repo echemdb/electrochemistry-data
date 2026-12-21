@@ -26,7 +26,11 @@ system:
       function: reference electrode
       source:
         manufacturer: homemade
-      type: Pt-Pseudo
+      type: pseudo-reference
+      description: Named "pseudo-reference electrode" in the paper. Potentials were converted to the SCE scale by shifting the first sharp CV peak of each anion to the potential that Lipkowski et al. reported for this peak on Au(111) single crystals against an SCE.
+      material: Pt
+      shape:
+        type: wire
     - name: WE
       function: working electrode
       crystallographicOrientation: '111'

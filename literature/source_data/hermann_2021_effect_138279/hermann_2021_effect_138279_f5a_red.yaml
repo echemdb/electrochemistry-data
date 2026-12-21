@@ -55,11 +55,9 @@ system:
     - name: RE
       function: reference electrode
       redoxSystem: Hg/Hg2SO4
-      material: Hg
-      description: |
-        SI Analytics B3610+
-          potentialDefiningConcentration:
-        potassium sulfate: sat.
+      description: |-
+        Named "saturated mercury/ mercurous sulfate electrode (MSE)" in the paper. Connected via a Haber-Luggin capillary.
+      type: MSE-sat
     - name: WE
       function: working electrode
       type: single crystal
