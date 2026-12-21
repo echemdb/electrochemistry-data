@@ -41,6 +41,7 @@ system:
         steps:
           - stored in an oven at 960°C
           - annealed for 5 min by inductive heating in N2
+        comment: Preparation described in Cuesta, Kibler, Kolb, J. Electroanal. Chem. 466 (1999) 165 (ref. 14, https://doi.org/10.1016/s0022-0728(99)00135-7), El-Aziz, Kibler, Electrochem. Commun. 4 (2002) 866 (ref. 15, https://doi.org/10.1016/s1388-2481(02)00475-7) and Kibler, Int. Soc. Electrochem. (2003) (ref. 16, http://www.uni-ulm.de/echem/index.html?id=1023001).
       geometricElectrolyteContactArea:
         value: 0.58
         unit: cm2

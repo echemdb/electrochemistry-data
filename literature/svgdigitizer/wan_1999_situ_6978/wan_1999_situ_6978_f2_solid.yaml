@@ -52,4 +52,5 @@ system:
           - Mechanical polishing of the '111' surface.
           - For an ordered and clean surface a flame-annealing-quenching technique was used.
           - The detailed procedure is described in the source publication.
+        url: https://doi.org/10.1021/j100023a031
 echemdbSchemaVersion: 0.10.0

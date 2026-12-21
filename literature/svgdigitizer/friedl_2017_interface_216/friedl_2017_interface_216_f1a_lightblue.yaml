@@ -35,6 +35,8 @@ system:
         type: disk
       source:
         supplier: MaTecK GmbH
+      preparationProcedure:
+        comment: Preparation described in Kibler, Int. Soc. Electrochem. (2003) 1 (ref. 27).
   electrolyte:
     components:
       - name: BMPyr-TFSI

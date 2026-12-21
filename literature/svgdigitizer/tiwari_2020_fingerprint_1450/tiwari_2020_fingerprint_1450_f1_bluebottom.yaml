@@ -89,7 +89,6 @@ system:
           unit: mm
           comment: 'SI: thickness 3 mm.'
       preparationProcedure:
-        url: https://doi.org/10.1002/cphc.201900588
         steps:
           - Prepared by cycles of sputtering and annealing in UHV.
           - Tested for cleanliness and structure by STM in UHV.
