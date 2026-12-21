@@ -54,8 +54,9 @@ system:
           supplier: MERCK/emd
           purity:
             grade: ultrapure
-        purity:
-          refinement: vacuum dried at 120 °C
+        preparationProcedure:
+          steps:
+            - Vacuum dried at 120 °C.
         type: solvent
     type: ionic liquid
 source:
@@ -75,4 +76,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2024-02-29
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

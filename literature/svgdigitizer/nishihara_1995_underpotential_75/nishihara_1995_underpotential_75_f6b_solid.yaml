@@ -34,8 +34,6 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
-        purity:
-          grade: suprapur
       - name: CuSO4*5H2O
         type: salt
         chemicalIdentifiers:
@@ -46,8 +44,8 @@ system:
           unit: mmol / l
         source:
           supplier: Aldrich
-        purity:
-          grade: 5N
+          purity:
+            grade: 5N
       - name: Ar
         type: gas
         source:
@@ -69,4 +67,4 @@ system:
           - Quenched in hydrogen-bubbled water under an argon atmosphere.
         references:
           - https://doi.org/10.1016/s0022-0728(79)80022-4
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

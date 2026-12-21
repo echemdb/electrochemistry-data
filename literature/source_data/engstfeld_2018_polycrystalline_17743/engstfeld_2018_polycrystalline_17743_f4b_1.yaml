@@ -58,9 +58,11 @@ system:
         proportion:
           unit: volume percent
           value: 100
-        source:
-          quality: ultrapure water
-          refinement: Millipore Milli-Q
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore Milli-Q system.
+        purity:
+          grade: ultrapure
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
@@ -126,4 +128,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-01-21
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

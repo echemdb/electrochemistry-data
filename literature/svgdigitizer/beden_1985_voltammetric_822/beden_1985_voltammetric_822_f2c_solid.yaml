@@ -42,8 +42,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
   electrodes:
     - name: RE
       function: reference electrode
@@ -69,4 +69,4 @@ system:
           - Oriented surface polished with fine alumina down to 0.05 µm.
           - Rinsed with ultrapure water and transfered protected by a water droplet.
           - Rinsed with ultrapure water and transfered protected by a water droplet.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

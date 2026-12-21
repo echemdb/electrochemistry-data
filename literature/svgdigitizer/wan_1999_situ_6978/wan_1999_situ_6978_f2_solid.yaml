@@ -19,8 +19,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
         purity:
           grade: ultrapure
       - name: H2SO4
@@ -30,8 +31,8 @@ system:
           unit: mol / l
         source:
           supplier: Cica-Merck
-        purity:
-          grade: ultrapure
+          purity:
+            grade: ultrapure
   electrodes:
     - name: WE
       function: working electrode
@@ -43,9 +44,10 @@ system:
         diameter:
           value: 0.8
           unit: mm
-      purity:
-        value: 99.999
-        unit: pct
+      source:
+        purity:
+          value: 99.999
+          unit: pct
       preparationProcedure:
         steps:
           - Made out of a molten ball formed at the end of a Ir wire in a hydrogen-oxygen flame.
@@ -54,4 +56,4 @@ system:
           - The detailed procedure is described in the source publication.
         references:
           - https://doi.org/10.1021/j100023a031
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

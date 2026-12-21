@@ -22,8 +22,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        source:
-          refinement: PureLab Plus System, Elga
+        preparationProcedure:
+          steps:
+            - Purified with an Elga PureLab Plus system.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -39,8 +40,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: Suprapur
+          purity:
+            grade: Suprapur
       - name: Ar
         type: gas
   electrodes:
@@ -72,4 +73,4 @@ system:
           - flame annealing in a butane torch, while glowing red hot for at least 30 s
           - cooling in Ar/H2 (ca. 40% H2) for 2 min
           - protecting surface with a drop of Ar/H2 saturated ultrapure water
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

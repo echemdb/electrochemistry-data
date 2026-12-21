@@ -16,8 +16,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
+        purity:
+          grade: ultrapure
       - name: NaF
         type: salt
         concentration:
@@ -25,8 +28,9 @@ system:
           unit: mol / l
       - name: N2
         type: gas
-        purity:
-          grade: 5N
+        source:
+          purity:
+            grade: 5N
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6
   electrodes:
     - name: RE
@@ -57,4 +61,4 @@ experimental:
         unit: deg_C
   references:
     - https://doi.org/10.1016/0022-0728(96)04700-6
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

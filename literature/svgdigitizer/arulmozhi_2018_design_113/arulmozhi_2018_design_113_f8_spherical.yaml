@@ -16,8 +16,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q Integral Water Purification System
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q Integral Water Purification System.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -33,8 +34,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
   electrodes:
     - name: WE
       function: working electrode
@@ -64,4 +65,4 @@ experimental:
     temperature:
       value: 293
       unit: K
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

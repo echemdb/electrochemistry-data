@@ -16,11 +16,11 @@ system:
         proportion:
           value: 100
           unit: volume percent
-        source:
-          refinement: Sartorius arium 611UV
-          purity:
-            grade: ultrapure water
+        preparationProcedure:
+          steps:
+            - Purified with a Sartorius Arium 611UV system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
@@ -82,8 +82,8 @@ system:
       crystallographicOrientation: "111"
       source:
         supplier: MaTecK GmbH
-      purity:
-        grade: 5N
+        purity:
+          grade: 5N
       geometricElectrolyteContactArea:
         value: 0.1241
         unit: cm2
@@ -140,4 +140,4 @@ dataDescription:
       reference: MSE-sat
     - name: I
       unit: A
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

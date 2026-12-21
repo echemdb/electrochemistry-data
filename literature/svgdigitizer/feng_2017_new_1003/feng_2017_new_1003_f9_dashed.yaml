@@ -22,8 +22,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Barnstead UV Pure system
+        preparationProcedure:
+          steps:
+            - Purified with a Barnstead UV Pure system.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -33,9 +34,9 @@ system:
         type: acid
         source:
           supplier: Fisher Scientific
-        purity:
-          value: 98
-          unit: pct
+          purity:
+            value: 98
+            unit: pct
         concentration:
           value: 0.1
           unit: mol / l
@@ -48,20 +49,20 @@ system:
       material: Pt wire
       source:
         supplier: Alfa Aesar
-      purity:
-        value: 99.9
-        unit: pct
+        purity:
+          value: 99.9
+          unit: pct
     - name: WE
       function: working electrode
       material: Pt
       crystallographicOrientation: POSC
       source:
         manufacturer: Alfa Aesar
+        purity:
+          value: 99.99
+          unit: pct
       shape:
         type: sphere
-      purity:
-        value: 99.99
-        unit: pct
       preparationProcedure:
         steps:
           - POSC prepared by melting the tip of the wire using a hydrogen flame.
@@ -80,4 +81,4 @@ curation:
       name: Valerie Link
       orcid: https://orcid.org/0009-0004-3341-1452
       date: 2025-02-21
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

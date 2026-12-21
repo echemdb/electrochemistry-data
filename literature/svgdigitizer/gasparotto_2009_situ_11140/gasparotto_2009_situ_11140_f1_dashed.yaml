@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: Parstat 2263
       type: potentiostat
@@ -69,4 +69,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2024-02-29
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

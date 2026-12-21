@@ -36,9 +36,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Barnstead
-          quality: EASY pure UV
+        preparationProcedure:
+          steps:
+            - Purified with a Barnstead EASY pure UV system.
       - name: NaOH
         type: base
         concentration:
@@ -50,9 +50,10 @@ system:
             grade: supra pure
       - name: N2
         type: gas
-        purity:
-          value: 99.999
-          unit: pct
+        source:
+          purity:
+            value: 99.999
+            unit: pct
   electrodes:
     - name: CE
       function: counter electrode
@@ -80,4 +81,4 @@ system:
           - Mechanically polished on fine grade emery papers.
           - Electrochemically polished in a phosphoric acid solution at constant voltage.
           - Thoroughly washed with pure water, cleaned in H2SO4 and washed again with pure water.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

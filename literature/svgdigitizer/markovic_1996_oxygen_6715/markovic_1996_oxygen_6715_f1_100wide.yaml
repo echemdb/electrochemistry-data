@@ -16,8 +16,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        purity:
-          grade: ultrapure
       - name: KOH
         type: base
         concentration:
@@ -51,4 +49,4 @@ experimental:
       value: 298
       unit: K
   comment: Experimental details described in Pine Instrument Co. (ref. 13).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

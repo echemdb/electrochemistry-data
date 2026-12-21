@@ -8,15 +8,16 @@ system:
         proportion:
           value: 100
           unit: volume percent
-        source:
-          refinement: Milli-Q
-          purity:
-            grade: ultrapure water
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
+        purity:
+          grade: ultrapure
       - name: H2SO4
         type: acid
         source:
           purity:
-            grade: ultrapure
+            grade: suprapure
         concentration:
           value: 0.1
           unit: mol / l
@@ -53,9 +54,9 @@ curation:
 
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

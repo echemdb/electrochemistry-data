@@ -47,8 +47,9 @@ system:
         concentration:
           value: 0.05
           unit: mol / l
-        purity:
-          grade: BDH Aristar
+        source:
+          purity:
+            grade: BDH Aristar
       - name: CuSO4*5H2O
         type: salt
         chemicalIdentifiers:
@@ -59,12 +60,13 @@ system:
           unit: mmol / l
         source:
           supplier: Aldrich
-        purity:
-          grade: 5N
+          purity:
+            grade: 5N
       - name: Ar
         type: gas
-        purity:
-          grade: high-purity
+        source:
+          purity:
+            grade: high-purity
   electrodes:
     - name: RE
       function: reference electrode
@@ -103,4 +105,4 @@ system:
     type: glass cell
     preparationProcedure:
       comment: Cleaning of the glassware described in Conway, Angerstein-Kozlowska, Sharp, Trans. Faraday Soc. 19 (1977) 1373, as printed (ref. 45), Angerstein-Kozlowska, in Comprehensive Treatise of Electrochemistry Vol. 9 (Eds. Yeager, Bockris, Conway, Sarangapani), Plenum Press (1984) (ref. 46) and Conway, Sharp, Angerstein-Kozlowska, Criddle, Anal. Chem. 41 (1973) 1321, as printed (ref. 47).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0
