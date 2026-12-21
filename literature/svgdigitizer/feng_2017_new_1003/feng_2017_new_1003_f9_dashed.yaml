@@ -55,7 +55,7 @@ system:
     - name: WE
       function: working electrode
       material: Pt
-      crystallographicOrientation: POSC
+      crystallographicOrientation: poly
       source:
         manufacturer: homemade
         comment: The electrode was prepared by melting the tip of a thin Pt wire (Alfa Aesar, 0.0508 mm diameter, 99.99 %) in a hydrogen flame.
@@ -66,6 +66,7 @@ system:
           - Annealed in a methane flame continuously for 24 to 48 h.
         references:
           - https://doi.org/10.1016/s0022-0728(03)00336-x
+      type: single crystal
   electrochemicalCell:
     references:
       - https://doi.org/10.1016/s0022-0728(03)00336-x

@@ -15,6 +15,7 @@ system:
       crystallographicOrientation: poly
       type: poly crystal
       material: Au
+      comment: The publication does not state the type of the Au electrode.
   electrolyte:
     components:
       - name: BMIm-TFSI

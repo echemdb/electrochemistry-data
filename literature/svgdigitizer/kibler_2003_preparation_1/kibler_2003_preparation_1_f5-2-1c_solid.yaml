@@ -39,6 +39,7 @@ system:
         type: cylinder
       preparationProcedure:
         comment: For Au single crystals, the paper recommends heating to red heat for 2 to 3 minutes in a hydrogen flame or the blue flame of a Bunsen burner. The crystal then cools to below 100 °C in an inert gas stream or in air above Milli-Q water, and a Milli-Q water drop covers the surface. The preparation used for the curves of Fig. 5.2.1 is not stated.
+      type: single crystal
 source:
   citationKey: kibler_2003_preparation_1
   url: https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.080/mitarbeiter/Kibler/KiblerSingleCrystals2003.pdf
