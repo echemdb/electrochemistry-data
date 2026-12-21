@@ -29,6 +29,9 @@ system:
       - name: H2O
         type: solvent
     type: aqueous
+  electrochemicalCell:
+    source:
+      url: https://doi.org/10.1103/physrevb.46.10321
 source:
   citationKey: wang_1996_ordered_6672
   url: https://doi.org/10.1021/jp952938y

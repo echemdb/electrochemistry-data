@@ -25,6 +25,7 @@ system:
       source:
         manufacturer: homemade
       type: microreference
+      comment: Reference electrode described in Huber, Roling, Electrochim. Acta 56 (2011) 6569 (ref. 56, https://doi.org/10.1016/j.electacta.2011.02.055).
     - name: WE
       function: working electrode
       type: highly oriented thin film

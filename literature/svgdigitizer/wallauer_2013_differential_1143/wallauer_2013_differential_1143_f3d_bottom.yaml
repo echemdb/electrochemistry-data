@@ -25,6 +25,7 @@ system:
       source:
         manufacturer: homemade
       type: microreference
+      comment: Reference electrode described in Huber, Roling, Electrochim. Acta 56 (2011) 6569 (ref. 56, https://doi.org/10.1016/j.electacta.2011.02.055).
     - name: WE
       function: working electrode
       type: highly oriented thin film
@@ -53,6 +54,8 @@ system:
           refinement: vacuum-dried at 50-80 °C for 24h
         type: solvent
     type: ionic liquid
+    preparationProcedure:
+      comment: Preparation of the electrolyte described in Appetecchi, Scaccia, Tizzani, Alessandrini, Passerini, J. Electrochem. Soc. 153 (2006) A1685 (ref. 53, https://doi.org/10.1149/1.2213420) and Druschler, Huber, Passerini, Roling, J. Phys. Chem. C 114 (2010) 3614 (ref. 54, https://doi.org/10.1021/jp911513k).
 source:
   citationKey: wallauer_2013_differential_1143
   url: https://doi.org/10.5560/ZNB.2013-3153
