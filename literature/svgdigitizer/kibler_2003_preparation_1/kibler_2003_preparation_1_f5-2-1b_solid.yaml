@@ -17,7 +17,7 @@ system:
         type: acid
         source:
           purity:
-            grade: ultrapure
+            grade: suprapure
         concentration:
           value: 0.1
           unit: mol / l

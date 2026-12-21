@@ -16,8 +16,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        purity:
-          grade: ultrapure
       - name: KOH
         type: base
         concentration:
