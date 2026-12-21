@@ -28,6 +28,7 @@ system:
       preparationProcedure:
         steps:
           - Annealed in an H2-O2 flame.
+        url: https://doi.org/10.1016/s0022-0728(79)80022-4
   electrolyte:
     components:
       - name: H2O

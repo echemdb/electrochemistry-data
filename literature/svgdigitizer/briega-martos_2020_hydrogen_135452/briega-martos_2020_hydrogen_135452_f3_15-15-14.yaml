@@ -35,6 +35,7 @@ system:
           - Annealed in a propane-flame
           - cooled in Ar/H2 (3:1) reducing atmosphere
           - protected with an ultrapure water drop.
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     type: aqueous
     components:

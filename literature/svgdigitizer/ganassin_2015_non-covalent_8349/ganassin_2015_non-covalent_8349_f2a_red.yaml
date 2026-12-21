@@ -48,6 +48,7 @@ system:
         supplier: Mateck
       preparationProcedure:
         url: https://doi.org/10.1039/C3CP51998H
+        comment: Preparation described in Bondarenko et al., Langmuir 27 (2011) 2058 (ref. 32, https://doi.org/10.1021/la1042475).
       shape:
         diameter:
           value: 5

@@ -49,6 +49,7 @@ system:
         steps:
           - Flame and oxygen annealed before measurement.
           - details see https://doi.org/10.1007/s12678-016-0331-0.
+        comment: Preparation described in Arulmozhi, Jerkiewicz, Electrocatalysis 7 (2016) 507 (ref. 1, https://doi.org/10.1007/s12678-016-0331-0) and Arulmozhi, Jerkiewicz, Electrocatalysis 8 (2017) 399 (ref. 2, https://doi.org/10.1007/s12678-017-0385-7).
     - name: RE
       function: reference electrode
       type: reversible hydrogen electrode

@@ -23,6 +23,8 @@ system:
           value: 2
           comment: Approximate value, reported as '~2 mm in diameter'.
         type: bead
+      preparationProcedure:
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:

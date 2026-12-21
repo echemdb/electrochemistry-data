@@ -30,6 +30,7 @@ system:
         steps:
           - The electrode was prepared under UHV conditions by sputtering the electrode surface and subsequent controlled heating and cooling cycles, including oxygen adsorption during the cooling process.
           - The final step only involved controlled heating and cooling.
+        comment: Preparation described in Bergbreiter, PhD thesis, Ulm University (2011) (ref. 57, https://doi.org/10.18725/OPARU-1911) and Roos et al., J. Am. Chem. Soc. 133 (2011) 9208 (ref. 58, https://doi.org/10.1021/ja2025855).
       shape:
         height:
           unit: mm

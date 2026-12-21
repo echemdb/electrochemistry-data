@@ -42,6 +42,7 @@ system:
           - flame annealed in a hydrogen/oxygen flame.
           - cooled in argon-hydrogen atmosphere.
           - details see https://doi.org/10.1016/S0022-0728(79)80022-4
+        url: https://doi.org/10.1016/S0022-0728(79)80022-4
 experimental:
   tags:
     - BCV

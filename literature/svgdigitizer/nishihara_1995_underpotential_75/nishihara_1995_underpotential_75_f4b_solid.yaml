@@ -66,4 +66,5 @@ system:
         steps:
           - Annealing in a hydrogen/air flame.
           - Quenched in hydrogen-bubbled water under an argon atmosphere.
+        url: https://doi.org/10.1016/s0022-0728(79)80022-4
 echemdbSchemaVersion: 0.10.0
