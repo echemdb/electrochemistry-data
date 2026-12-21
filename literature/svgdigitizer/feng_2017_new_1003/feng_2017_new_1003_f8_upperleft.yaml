@@ -55,7 +55,7 @@ system:
     - name: WE
       function: working electrode
       material: Pt
-      crystallographicOrientation: POSC
+      crystallographicOrientation: poly
       source:
         manufacturer: Alfa Aesar
         purity:
@@ -69,6 +69,7 @@ system:
           - Annealed in a methane flame continuously for 24 to 48 h.
         references:
           - https://doi.org/10.1016/s0022-0728(03)00336-x
+      type: single crystal
   electrochemicalCell:
     references:
       - https://doi.org/10.1016/s0022-0728(03)00336-x

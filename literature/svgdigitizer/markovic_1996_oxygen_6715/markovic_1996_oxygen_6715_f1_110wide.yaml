@@ -28,7 +28,7 @@ system:
   electrodes:
     - name: WE
       function: working electrode
-      type: RRDE
+      type: single crystal
       material: Pt
       crystallographicOrientation: '110'
       geometricElectrolyteContactArea:

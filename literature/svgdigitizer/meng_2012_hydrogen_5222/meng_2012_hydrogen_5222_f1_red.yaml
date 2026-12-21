@@ -13,7 +13,7 @@ system:
     - name: WE
       function: working electrode
       crystallographicOrientation: 'poly'
-      type: poly crystal
+      type: disk
       material: Au
       shape:
         type: micro-electrode
