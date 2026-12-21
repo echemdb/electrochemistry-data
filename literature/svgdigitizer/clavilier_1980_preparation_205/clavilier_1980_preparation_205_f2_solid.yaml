@@ -42,9 +42,10 @@ system:
       material: Pt
       crystallographicOrientation: '110'
       source:
-        manufacturer: Johnson Matthey
+        manufacturer: homemade
         purity:
           grade: 5 N
+        supplier: Johnson Matthey
       preparationProcedure:
         steps:
           - Annealing and protecting the electrode surface with a droplet of ultra-pure water.

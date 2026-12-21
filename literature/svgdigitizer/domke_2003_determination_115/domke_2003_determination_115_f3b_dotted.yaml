@@ -55,9 +55,10 @@ system:
       crystallographicOrientation: '311'
       material: Pt
       source:
-        manufacturer: Goodfellow
+        manufacturer: homemade
         purity:
           grade: 5N
+        supplier: Goodfellow Metals
       preparationProcedure:
         steps:
           - heating for 10 s in a gas-oxygen flame

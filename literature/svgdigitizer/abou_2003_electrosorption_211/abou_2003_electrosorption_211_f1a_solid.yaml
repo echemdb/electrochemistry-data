@@ -10,8 +10,6 @@ system:
         type: wire
     - name: RE
       function: reference electrode
-      source:
-        manufacturer: SI Analytics
       type: SCE
     - name: WE
       function: working electrode

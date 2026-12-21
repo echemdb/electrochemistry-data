@@ -5,6 +5,8 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
+      source:
+        supplier: Goodfellow
     - name: RE
       function: reference electrode
       source:
@@ -23,6 +25,7 @@ system:
           comment: Nominal diameter of the Au micro-wire used to fabricate the micro-electrode. The electrode radius was calibrated with ferrocene, but the calibrated value is not reported.
       source:
         manufacturer: homemade
+        supplier: Goodfellow
   electrolyte:
     components:
       - name: EMIm-TFSI

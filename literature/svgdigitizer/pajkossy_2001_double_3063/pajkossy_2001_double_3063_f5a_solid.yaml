@@ -22,6 +22,8 @@ system:
           - Cooling in N2 for about 1 min.
           - Immersed in water.
           - Transferred to the electrochemicalCell with water protecting the surface.
+      source:
+        supplier: MaTecK
   electrolyte:
     components:
       - concentration:

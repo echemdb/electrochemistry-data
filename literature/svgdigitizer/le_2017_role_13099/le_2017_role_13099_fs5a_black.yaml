@@ -48,6 +48,8 @@ system:
         steps:
           - Electropolished in 66% orthophosphoric acid at +2 V.
           - Rinsed with ultra-pure water.
+      source:
+        supplier: Icryst
     - name: CE
       function: counter electrode
       material: Au

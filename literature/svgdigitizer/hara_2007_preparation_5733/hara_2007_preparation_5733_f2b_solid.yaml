@@ -60,6 +60,7 @@ system:
         purity:
           value: 99.999
           unit: pct
+        manufacturer: homemade
       preparationProcedure:
         steps:
           - Pd wire etched in aqua regia, rinsed with Milli-Q water and dried.

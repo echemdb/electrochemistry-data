@@ -48,6 +48,7 @@ system:
         purity:
           value: 99.999
           unit: pct
+        manufacturer: homemade
       preparationProcedure:
         steps:
           - Made out of a molten ball formed at the end of a Ir wire in a hydrogen-oxygen flame.

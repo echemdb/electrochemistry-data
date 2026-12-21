@@ -18,6 +18,8 @@ system:
       material: Pt
       shape:
         type: disk
+      source:
+        supplier: Goldschmiede Meusser
     - name: RE
       function: reference electrode
       material: Ag/agtfsi/emim-tfsi

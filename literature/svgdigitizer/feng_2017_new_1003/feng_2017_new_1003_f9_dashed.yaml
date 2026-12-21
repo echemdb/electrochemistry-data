@@ -57,10 +57,11 @@ system:
       material: Pt
       crystallographicOrientation: POSC
       source:
-        manufacturer: Alfa Aesar
+        manufacturer: homemade
         purity:
           value: 99.99
           unit: pct
+        supplier: Alfa Aesar
       shape:
         type: sphere
       preparationProcedure:
