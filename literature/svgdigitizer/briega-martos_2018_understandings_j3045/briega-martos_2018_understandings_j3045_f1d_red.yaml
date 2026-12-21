@@ -80,4 +80,18 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  instrumentation:
+    - name: eDAQ EA 161
+      type: potentiostat
+      manufacturer: eDAQ
+      model: EA 161
+    - name: eDAQ ED401
+      type: data acquisition
+      manufacturer: eDAQ
+      model: ED401
+      comment: Digital recorder.
+    - name: EG&G PARC 175
+      type: waveform generator
+      manufacturer: EG&G
+      model: PARC 175
 echemdbSchemaVersion: 0.12.0

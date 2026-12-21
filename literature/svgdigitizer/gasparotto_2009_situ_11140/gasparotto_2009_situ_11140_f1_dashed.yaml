@@ -6,6 +6,8 @@ experimental:
   instrumentation:
     - name: Parstat 2263
       type: potentiostat
+      model: PARSTAT 2263
+      comment: Potentiostat/galvanostat controlled by the PowerSuite software.
   operationParameters:
     temperature:
       unit: K

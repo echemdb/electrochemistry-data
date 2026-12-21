@@ -8,15 +8,18 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: potentiostat
+    - name: AMEL 551
       type: potentiostat
-      model: AMEL 551
-    - name: waveform generator
+      model: '551'
+      manufacturer: AMEL
+    - name: EG&G PARC 175
       type: waveform generator
-      model: EG&G PARC 175
-    - name: X-Y recorder
+      model: '175'
+      manufacturer: EG&G PARC
+    - name: Philips PM 8133
       type: X-Y recorder
-      model: Phillips PM 8133
+      model: PM 8133
+      manufacturer: Phillips
 source:
   citationKey: taguchi_2007_electrochemical_6023
   url: https://doi.org/10.1016/j.electacta.2007.03.057

@@ -15,10 +15,16 @@ experimental:
   instrumentation:
     - type: potentiostat
       name: PGS 77
+      model: PGS 77
     - type: programmer
       name: PAR 175
+      model: '175'
+      manufacturer: PAR
+      comment: Described as a programmer.
     - type: recorder
       name: LINSEIS LY 1700
+      model: LY 1700
+      manufacturer: LINSEIS
   operationParameters:
     temperature:
       value: 25

@@ -5,8 +5,18 @@ experimental:
     - BCV
   instrumentation:
     - manufacturer: eDAQ
-      name: EA161
+      name: eDAQ EA161
       type: potentiostat
+      model: EA161
+    - name: eDAQ ED401
+      type: data acquisition
+      manufacturer: eDAQ
+      model: ED401
+      comment: e-corder recording system.
+    - name: EG&G PARC waveform generator
+      type: waveform generator
+      manufacturer: EG&G PARC
+      comment: Signal generator.
 system:
   type: electrochemical
   electrodes:

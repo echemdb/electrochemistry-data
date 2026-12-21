@@ -4,8 +4,11 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: EG&G Model PAR VMP2/Z
+    - name: EG&G PARC VMP2/Z
       type: potentiostat
+      model: VMP2/Z
+      manufacturer: EG&G PAR
+      comment: Multichannel potentiostat.
   operationParameters:
     temperature:
       unit: K

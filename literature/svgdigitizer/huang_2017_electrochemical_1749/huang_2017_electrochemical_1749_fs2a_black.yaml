@@ -13,9 +13,11 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: potentiostat
+    - name: Gamry Reference 600
       manufacturer: Gamry Instruments
       model: Reference 600
+      type: potentiostat
+      comment: The iR drop was compensated using the current interrupt mode.
   operationParameters:
     temperature:
       value: 298

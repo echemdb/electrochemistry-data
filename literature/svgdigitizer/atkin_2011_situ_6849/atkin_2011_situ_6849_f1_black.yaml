@@ -3,8 +3,10 @@ experimental:
     - BCV
   instrumentation:
     - manufacturer: Princeton Applied Research
-      name: Parstat 2263
+      name: Princeton Applied Research Parstat 2263
       type: potentiostat
+      model: Parstat 2263
+      comment: Potentiostat/galvanostat controlled by the PowerCV software.
   operationParameters:
     temperature:
       unit: K

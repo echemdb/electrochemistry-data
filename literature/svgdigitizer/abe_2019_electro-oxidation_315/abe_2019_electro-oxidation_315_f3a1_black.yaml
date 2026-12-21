@@ -13,9 +13,11 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - manufacturer: Metrohm AG
-      name: PGSTAT128N
+    - manufacturer: Metrohm Autolab
+      name: Metrohm Autolab PGSTAT128N
       type: potentiostat
+      model: PGSTAT128N
+      comment: Equipped with an analog scan module.
 system:
   type: electrochemical
   electrolyte:

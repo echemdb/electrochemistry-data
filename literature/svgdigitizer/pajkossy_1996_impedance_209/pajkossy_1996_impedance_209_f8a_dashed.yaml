@@ -66,4 +66,8 @@ experimental:
     temperature:
       unit: K
       value: 293
+  instrumentation:
+    - name: homemade potentiostat
+      type: potentiostat
+      manufacturer: homemade
 echemdbSchemaVersion: 0.12.0

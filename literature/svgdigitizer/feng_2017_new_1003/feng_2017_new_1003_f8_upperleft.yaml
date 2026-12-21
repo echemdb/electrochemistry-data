@@ -4,10 +4,8 @@ experimental:
   instrumentation:
     - type: potentiostat
       manufacturer: Metrohm
-      name: Autolab PGSTAT302N
-    - type: voltage function generator
-      manufacturer: Agilent
-      name: 33220A
+      name: Metrohm Autolab PGSTAT302N
+      model: PGSTAT302N
   operationParameters:
     temperature:
       value: 25

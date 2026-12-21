@@ -96,6 +96,11 @@ experimental:
     temperature:
       unit: deg_C
       value: 20
+  instrumentation:
+    - name: Autolab PGSTAT128N
+      type: potentiostat
+      model: PGSTAT128N
+      comment: Equipped with a Scan250 module. Electrode potentials were corrected for the IR drop after the measurement.
 figureDescription:
   type: raw
   measurementType: CV

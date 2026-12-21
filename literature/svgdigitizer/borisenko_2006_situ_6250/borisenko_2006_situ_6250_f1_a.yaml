@@ -6,6 +6,8 @@ experimental:
   instrumentation:
     - name: PARSTAT 2263
       type: potentiostat, galvanostat
+      model: PARSTAT 2263
+      comment: Controlled by PowerCV software.
   operationParameters:
     temperature:
       unit: K

@@ -12,6 +12,9 @@ source:
 experimental:
   tags:
     - BCV
+  instrumentation:
+    - name: potentiostat
+      type: potentiostat
 system:
   type: electrochemical
   electrolyte:

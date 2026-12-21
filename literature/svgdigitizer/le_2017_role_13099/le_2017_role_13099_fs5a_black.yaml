@@ -13,9 +13,10 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - manufacturer: Metrohm Autolab
-      name: PGSTAT12
+    - name: Autolab PGSTAT12
       type: potentiostat
+      model: PGSTAT12
+      comment: The uncompensated solution resistance was measured using the positive feedback mode of the potentiostat.
 system:
   type: electrochemical
   electrolyte:

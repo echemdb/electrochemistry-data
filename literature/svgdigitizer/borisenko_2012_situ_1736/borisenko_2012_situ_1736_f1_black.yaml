@@ -4,8 +4,15 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: Parstat 2263
+    - name: Princeton Applied Research Parstat 2263
       type: potentiostat
+      model: Parstat 2263
+      manufacturer: Princeton Applied Research
+      comment: Potentiostat/galvanostat controlled by the PowerCV software.
+    - type: glovebox
+      manufacturer: Vacuum-Atmospheres
+      model: OMNI-LAB
+      name: Vacuum Atmospheres OMNI-LAB
   operationParameters:
     temperature:
       unit: K

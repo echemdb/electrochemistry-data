@@ -9,12 +9,29 @@ experimental:
     - BCV
     - UPD
   instrumentation:
-    - name: potentiostat-galvanostat
+    - name: EG&G 263A
       type: potentiostat-galvanostat
-      model: EG&G Model 263A
-    - name: universal programmer
+      model: 263A
+      manufacturer: EG&G
+      comment: Described as a potentiostat-galvanostat.
+    - name: EG&G 175
       type: universal programmer
-      model: EG&G PAR model 175
+      model: '175'
+      manufacturer: EG&G
+      comment: Analog universal programmer.
+    - name: Haake D1
+      type: thermostat
+      manufacturer: Haake
+      model: D1
+    - name: Computer Boards Scope card
+      type: data acquisition
+      manufacturer: Computer Boards, Inc.
+      model: Scope card
+      comment: Used with the Compuscope 512-1 M software package and a personal computer.
+    - name: Haake W13
+      type: water bath
+      manufacturer: Haake
+      model: W13
   operationParameters:
     temperature:
       value: 298

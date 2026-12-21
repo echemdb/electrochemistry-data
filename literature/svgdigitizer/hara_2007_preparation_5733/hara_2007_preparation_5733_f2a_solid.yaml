@@ -13,9 +13,9 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: potentiostat
-      supplier: Autolab
+    - name: Autolab PGSTAT 30
       model: PGSTAT 30
+      type: potentiostat
 system:
   type: electrochemical
   electrolyte:

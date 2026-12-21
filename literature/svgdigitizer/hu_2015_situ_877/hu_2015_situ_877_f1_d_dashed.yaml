@@ -5,8 +5,10 @@ experimental:
     - BCV
   instrumentation:
     - manufacturer: CH Instruments
-      name: CHI631A
+      name: CH Instruments CHI631A
       type: potentiostat
+      model: CHI631A
+      comment: Described as an electrochemical workstation.
   operationParameters:
     temperature:
       unit: K

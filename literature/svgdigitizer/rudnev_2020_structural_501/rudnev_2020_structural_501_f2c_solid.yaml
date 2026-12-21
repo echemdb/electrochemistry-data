@@ -4,8 +4,13 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: pgstat 30 autolab
+    - name: Autolab PGSTAT 30
       type: potentiostat
+      model: PGSTAT 30
+      manufacturer: Autolab
+    - name: potentiostat
+      type: potentiostat
+      comment: Potentiostat and software developed in the Frumkin Institute of Physical Chemistry and Electrochemistry, Russian Academy of Sciences.
   operationParameters:
     temperature:
       unit: K

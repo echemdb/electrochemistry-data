@@ -5,8 +5,10 @@ experimental:
     - BCV
   instrumentation:
     - manufacturer: Ecochemie
-      name: Autolab P20
+      name: Eco Chemie Autolab P20
       type: potentiostat
+      model: P20
+      comment: PC-controlled. Equipped with frequency response analysis.
   operationParameters:
     temperature:
       unit: K
