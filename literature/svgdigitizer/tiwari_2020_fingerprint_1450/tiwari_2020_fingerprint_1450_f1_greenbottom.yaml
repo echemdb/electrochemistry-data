@@ -28,8 +28,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Millipore
+        preparationProcedure:
+          steps:
+            - Millipore
       - name: KOH
         type: base
         concentration:
@@ -95,4 +96,4 @@ system:
           - Prepared by cycles of sputtering and annealing in UHV.
           - Tested for cleanliness and structure by STM in UHV.
           - Transferred to the EC cell (Kel-F) without exposure to air.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

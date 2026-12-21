@@ -61,4 +61,4 @@ experimental:
       value: 298.15
   references:
     - https://doi.org/10.1016/0022-0728(95)04313-6
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

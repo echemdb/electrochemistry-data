@@ -16,8 +16,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Millipore ultrapure water
+        preparationProcedure:
+          steps:
+            - Millipore ultrapure water
         purity:
           grade: ultrapure
       - name: H2SO4
@@ -52,4 +53,4 @@ experimental:
       value: 293
       unit: K
   comment: Experimental details described in Vericat et al., J. Solid State Electrochem. 8 (2004) 794 (ref. 51, https://doi.org/10.1007/s10008-004-0547-4) and Duong et al., J. Phys. Chem. C 111 (2007) 13460 (ref. 52, https://doi.org/10.1021/jp072586i).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

@@ -23,8 +23,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        source:
-          refinement: Millipore Milli Q
+        preparationProcedure:
+          steps:
+            - Millipore Milli Q
       - name: HClO4
         type: acid
         chemicalIdentifiers:
@@ -60,4 +61,4 @@ system:
         steps:
           - heating for 10 s in a gas-oxygen flame
           - cooled in a reductive atmosphere (H2+Ar)
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

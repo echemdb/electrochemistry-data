@@ -11,8 +11,11 @@ system:
           value: 100
           unit: volume percent
         source:
-          refinement: Milli-Q
-          quality: ultrapure water
+          purity:
+            grade: ultrapure water
+        preparationProcedure:
+          steps:
+            - Milli-Q
         purity:
           totalIonConductivity: {value: 18.2, unit: MOhm cm}
           totalOrganicCarbon: {value: 3, unit: "ppb"}
@@ -69,4 +72,4 @@ experimental:
     temperature:
       value: 20
       unit: deg_C
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

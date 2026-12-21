@@ -78,4 +78,4 @@ system:
     parts:
       - name: glass
         type: cell
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

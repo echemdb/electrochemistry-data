@@ -19,8 +19,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q
+        preparationProcedure:
+          steps:
+            - Milli-Q
         purity:
           grade: ultrapure
       - name: H2SO4
@@ -54,4 +55,4 @@ system:
           - The detailed procedure is described in the source publication.
         references:
           - https://doi.org/10.1021/j100023a031
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

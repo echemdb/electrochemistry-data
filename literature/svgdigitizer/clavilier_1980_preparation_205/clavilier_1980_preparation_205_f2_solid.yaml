@@ -21,8 +21,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Millipore Super Q
+        preparationProcedure:
+          steps:
+            - Millipore Super Q
         purity:
           grade: ultrapure
       - name: H2SO4
@@ -53,4 +54,4 @@ system:
           unit: mm
           comment: Approximate diameter of the single-crystal bead.
 
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

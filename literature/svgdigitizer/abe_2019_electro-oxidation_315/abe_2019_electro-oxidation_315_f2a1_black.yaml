@@ -26,8 +26,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        source:
-          refinement: Millipore Milli Q
+        preparationProcedure:
+          steps:
+            - Millipore Milli Q
         purity:
           grade: ultrapure
       - name: HClO4
@@ -61,4 +62,4 @@ system:
           value: 3
           unit: mm
           comment: Approximate diameter of the single-crystal bead.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

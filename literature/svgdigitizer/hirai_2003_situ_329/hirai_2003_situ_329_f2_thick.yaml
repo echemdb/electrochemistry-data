@@ -16,8 +16,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q
+        preparationProcedure:
+          steps:
+            - Milli-Q
       - name: H2SO4
         type: acid
         concentration:
@@ -25,7 +26,8 @@ system:
           unit: mmol / l
         source:
           supplier: Wako
-          quality: Superior
+          purity:
+            grade: Superior
   electrodes:
     - name: RE
       function: reference electrode
@@ -47,4 +49,4 @@ experimental:
   operationParameters:
     temperature:
       value: rt
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

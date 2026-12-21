@@ -61,4 +61,4 @@ system:
       preparationProcedure:
         steps:
           - Mechanically and electrochemically polished, diluted acid rinsing.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

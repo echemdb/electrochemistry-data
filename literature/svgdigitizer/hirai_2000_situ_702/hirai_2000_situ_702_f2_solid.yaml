@@ -19,8 +19,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q
+        preparationProcedure:
+          steps:
+            - Milli-Q
       - name: Na2SO4
         type: salt
         concentration:
@@ -50,4 +51,4 @@ system:
         steps:
           - Created from a single crystalline rod.
           - Orientation by Laue backscattering, mechanically polished and etched.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0
