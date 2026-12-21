@@ -380,6 +380,29 @@ def fix_bib_utf8(
     return changes
 
 
+def _unescape_ampersands(bib_data):
+    r"""
+    Replace ``\&`` by ``&`` in all fields of ``bib_data``.
+
+    pybtex escapes ``&`` when writing but keeps ``\&`` when reading, so
+    without this every normalization would add another backslash.
+
+    EXAMPLES::
+
+        >>> bib = parse_string('@article{k, journal = "A \\& B"}', "bibtex")
+        >>> for _ in range(3):
+        ...     _unescape_ampersands(bib)
+        ...     bib = parse_string(bib.to_string("bibtex"), "bibtex")
+        >>> bib.entries["k"].fields["journal"]
+        'A \\& B'
+
+    """
+    for entry in bib_data.entries.values():
+        for name, value in entry.fields.items():
+            if "\\&" in value:
+                entry.fields[name] = value.replace("\\&", "&")
+
+
 def normalize_bib(
     bib_path="literature/bibliography/bibliography.bib",
     dry_run=False,
@@ -403,6 +426,7 @@ def normalize_bib(
         original = f.read()
 
     bib_data = parse_file(bib_path, bib_format="bibtex")
+    _unescape_ampersands(bib_data)
     normalized = bib_data.to_string("bibtex")
 
     if normalized == original:
