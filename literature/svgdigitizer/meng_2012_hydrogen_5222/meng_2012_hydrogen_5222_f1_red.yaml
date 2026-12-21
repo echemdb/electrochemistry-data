@@ -5,7 +5,6 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-      crystallographicOrientation: poly
     - name: RE
       function: reference electrode
       source:
