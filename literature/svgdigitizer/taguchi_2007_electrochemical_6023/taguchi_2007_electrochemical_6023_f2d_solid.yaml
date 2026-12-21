@@ -32,15 +32,14 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        source:
-          purity:
-            grade: ultra-pure
-            totalIonConductivity:
-              value: 18.2
-              unit: MOhm cm
         preparationProcedure:
           steps:
             - Purified with an Elga Purelab Ultra system.
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
       - name: HClO4
         type: acid
         chemicalIdentifiers:

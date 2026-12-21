@@ -10,13 +10,11 @@ system:
         proportion:
           value: 100
           unit: volume percent
-        source:
-          purity:
-            grade: ultrapure water
         preparationProcedure:
           steps:
             - Purified with a Milli-Q SP-TOC system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm

@@ -20,10 +20,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Millipore Inc
-        purity:
-          grade: Milli-Q UV-Plus
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore Milli-Q UV-Plus system.
       - name: NaOH
         type: base
         concentration:

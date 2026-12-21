@@ -27,8 +27,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Millipore MilliQ gradient A10 system
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore MilliQ gradient A10 system.
         purity:
           totalIonConductivity:
             value: 18.2

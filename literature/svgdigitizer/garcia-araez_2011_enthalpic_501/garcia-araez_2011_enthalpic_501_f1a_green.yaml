@@ -40,7 +40,7 @@ system:
           steps:
             - Purified with a Milli-Q plus 185 system.
         purity:
-          grade: ultrapur
+          grade: ultrapure
       - name: HClO4
         type: acid
         chemicalIdentifiers:

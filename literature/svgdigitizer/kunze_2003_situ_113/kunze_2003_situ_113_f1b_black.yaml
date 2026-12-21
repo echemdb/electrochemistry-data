@@ -19,8 +19,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Millipore
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore system.
         purity:
           totalIonConductivity:
             value: 18

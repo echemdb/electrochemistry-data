@@ -43,7 +43,7 @@ system:
     components:
       - name: H2O
         purity:
-          grade: ultrapure water
+          grade: ultrapure
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

@@ -40,7 +40,7 @@ system:
           steps:
             - Purified with a Millipore Milli-Q system.
         purity:
-          grade: ultrapure water
+          grade: ultrapure
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
