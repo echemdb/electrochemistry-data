@@ -49,4 +49,5 @@ experimental:
     temperature:
       value: 298
       unit: K
+  comment: Experimental details described in Pine Instrument Co. (ref. 13).
 echemdbSchemaVersion: 0.10.0

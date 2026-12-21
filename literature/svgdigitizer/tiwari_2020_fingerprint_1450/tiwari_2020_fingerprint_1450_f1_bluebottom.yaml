@@ -19,6 +19,7 @@ experimental:
       manufacturer: Bio-Logic
       model: SP200
       comment: Controlled with the EC-Lab software of Bio-Logic.
+  url: https://doi.org/10.1002/cphc.201900588
 system:
   type: electrochemical
   electrolyte:

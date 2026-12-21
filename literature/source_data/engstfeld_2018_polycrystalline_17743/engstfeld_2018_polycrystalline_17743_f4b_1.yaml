@@ -82,8 +82,6 @@ system:
     type: aqueous
   electrochemicalCell:
     type: hanging meniscus cell attached to UHV system
-    source:
-      url: https://doi.org/10.1002/chem.201803418
 source:
   citationKey: engstfeld_2018_polycrystalline_17743
   url: https://doi.org/10.1002/chem.201803418

@@ -21,6 +21,7 @@ experimental:
     temperature:
       value: 293
       unit: K
+  url: https://doi.org/10.1016/0013-4686(76)85072-4
 source:
   citationKey: gomez_2004_effect_228
   url: https://doi.org/10.1021/jp034982g

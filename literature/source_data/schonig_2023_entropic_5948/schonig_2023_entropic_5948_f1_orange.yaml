@@ -10,6 +10,7 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  url: https://doi.org/10.1002/anie.201600337
 system:
   type: electrochemical
   electrodes:
@@ -66,6 +67,7 @@ system:
     type: electrochemical microcalorimetry cell
     source:
       url: https://doi.org/10.1063/1.4922859
+    comment: Cell described in Etzel, Bickel, Schuster, Rev. Sci. Instrum. 81 (2010) 034101 (SI ref. 1, https://doi.org/10.1063/1.3309785) and Frittmann, Halka, Jaramillo, Schuster, Rev. Sci. Instrum. 86 (2015) 064102 (SI ref. 2, https://doi.org/10.1063/1.4922859).
 source:
   citationKey: schonig_2023_entropic_5948
   url: https://doi.org/10.1039/D2CP04680F

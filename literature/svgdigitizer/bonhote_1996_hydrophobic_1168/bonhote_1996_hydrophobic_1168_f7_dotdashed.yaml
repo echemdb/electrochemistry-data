@@ -24,6 +24,7 @@ system:
       function: reference electrode
       description: The reference electrode is a Pt electrode in a solution of 15 mM iodine and 60 mM NPr4+I- in the ionic liquid under study (I-/I3- couple), connected to the cell by a glass frit. Its potential is -0.195 V vs ferrocene/ferrocenium in EtMeIm+Tf2N- (caption of Figure 7).
       material: Pt
+      comment: Reference electrode described in Cooper, Sullivan, Proceedings of the 8th International Symposium on Molten Salts, ECS Proceedings Vol. 92-16 (1992) 386 (ref. 2).
     - name: WE
       function: working electrode
       description: A Pt disk sealed in Pyrex tubing.

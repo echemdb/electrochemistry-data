@@ -59,4 +59,5 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  url: https://doi.org/10.1016/0022-0728(95)04313-6
 echemdbSchemaVersion: 0.10.0

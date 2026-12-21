@@ -12,6 +12,7 @@ source:
 experimental:
   tags:
     - BCV
+  url: https://doi.org/10.1016/0013-4686(76)85072-4
 system:
   type: electrochemical
   electrolyte:

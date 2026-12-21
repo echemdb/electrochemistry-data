@@ -80,6 +80,9 @@ system:
         value: 0.1
       value: 0.29
     type: aqueous
+  electrochemicalCell:
+    source:
+      url: https://doi.org/10.1016/0022-0728(90)87221-5
 source:
   citationKey: durand_1992_situ_1977
   url: https://doi.org/10.1016/0013-4686(92)87111-C
