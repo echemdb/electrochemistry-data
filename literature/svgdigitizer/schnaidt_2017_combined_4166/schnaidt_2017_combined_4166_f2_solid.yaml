@@ -12,6 +12,7 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  url: https://doi.org/10.1016/0039-6028(93)90533-P
 system:
   type: electrochemical
   electrodes:
@@ -72,6 +73,8 @@ system:
           purity:
             grade: 6N
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Heinen, Chen, Jusys, Behm, Electrochim. Acta 52 (2007) 5634 (ref. 47, https://doi.org/10.1016/j.electacta.2007.01.055), Jusys, Massong, Baltruschat, J. Electrochem. Soc. 146 (1999) 1093 (ref. 52, https://doi.org/10.1149/1.1391726) and Jusys, Behm, J. Phys. Chem. B 105 (2001) 10874 (ref. 55, https://doi.org/10.1021/jp011510y).
 source:
   citationKey: schnaidt_2017_combined_4166
   url: https://doi.org/10.1039/C6CP06051J

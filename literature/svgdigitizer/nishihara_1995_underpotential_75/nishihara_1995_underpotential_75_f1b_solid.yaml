@@ -13,6 +13,7 @@ experimental:
   tags:
     - BCV
     - UPD
+  url: https://doi.org/10.1016/0022-0728(92)80430-c
 system:
   type: electrochemical
   electrolyte:

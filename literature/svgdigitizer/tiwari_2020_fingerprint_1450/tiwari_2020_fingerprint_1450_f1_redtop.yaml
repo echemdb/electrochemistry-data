@@ -58,6 +58,8 @@ system:
       - name: cell body
         type: vessel
         description: Conventional PTFE electrochemical cell body.
+    source:
+      url: https://doi.org/10.1021/acsenergylett.9b01064
   electrodes:
     - name: CE
       function: counter electrode

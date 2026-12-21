@@ -55,4 +55,5 @@ experimental:
       uncertainty:
         value: 1.0
         unit: deg_C
+  url: https://doi.org/10.1016/s0022-0728(96)04700-6
 echemdbSchemaVersion: 0.10.0

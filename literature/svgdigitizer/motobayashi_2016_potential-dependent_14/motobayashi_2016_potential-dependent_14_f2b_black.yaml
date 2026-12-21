@@ -33,6 +33,11 @@ system:
         name: H2O
         type: solute
     type: ionic liquid
+    preparationProcedure:
+      url: https://doi.org/10.1021/jz401645c
+  electrochemicalCell:
+    source:
+      url: https://doi.org/10.1021/jz401645c
 source:
   citationKey: motobayashi_2016_potential-dependent_14
   url: https://doi.org/10.1016/j.elecom.2016.01.018

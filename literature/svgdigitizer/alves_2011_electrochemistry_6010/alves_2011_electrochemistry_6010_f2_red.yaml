@@ -61,6 +61,8 @@ system:
     ph:
       value: 1
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
 source:
   citationKey: alves_2011_electrochemistry_6010
   url: https://doi.org/10.1039/C0CP01001D
@@ -77,4 +79,5 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  comment: Experimental details described in Kopatzki, thesis, LMU Muenchen (1994) (ref. 37).
 echemdbSchemaVersion: 0.10.0

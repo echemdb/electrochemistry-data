@@ -54,6 +54,8 @@ system:
           cas: 7447-40-7
           smiles: '[K+].[Cl-]'
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Wandlowski, Wang, Ocko, J. Electroanal. Chem. 500 (2001) 418 (ref. 5, https://doi.org/10.1016/s0022-0728(00)00380-6) and Pajkossy, Wandlowski, Kolb, J. Electroanal. Chem. 414 (1996) 209 (ref. 19, https://doi.org/10.1016/s0022-0728(96)04700-6).
 source:
   citationKey: abou_2003_electrosorption_211
   techniques:

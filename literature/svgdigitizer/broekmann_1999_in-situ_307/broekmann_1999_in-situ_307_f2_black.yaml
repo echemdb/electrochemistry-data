@@ -13,6 +13,7 @@ experimental:
   tags:
     - BCV
     - SHA
+  comment: Experimental details described in Besocke, Surf. Sci. 181 (1987) 145 (ref. 11, https://doi.org/10.1016/0039-6028(87)90151-8) and Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
 system:
   type: electrochemical
   electrolyte:
@@ -51,4 +52,6 @@ system:
           - Inductive annealed for 6h at 900 °C in 5N argon.
           - 15 min inductive annealing before each measurement.
           - details see https://doi.org/10.1016/j.electacta.2006.11.048.
+  electrochemicalCell:
+    comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
 echemdbSchemaVersion: 0.10.0

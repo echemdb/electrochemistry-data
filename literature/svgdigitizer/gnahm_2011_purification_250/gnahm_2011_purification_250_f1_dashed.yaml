@@ -57,6 +57,9 @@ system:
           refinement: Vacuum-drying at 2E-4 mbar at 80°C for 24 h.
         type: solvent
     type: ionic liquid
+  electrochemicalCell:
+    source:
+      url: https://doi.org/10.1016/j.electacta.2009.08.031
 source:
   citationKey: gnahm_2011_purification_250
   url: https://doi.org/10.1016/j.jelechem.2010.11.019

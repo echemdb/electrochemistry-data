@@ -37,6 +37,9 @@ system:
     ph:
       value: 12.5
     type: aqueous
+  electrochemicalCell:
+    source:
+      url: https://doi.org/10.1021/jp012960t
 source:
   citationKey: nakamura_2014_structural_22136
   url: https://doi.org/10.1021/jp506979p

@@ -33,6 +33,8 @@ system:
     ph:
       value: 3.2
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at Platinum Single Crystal Electrodes, Electroanalytical Chemistry 24 (2011) 75 (ref. 25).
 source:
   citationKey: mello_2018_bromide_18562
   url: https://doi.org/10.1021/acs.jpcc.8b05685
