@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: EG&G Model PAR VMP2/Z
       type: potentiostat
@@ -49,7 +49,8 @@ system:
         type: solute
     type: ionic liquid
     preparationProcedure:
-      url: https://doi.org/10.1021/jp984145s
+      references:
+        - https://doi.org/10.1021/jp984145s
 source:
   citationKey: howlett_2006_electrochemistry_1483
   url: https://doi.org/10.1524/zpch.2006.220.10.1483
@@ -72,4 +73,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

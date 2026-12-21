@@ -28,7 +28,8 @@ system:
       preparationProcedure:
         steps:
           - Annealed in an H2-O2 flame.
-        url: https://doi.org/10.1016/s0022-0728(79)80022-4
+        references:
+          - https://doi.org/10.1016/s0022-0728(79)80022-4
   electrolyte:
     components:
       - name: H2O
@@ -81,8 +82,8 @@ system:
       value: 0.29
     type: aqueous
   electrochemicalCell:
-    source:
-      url: https://doi.org/10.1016/0022-0728(90)87221-5
+    references:
+      - https://doi.org/10.1016/0022-0728(90)87221-5
 source:
   citationKey: durand_1992_situ_1977
   url: https://doi.org/10.1016/0013-4686(92)87111-C
@@ -98,4 +99,4 @@ experimental:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

@@ -49,5 +49,6 @@ system:
           - Preparation was performed in UHV.
           - Sputtered with 1 keV Ar ions at room temperature. Then five cycles of oxygen adsorption and desorption.
           - Flash annealed in UHV at 1400 °C.
-        url: https://doi.org/10.1016/0039-6028(75)90409-4
-echemdbSchemaVersion: 0.10.0
+        references:
+          - https://doi.org/10.1016/0039-6028(75)90409-4
+echemdbSchemaVersion: 0.11.0

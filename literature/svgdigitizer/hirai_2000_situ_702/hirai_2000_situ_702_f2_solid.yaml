@@ -50,4 +50,4 @@ system:
         steps:
           - Created from a single crystalline rod.
           - Orientation by Laue backscattering, mechanically polished and etched.
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

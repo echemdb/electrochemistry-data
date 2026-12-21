@@ -80,4 +80,4 @@ system:
           - Mechanically polished on fine grade emery papers.
           - Electrochemically polished in a phosphoric acid solution at constant voltage.
           - Thoroughly washed with pure water, cleaned in H2SO4 and washed again with pure water.
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

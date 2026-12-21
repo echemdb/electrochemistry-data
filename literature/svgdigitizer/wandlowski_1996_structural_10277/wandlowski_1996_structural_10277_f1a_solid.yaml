@@ -38,8 +38,8 @@ system:
           smiles: O
     type: aqueous
   electrochemicalCell:
-    source:
-      url: https://doi.org/10.1103/physrevb.46.10321
+    references:
+      - https://doi.org/10.1103/physrevb.46.10321
 source:
   citationKey: wandlowski_1996_structural_10277
   url: https://doi.org/10.1021/jp9600064
@@ -63,5 +63,6 @@ experimental:
     temperature:
       unit: K
       value: 293
-  url: https://doi.org/10.1016/0013-4686(76)85072-4
-echemdbSchemaVersion: 0.10.0
+  references:
+    - https://doi.org/10.1016/0013-4686(76)85072-4
+echemdbSchemaVersion: 0.11.0

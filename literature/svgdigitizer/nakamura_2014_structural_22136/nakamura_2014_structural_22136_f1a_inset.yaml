@@ -38,8 +38,8 @@ system:
       value: 12.5
     type: aqueous
   electrochemicalCell:
-    source:
-      url: https://doi.org/10.1021/jp012960t
+    references:
+      - https://doi.org/10.1021/jp012960t
 source:
   citationKey: nakamura_2014_structural_22136
   url: https://doi.org/10.1021/jp506979p
@@ -65,4 +65,4 @@ experimental:
     temperature:
       unit: K
       value: 298.15
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

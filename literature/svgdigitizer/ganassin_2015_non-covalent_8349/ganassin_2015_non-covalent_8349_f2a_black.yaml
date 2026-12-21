@@ -1,17 +1,17 @@
 curation:
   process:
-  - role: curator
-    name: Albert Engstfeld
-    orcid: https://orcid.org/0000-0002-9686-3948
-    date: 2025-08-25
+    - role: curator
+      name: Albert Engstfeld
+      orcid: https://orcid.org/0000-0002-9686-3948
+      date: 2025-08-25
 source:
   url: https://doi.org/10.1039/C4CP04791E
   citationKey: ganassin_2015_non-covalent_8349
   techniques:
-  - CV
+    - CV
 experimental:
   tags:
-  - BCV
+    - BCV
 system:
   type: electrochemical
   electrolyte:
@@ -47,7 +47,8 @@ system:
       source:
         supplier: Mateck
       preparationProcedure:
-        url: https://doi.org/10.1039/C3CP51998H
+        references:
+          - https://doi.org/10.1039/C3CP51998H
         comment: Preparation described in Bondarenko et al., Langmuir 27 (2011) 2058 (ref. 32, https://doi.org/10.1021/la1042475).
       shape:
         diameter:
@@ -56,4 +57,4 @@ system:
   electrochemicalCell:
     comment: Cell described in Tymoczko, Schuhmann, Bandarenka, Phys. Chem. Chem. Phys. 15 (2013) 12998 (ref. 30, https://doi.org/10.1039/c3cp51998h) and Bondarenko, Stephens, Chorkendorff, Electrochem. Commun. 23 (2012) 33 (ref. 31, https://doi.org/10.1016/j.elecom.2012.06.030).
 
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0
