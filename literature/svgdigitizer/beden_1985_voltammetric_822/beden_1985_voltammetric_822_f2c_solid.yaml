@@ -42,8 +42,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
   electrodes:
     - name: RE
       function: reference electrode

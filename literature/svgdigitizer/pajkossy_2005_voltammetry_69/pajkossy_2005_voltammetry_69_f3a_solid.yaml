@@ -30,8 +30,9 @@ system:
             grade: puriss
       - name: N2
         type: gas
-        purity:
-          grade: 5N
+        source:
+          purity:
+            grade: 5N
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6
   electrodes:
     - name: RE

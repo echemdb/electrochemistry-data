@@ -29,8 +29,8 @@ system:
           unit: mol / l
         source:
           supplier: Wako
-        purity:
-          grade: Superior
+          purity:
+            grade: Superior
     ph:
       value: 6.5
   electrodes:
@@ -44,9 +44,9 @@ system:
       crystallographicOrientation: '110'
       source:
         supplier: Monocrystal
-      purity:
-        grade: "99.9"
-        unit: pct
+        purity:
+          value: 99.9
+          unit: pct
       preparationProcedure:
         steps:
           - Created from a single crystalline rod.

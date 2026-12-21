@@ -31,14 +31,14 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
       - name: Ar
         type: gas
         source:
           supplier: Air Liquide
-        purity:
-          grade: "5.0"
+          purity:
+            grade: "5.0"
   electrodes:
     - name: WE
       function: working electrode

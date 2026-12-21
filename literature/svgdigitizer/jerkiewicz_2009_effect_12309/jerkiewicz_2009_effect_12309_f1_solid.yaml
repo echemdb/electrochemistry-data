@@ -47,8 +47,9 @@ system:
         concentration:
           value: 0.05
           unit: mol / l
-        purity:
-          grade: BDH Aristar
+        source:
+          purity:
+            grade: BDH Aristar
       - name: CuSO4*5H2O
         type: salt
         chemicalIdentifiers:
@@ -59,12 +60,13 @@ system:
           unit: mmol / l
         source:
           supplier: Aldrich
-        purity:
-          grade: 5N
+          purity:
+            grade: 5N
       - name: Ar
         type: gas
-        purity:
-          grade: high-purity
+        source:
+          purity:
+            grade: high-purity
   electrodes:
     - name: RE
       function: reference electrode

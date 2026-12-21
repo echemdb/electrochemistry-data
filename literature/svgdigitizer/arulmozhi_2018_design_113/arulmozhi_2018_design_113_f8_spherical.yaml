@@ -34,8 +34,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
   electrodes:
     - name: WE
       function: working electrode

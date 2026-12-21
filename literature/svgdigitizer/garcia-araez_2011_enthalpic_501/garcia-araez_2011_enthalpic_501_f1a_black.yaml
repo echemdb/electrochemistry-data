@@ -53,8 +53,6 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
-        purity:
-          grade: suprapur
   electrodes:
     - name: RE
       function: reference electrode

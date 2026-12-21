@@ -31,8 +31,8 @@ system:
           unit: mol / l
         source:
           supplier: Cica-Merck
-        purity:
-          grade: ultrapure
+          purity:
+            grade: ultrapure
   electrodes:
     - name: WE
       function: working electrode
@@ -44,9 +44,10 @@ system:
         diameter:
           value: 0.8
           unit: mm
-      purity:
-        value: 99.999
-        unit: pct
+      source:
+        purity:
+          value: 99.999
+          unit: pct
       preparationProcedure:
         steps:
           - Made out of a molten ball formed at the end of a Ir wire in a hydrogen-oxygen flame.

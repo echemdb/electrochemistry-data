@@ -34,8 +34,9 @@ system:
         concentration:
           value: 0.05
           unit: mol / l
-        purity:
-          grade: ultrahigh purity
+        source:
+          purity:
+            grade: ultrahigh purity
       - name: N2
         type: gas
     ph:
@@ -55,11 +56,11 @@ system:
       function: working electrode
       type: single crystal
       material: Co
-      purity:
-        grade: 4N
       crystallographicOrientation: '0001'
       source:
         supplier: Mateck
+        purity:
+          grade: 4N
       preparationProcedure:
         steps:
           - Surfaces of crystals were polished and metallographically finished with 0.25 µm diamond paste, and sonicated in trichloroethylene, acetone and finally pure water.

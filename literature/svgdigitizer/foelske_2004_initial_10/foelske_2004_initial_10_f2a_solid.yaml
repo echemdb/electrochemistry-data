@@ -35,8 +35,8 @@ system:
           unit: mol / l
         source:
           supplier: Gen-Apex
-        purity:
-          grade: ultrapure
+          purity:
+            grade: ultrapure
     ph:
       value: 13
   electrodes:

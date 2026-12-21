@@ -40,8 +40,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapure
+          purity:
+            grade: suprapure
     comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE

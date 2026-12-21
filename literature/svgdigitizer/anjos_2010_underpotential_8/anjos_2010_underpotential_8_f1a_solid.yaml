@@ -28,8 +28,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: 95-98.0%
+          purity:
+            grade: 95-98.0%
   electrodes:
     - name: WE
       function: working electrode

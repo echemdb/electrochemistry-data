@@ -37,8 +37,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapur
+          purity:
+            grade: suprapur
       - name: Ar
         type: gas
   electrodes:

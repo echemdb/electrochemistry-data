@@ -33,8 +33,8 @@ system:
           unit: mol / l
         source:
           supplier: Gen-Apex
-        purity:
-          grade: ultra pure
+          purity:
+            grade: ultra pure
   electrodes:
     - name: CE
       function: counter electrode

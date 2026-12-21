@@ -43,14 +43,12 @@ system:
           supplier: Sigma-Aldrich
           purity:
             grade: TraceSelect
-        purity:
-          grade: high purity
       - name: Ar
         type: gas
         source:
           supplier: Air Products
-        purity:
-          value: 5.0
+          purity:
+            value: 5.0
     ph:
       value: 13
   electrodes:

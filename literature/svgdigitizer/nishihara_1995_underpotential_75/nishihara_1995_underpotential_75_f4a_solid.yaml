@@ -33,8 +33,6 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
-        purity:
-          grade: suprapur
       - name: Ar
         type: gas
         source:

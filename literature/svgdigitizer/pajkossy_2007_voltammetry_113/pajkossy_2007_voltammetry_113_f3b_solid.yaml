@@ -24,12 +24,14 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-        purity:
-          grade: suprapur
+        source:
+          purity:
+            grade: suprapur
       - name: N2
         type: gas
-        purity:
-          grade: 5N
+        source:
+          purity:
+            grade: 5N
     ph:
       value: 10
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6

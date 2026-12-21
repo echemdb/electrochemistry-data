@@ -50,9 +50,10 @@ system:
             grade: supra pure
       - name: N2
         type: gas
-        purity:
-          value: 99.999
-          unit: pct
+        source:
+          purity:
+            value: 99.999
+            unit: pct
   electrodes:
     - name: CE
       function: counter electrode

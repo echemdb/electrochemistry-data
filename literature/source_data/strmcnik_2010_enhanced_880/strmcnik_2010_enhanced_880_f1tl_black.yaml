@@ -28,8 +28,8 @@ system:
           unit: volume percent
         source:
           supplier: Airgas
-        purity:
-          grade: 5N5
+          purity:
+            grade: 5N5
   electrodes:
     - name: WE
       function: working electrode

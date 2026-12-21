@@ -70,8 +70,8 @@ system:
       crystallographicOrientation: "111"
       source:
         supplier: MaTecK GmbH
-      purity:
-        grade: 5N
+        purity:
+          grade: 5N
       geometricElectrolyteContactArea:
         value: 0.1241
         unit: cm2
