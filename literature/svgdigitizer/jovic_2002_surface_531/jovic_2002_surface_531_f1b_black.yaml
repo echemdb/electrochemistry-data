@@ -36,10 +36,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Barnstead
-          purity:
-            grade: EASY pure UV
+        preparationProcedure:
+          steps:
+            - Purified with a Barnstead EASY pure UV system.
       - name: NaOH
         type: base
         concentration:

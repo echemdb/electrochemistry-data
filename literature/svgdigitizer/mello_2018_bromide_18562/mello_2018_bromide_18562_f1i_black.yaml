@@ -50,7 +50,7 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
+    - BCV
   operationParameters:
     temperature:
       unit: K

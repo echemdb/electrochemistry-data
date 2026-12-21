@@ -24,7 +24,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - PureLab Plus System, Elga
+            - Purified with an Elga PureLab Plus system.
         purity:
           grade: ultrapure
           totalIonConductivity:

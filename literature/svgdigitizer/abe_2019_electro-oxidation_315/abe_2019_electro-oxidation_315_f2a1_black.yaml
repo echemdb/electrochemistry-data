@@ -28,7 +28,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Millipore Milli Q
+            - Purified with a Millipore Milli-Q system.
         purity:
           grade: ultrapure
       - name: HClO4

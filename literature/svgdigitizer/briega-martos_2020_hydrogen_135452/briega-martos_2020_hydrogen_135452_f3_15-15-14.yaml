@@ -41,9 +41,8 @@ system:
     type: aqueous
     components:
       - name: H2O
-        source:
-          purity:
-            grade: ultrapure water
+        purity:
+          grade: ultrapure water
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

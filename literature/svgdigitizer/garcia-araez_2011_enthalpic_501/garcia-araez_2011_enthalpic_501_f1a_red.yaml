@@ -38,7 +38,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Milli-Q plus 185
+            - Purified with a Milli-Q plus 185 system.
         purity:
           grade: ultrapur
       - name: HClO4

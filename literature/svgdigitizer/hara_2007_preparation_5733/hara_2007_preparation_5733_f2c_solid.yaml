@@ -25,7 +25,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Milli-Q water
+            - Purified with a Milli-Q system.
         purity:
           totalOrganicCarbon:
             value: 3

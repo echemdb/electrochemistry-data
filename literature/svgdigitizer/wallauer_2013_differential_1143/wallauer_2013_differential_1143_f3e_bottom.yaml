@@ -53,7 +53,7 @@ system:
           supplier: IoLiTec
         preparationProcedure:
           steps:
-            - vacuum-dried at 50-80 °C for 24h
+            - Vacuum dried at 50-80 °C for 24 h.
         type: solvent
     type: ionic liquid
 source:

@@ -23,7 +23,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Millipore Super Q
+            - Purified with a Millipore Super Q system.
         purity:
           grade: ultrapure
       - name: H2SO4

@@ -28,7 +28,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Elga PureUltra
+            - Purified with an Elga PureUltra system.
         purity:
           grade: ultrapure
       - name: NaOH

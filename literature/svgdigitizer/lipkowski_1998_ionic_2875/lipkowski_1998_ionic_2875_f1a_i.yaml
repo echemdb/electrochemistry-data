@@ -53,8 +53,8 @@ curation:
       date: 2022-01-21
 experimental:
   tags:
-  - BCV
-  - SHA
+    - BCV
+    - SHA
   operationParameters:
     temperature:
       unit: K

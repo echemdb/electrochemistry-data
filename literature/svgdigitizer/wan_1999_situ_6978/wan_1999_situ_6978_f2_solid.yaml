@@ -21,7 +21,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Milli-Q
+            - Purified with a Milli-Q system.
         purity:
           grade: ultrapure
       - name: H2SO4

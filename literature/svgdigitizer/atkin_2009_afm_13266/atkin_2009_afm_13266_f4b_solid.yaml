@@ -56,7 +56,7 @@ system:
             grade: ultrapure
         preparationProcedure:
           steps:
-            - vacuum dried at 120 °C
+            - Vacuum dried at 120 °C.
         type: solvent
     type: ionic liquid
 source:

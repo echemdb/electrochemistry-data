@@ -18,7 +18,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Milli-Q Integral Water Purification System
+            - Purified with a Milli-Q Integral Water Purification System.
         purity:
           grade: ultrapure
           totalIonConductivity:

@@ -13,7 +13,7 @@ system:
             grade: ultrapure water
         preparationProcedure:
           steps:
-            - triply pyrodistilled
+            - Triply pyrodistilled.
       - name: HClO4
         type: acid
         source:

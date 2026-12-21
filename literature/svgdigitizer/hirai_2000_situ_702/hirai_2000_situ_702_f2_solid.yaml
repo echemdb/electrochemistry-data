@@ -21,7 +21,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Milli-Q
+            - Purified with a Milli-Q system.
       - name: Na2SO4
         type: salt
         concentration:

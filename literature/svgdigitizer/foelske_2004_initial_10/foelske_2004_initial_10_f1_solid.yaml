@@ -8,9 +8,9 @@ source:
   url: https://doi.org/10.1016/j.susc.2003.12.059
   citationKey: foelske_2004_initial_10
   techniques:
-  - CV
+    - CV
 experimental:
-  tags: 
+  tags:
     - BCV
   comment: Experimental details described in Foelske, Strehblow, ISE Proceedings 2001, Corrosion and Corrosion Protection (2001) 9 (ref. 7), Foelske, Strehblow, Surf. Interf. Anal. 34 (2002) 125 (ref. 8, https://doi.org/10.1002/sia.1267), Foelske, Strehblow, Surf. Interf. Anal. 29 (2000) 548 (ref. 9, https://doi.org/10.1002/1096-9918(200008)29:8<548::aid-sia902>3.0.co;2-q) and Haupt, Collisi, Speckmann, Strehblow, J. Electroanal. Chem. 194 (1985) 179 (ref. 20, https://doi.org/10.1016/0022-0728(85)85002-6).
 system:

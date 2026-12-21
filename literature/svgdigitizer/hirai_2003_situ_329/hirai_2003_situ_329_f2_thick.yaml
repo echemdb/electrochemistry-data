@@ -18,7 +18,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Milli-Q
+            - Purified with a Milli-Q system.
       - name: H2SO4
         type: acid
         concentration:

@@ -24,7 +24,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Barnstead UV Pure system
+            - Purified with a Barnstead UV Pure system.
         purity:
           grade: ultrapure
           totalIonConductivity:

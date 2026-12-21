@@ -30,7 +30,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Millipore
+            - Purified with a Millipore system.
       - name: KOH
         type: base
         concentration:

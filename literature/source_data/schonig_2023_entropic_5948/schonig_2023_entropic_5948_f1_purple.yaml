@@ -52,12 +52,11 @@ system:
         proportion:
           unit: volume percent
           value: 100
-        source:
-          purity:
-            grade: ultrapure water
         preparationProcedure:
           steps:
-            - Millipore Milli-Q
+            - Purified with a Millipore Milli-Q system.
+        purity:
+          grade: ultrapure water
         type: solvent
       - concentration:
           unit: mol / l

@@ -18,7 +18,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Millipore ultrapure water
+            - Purified with a Millipore system.
         purity:
           grade: ultrapure
       - name: H2SO4

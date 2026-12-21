@@ -24,7 +24,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Millipore Milli Q
+            - Purified with a Millipore Milli-Q system.
       - name: HClO4
         type: acid
         chemicalIdentifiers:

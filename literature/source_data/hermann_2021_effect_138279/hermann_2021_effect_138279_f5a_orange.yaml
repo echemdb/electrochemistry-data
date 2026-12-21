@@ -24,7 +24,7 @@ system:
             grade: ultrapure water
         preparationProcedure:
           steps:
-            - Sartorius arium 611UV
+            - Purified with a Sartorius Arium 611UV system.
         purity:
           totalIonConductivity:
             value: 18.2

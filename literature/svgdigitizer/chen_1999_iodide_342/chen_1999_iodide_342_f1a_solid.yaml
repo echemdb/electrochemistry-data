@@ -59,7 +59,7 @@ system:
             grade: ultrapure water
         preparationProcedure:
           steps:
-            - Milli-Q plus UV
+            - Purified with a Milli-Q plus UV system.
         purity:
           totalIonConductivity:
             value: 18.3

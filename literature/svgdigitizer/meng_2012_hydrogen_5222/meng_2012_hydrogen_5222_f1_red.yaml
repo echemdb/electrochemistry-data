@@ -38,9 +38,6 @@ system:
           supplier: Merck KGaA
           purity:
             grade: ultra-pure grade
-        preparationProcedure:
-          steps:
-            - as-received
         type: solvent
       - concentration:
           unit: mol / l

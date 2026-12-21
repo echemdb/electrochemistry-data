@@ -40,7 +40,7 @@ system:
               unit: MOhm cm
         preparationProcedure:
           steps:
-            - Elga Purelab Ultra
+            - Purified with an Elga Purelab Ultra system.
       - name: HClO4
         type: acid
         chemicalIdentifiers:
