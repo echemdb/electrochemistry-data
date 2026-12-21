@@ -166,6 +166,9 @@ pixi run -e dev validate-bib-keys  # Check bib keys match expected identifiers
 pixi run -e dev validate-bib-utf8  # Check for LaTeX accent encodings
 pixi run -e dev validate-bib-dois  # Check bib DOIs match source.url of the YAMLs
 pixi run -e dev validate-citation-keys  # Check every YAML citationKey exists in the bib
+# Check DOI URLs cited outside source.url (e.g. preparationProcedure.url) against the bib:
+# known, no duplicate DOIs, no entry citing itself, every bib entry used
+pixi run -e dev validate-cited-dois
 
 # Every input YAML must end with echemdbSchemaVersion == SCHEMA_VERSION
 pixi run -e dev validate-schema-version-stamps
@@ -285,6 +288,7 @@ Examples:
 - **Don't read all files in `literature/svgdigitizer/`** - There are 273+ entries. Sample a few to understand structure.
 - **Schema validation** is critical - all generated JSON must validate against echemdb-metadata schema
 - **Naming must match** - `citationKey` in YAML must match key in `bibliography.bib`, directory name, and filename prefix
+- **Cited works are in the bib too** - a DOI URL outside the top-level `source.url` (e.g. `preparationProcedure.url`) must be the `doi` of a bib entry. Add new ones with `pixi run -e dev add-bib-entries DOI ...` (doi.org, never during validation). An entry belongs to the dataset when a YAML uses its key as `source.citationKey`; `copy-bib` exports only those
 - **DOIs live in both places** - each bib entry holds the bare `doi` (no `https://doi.org/` prefix) and each YAML holds `source.url: https://doi.org/<doi>`; `validate-bib-dois` keeps them in sync. Sources without a DOI keep their URL in the YAML only (pybtex escapes `_` in bib `url` fields when writing)
 - **Bib keys are computed** - Use `svgdigitizer.pdf.Pdf.build_identifier` + `pybtex` to derive expected keys from BibTeX entries
 - **Electrode names** - `system.electrodes[].name` is `WE`, `CE` or `RE`. Number them (`WE1`, `WE2`, `RE1`, ...) only when a curve has several electrodes with the same function
