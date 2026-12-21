@@ -48,6 +48,8 @@ system:
     - name: RE
       function: reference electrode
       type: Ag/AgCl
+      source:
+        manufacturer: homemade
     - name: CE
       function: counter electrode
       material: carbon

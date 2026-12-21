@@ -25,11 +25,15 @@ system:
       material: Pt
       shape:
         type: wire
+      source:
+        supplier: Alfa
     - name: RE
       function: reference electrode
       material: Pt
       shape:
         type: wire
+      source:
+        supplier: Alfa
     - name: WE
       function: working electrode
       type: highly oriented thin film

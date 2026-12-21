@@ -35,6 +35,7 @@ system:
       geometricElectrolyteContactArea:
         value: 0.78
         unit: mm2
+      type: disk
   electrolyte:
     components:
       - name: EMMIm-TFSI

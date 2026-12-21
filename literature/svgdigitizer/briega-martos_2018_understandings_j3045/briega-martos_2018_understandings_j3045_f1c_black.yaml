@@ -19,6 +19,8 @@ system:
       preparationProcedure:
         references:
           - https://doi.org/10.1016/0022-0728(86)90237-8
+      source:
+        manufacturer: homemade
   electrolyte:
     components:
       - concentration:

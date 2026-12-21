@@ -22,6 +22,9 @@ system:
     - name: RE
       function: reference electrode
       type: RHE
+      source:
+        model: Mini HydroFlex
+        supplier: Gaskatel
     - name: WE
       function: working electrode
       type: single crystal
@@ -38,6 +41,8 @@ system:
           - flame annealing
         references:
           - https://doi.org/10.1016/0022-0728(86)90237-8
+      source:
+        supplier: MaTecK
   electrolyte:
     type: aqueous
     components:

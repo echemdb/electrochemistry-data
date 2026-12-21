@@ -63,4 +63,6 @@ system:
       preparationProcedure:
         steps:
           - Mechanically and electrochemically polished, diluted acid rinsing.
+      source:
+        supplier: MTI Corp.
 echemdbSchemaVersion: 0.12.0

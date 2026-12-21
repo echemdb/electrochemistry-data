@@ -21,6 +21,8 @@ system:
       material: Pt
       shape:
         type: wire
+      source:
+        supplier: Alfa Aesar
     - name: RE
       function: reference electrode
       material: Pt

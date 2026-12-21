@@ -35,8 +35,6 @@ system:
       function: working electrode
       material: Au
       crystallographicOrientation: '100'
-      source:
-        manufacturer: homemade
       shape:
         type: cylinder
         length:
@@ -54,6 +52,7 @@ system:
       geometricElectrolyteContactArea:
         value: 0.283
         unit: cm2
+      type: single crystal
 source:
   citationKey: blizanac_2004_anion_625
   url: https://doi.org/10.1021/jp036483l
