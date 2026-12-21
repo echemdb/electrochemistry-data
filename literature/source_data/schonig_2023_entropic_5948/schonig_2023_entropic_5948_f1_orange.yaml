@@ -47,9 +47,6 @@ system:
   electrolyte:
     components:
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
         preparationProcedure:
           steps:
             - Purified with a Millipore Milli-Q system.
