@@ -12,6 +12,7 @@ system:
           steps:
             - Purified with a Milli-Q system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
