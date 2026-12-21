@@ -33,12 +33,6 @@ system:
   electrolyte:
     components:
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
-        source:
-          quality: ultrapure water
-          refinement: Millipore Milli-Q
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
@@ -82,4 +76,4 @@ experimental:
       unit: K
       value: 298.15
   comment: Experimental details described in Kopatzki, thesis, LMU Muenchen (1994) (ref. 37).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

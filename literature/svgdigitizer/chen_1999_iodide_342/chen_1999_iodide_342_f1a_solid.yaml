@@ -51,14 +51,11 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        proportion:
-          value: 100
-          unit: volume percent
-        source:
-          refinement: Milli-Q plus UV
-          purity:
-            grade: ultrapure water
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q plus UV system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.3
             unit: MOhm cm
@@ -101,4 +98,4 @@ experimental:
       uncertainty:
         value: 2
   comment: Experimental details described in Richer, Lipkowski, J. Electroanal. Chem. 251 (1988) 217 (ref. 22, https://doi.org/10.1016/0022-0728(88)80398-x) and Lipkowski, Stolberg, in Adsorption of Molecules at Metal Electrodes (Eds. Lipkowski, Ross), Chapter 4, VCH (1992) (ref. 23).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

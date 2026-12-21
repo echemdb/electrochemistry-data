@@ -27,9 +27,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Millipore MilliQ gradient A10 system
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore MilliQ gradient A10 system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
@@ -42,14 +44,12 @@ system:
           supplier: Sigma-Aldrich
           purity:
             grade: TraceSelect
-        purity:
-          grade: high purity
       - name: Ar
         type: gas
         source:
           supplier: Air Products
-        purity:
-          value: 5.0
+          purity:
+            value: 5.0
     ph:
       value: 13
   electrodes:
@@ -78,4 +78,4 @@ system:
     parts:
       - name: glass
         type: cell
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

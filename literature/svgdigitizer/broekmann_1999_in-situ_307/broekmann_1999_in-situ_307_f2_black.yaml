@@ -21,8 +21,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q purification system
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q purification system.
         purity:
           grade: high purity
           totalIonConductivity:
@@ -33,8 +34,9 @@ system:
         concentration:
           value: 10
           unit: mmol / l
-        purity:
-          grade: reagent grade
+        source:
+          purity:
+            grade: reagent grade
     comment: Purged with Ar for several hours before use. A two-stage gas purifier lowered the oxygen content of the Ar.
   electrodes:
     - name: WE
@@ -53,4 +55,4 @@ system:
           - https://doi.org/10.1021/la00006a060
   electrochemicalCell:
     comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

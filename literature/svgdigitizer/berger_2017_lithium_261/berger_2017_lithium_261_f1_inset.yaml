@@ -58,8 +58,9 @@ system:
           supplier: IoLiTec
           purity:
             grade: '>99%'
-        purity:
-          refinement: Vacuum dried at 80°C for 24 h.
+        preparationProcedure:
+          steps:
+            - Vacuum dried at 80°C for 24 h.
         type: solvent
     type: ionic liquid
 source:
@@ -79,4 +80,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-05-22
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

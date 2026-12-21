@@ -65,4 +65,4 @@ experimental:
       value: 293
   references:
     - https://doi.org/10.1016/0013-4686(76)85072-4
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

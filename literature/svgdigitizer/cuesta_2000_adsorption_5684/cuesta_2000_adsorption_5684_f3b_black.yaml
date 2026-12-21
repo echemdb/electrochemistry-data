@@ -5,14 +5,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        proportion:
-          value: 100
-          unit: volume percent
-        source:
-          refinement: Milli-Q
-          purity:
-            grade: ultrapure water
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
@@ -73,4 +70,4 @@ experimental:
     temperature:
       value: 25
       unit: deg_C
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

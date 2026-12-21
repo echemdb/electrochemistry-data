@@ -19,9 +19,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          supplier: Millipore
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore system.
         purity:
+          grade: ultrapure
           totalIonConductivity:
             value: 18
             unit: MOhm cm
@@ -32,8 +34,8 @@ system:
           unit: mol / l
         source:
           supplier: Gen-Apex
-        purity:
-          grade: ultra pure
+          purity:
+            grade: ultra pure
   electrodes:
     - name: CE
       function: counter electrode
@@ -49,4 +51,4 @@ system:
           - Mechanically polished with diamond spray to a final 0.25 µm grading.
           - Electropolished in 60% ortho-phosphoric acid for 5 min at 1.80 V.
           - Subsequently annealed at 1000 K for 16 h in 6N hydrogen at normal pressure.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

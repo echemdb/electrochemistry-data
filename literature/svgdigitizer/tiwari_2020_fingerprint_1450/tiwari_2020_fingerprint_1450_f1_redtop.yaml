@@ -25,8 +25,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Millipore
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore system.
+        purity:
+          grade: ultrapure
       - name: KOH
         type: base
         concentration:
@@ -94,4 +97,4 @@ system:
           - Electropolished for 60 s at 2.0 V vs. RHE in 66% H3PO4.
           - Rinsed with Millipore water (18.2 MOhm cm).
           - Exposed briefly to air on the way from electropolishing to the CV measurement.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

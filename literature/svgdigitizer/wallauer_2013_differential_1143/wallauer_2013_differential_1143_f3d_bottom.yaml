@@ -2,7 +2,7 @@
 # Details on the meta data structure can be found on https://github.com/echemdb/metadata-schema
 experimental:
   tags:
-  - BCV
+    - BCV
   instrumentation:
     - name: potgal 10v/15a
       type: potentiostat
@@ -51,8 +51,9 @@ system:
           value: 100
         source:
           manufacturer: Passerini et al.
-        purity:
-          refinement: vacuum-dried at 50-80 °C for 24h
+        preparationProcedure:
+          steps:
+            - Vacuum dried at 50-80 °C for 24 h.
         type: solvent
     type: ionic liquid
     preparationProcedure:
@@ -77,4 +78,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-24
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

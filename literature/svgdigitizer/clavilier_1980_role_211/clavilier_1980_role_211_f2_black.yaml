@@ -21,10 +21,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Millipore Super Q
-        purity:
-          grade: ultrapure
       - name: HClO4
         type: acid
         concentration:
@@ -41,4 +37,4 @@ system:
           - https://doi.org/10.1016/S0022-0728(79)80022-4
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 5, https://doi.org/10.1016/s0022-0728(79)80022-4) and Faure, Memoire, Grenoble (1979) (ref. 6).
 
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

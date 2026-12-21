@@ -47,12 +47,11 @@ system:
   electrolyte:
     components:
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
-        source:
-          quality: ultrapure water
-          refinement: Millipore Milli-Q
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore Milli-Q system.
+        purity:
+          grade: ultrapure
         type: solvent
       - concentration:
           unit: mol / l
@@ -107,4 +106,4 @@ curation:
       orcid: https://orcid.org/0000-0002-4470-6705
       date: 2026-03-10
 
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

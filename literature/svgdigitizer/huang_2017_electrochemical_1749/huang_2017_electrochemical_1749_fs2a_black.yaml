@@ -34,9 +34,9 @@ system:
           unit: mol / l
         source:
           supplier: Alfa Aesar
-        purity:
-          value: 99.98
-          unit: pct
+          purity:
+            value: 99.98
+            unit: pct
       - name: N2
         type: gas
   electrodes:
@@ -61,4 +61,4 @@ system:
       preparationProcedure:
         steps:
           - Mechanically and electrochemically polished, diluted acid rinsing.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

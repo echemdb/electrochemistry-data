@@ -7,13 +7,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        proportion:
-          value: 100
-          unit: volume percent
-        source:
-          refinement: Milli-Q
-          quality: ultrapure water
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
         purity:
+          grade: ultrapure
           totalIonConductivity: {value: 18.2, unit: MOhm cm}
           totalOrganicCarbon: {value: 3, unit: "ppb"}
       - name: H2SO4
@@ -69,4 +67,4 @@ experimental:
     temperature:
       value: 20
       unit: deg_C
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

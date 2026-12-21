@@ -23,9 +23,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        source:
-          refinement: Milli-Q water
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
         purity:
+          grade: ultrapure
           totalOrganicCarbon:
             value: 3
             unit: ppb
@@ -39,8 +41,8 @@ system:
           unit: mol / l
         source:
           supplier: Merck
-        purity:
-          grade: suprapure
+          purity:
+            grade: suprapure
     comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE
@@ -70,4 +72,4 @@ system:
     preparationProcedure:
       steps:
         - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0

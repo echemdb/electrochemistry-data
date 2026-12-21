@@ -49,9 +49,11 @@ system:
           value: 100
         source:
           supplier: IoLiTec
-          quality: 99%
-        purity:
-          refinement: Addition of 0.3 nm molecular sieve and vacuum dried at 80 °C for 8h in a argon-filled glovebox.
+          purity:
+            grade: 99%
+        preparationProcedure:
+          steps:
+            - Addition of 0.3 nm molecular sieve and vacuum dried at 80 °C for 8h in a argon-filled glovebox.
         type: solvent
     type: ionic liquid
     preparationProcedure:
@@ -78,4 +80,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-24
-echemdbSchemaVersion: 0.11.0
+echemdbSchemaVersion: 0.12.0
