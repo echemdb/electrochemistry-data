@@ -28,6 +28,8 @@ system:
       material: Au
       shape:
         type: disk
+      source:
+        supplier: Mateck
   electrolyte:
     components:
       - name: BMPyr-TFSI

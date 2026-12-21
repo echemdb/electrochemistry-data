@@ -20,6 +20,8 @@ system:
           unit: mm
           value: 10
         type: sphere
+      source:
+        supplier: Surface Preparation Laboratory
   electrolyte:
     components:
       - concentration:

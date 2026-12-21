@@ -16,6 +16,8 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Pt
+      source:
+        manufacturer: homemade
   electrolyte:
     components:
       - name: Na2HPO4

@@ -18,11 +18,15 @@ system:
       material: Pt
       shape:
         type: wire
+      source:
+        supplier: Alfa Aesar
     - name: RE
       function: reference electrode
       material: Pt
       shape:
         type: wire, pseudo-reference
+      source:
+        supplier: Alfa Aesar
     - name: WE
       function: working electrode
       type: highly oriented thin film
