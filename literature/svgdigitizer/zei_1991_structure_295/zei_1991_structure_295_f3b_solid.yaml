@@ -22,9 +22,6 @@ system:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

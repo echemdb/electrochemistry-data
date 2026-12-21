@@ -16,9 +16,6 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        proportion:
-          value: 100
-          unit: volume percent
         preparationProcedure:
           steps:
             - Purified with a Sartorius Arium 611UV system.

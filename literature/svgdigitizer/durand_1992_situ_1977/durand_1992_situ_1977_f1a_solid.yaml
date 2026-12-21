@@ -33,9 +33,6 @@ system:
   electrolyte:
     components:
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

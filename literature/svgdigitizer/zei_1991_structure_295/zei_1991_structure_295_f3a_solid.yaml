@@ -22,9 +22,6 @@ system:
           cas: 7647-14-5
           smiles: '[Na+].[Cl-]'
       - name: H2O
-        proportion:
-          unit: volume percent
-          value: 100
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
