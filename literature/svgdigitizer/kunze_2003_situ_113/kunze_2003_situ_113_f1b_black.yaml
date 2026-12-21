@@ -49,4 +49,4 @@ system:
           - Mechanically polished with diamond spray to a final 0.25 µm grading.
           - Electropolished in 60% ortho-phosphoric acid for 5 min at 1.80 V.
           - Subsequently annealed at 1000 K for 16 h in 6N hydrogen at normal pressure.
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

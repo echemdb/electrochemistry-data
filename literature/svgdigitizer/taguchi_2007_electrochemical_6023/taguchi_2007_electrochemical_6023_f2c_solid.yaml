@@ -73,5 +73,6 @@ system:
           - flame-annealing
           - cooling in a gas stream of H2/Ar
           - quenching with ultra-pure water saturated by with H2/Ar gas
-        url: https://doi.org/10.1016/0022-0728(86)90237-8
-echemdbSchemaVersion: 0.10.0
+        references:
+          - https://doi.org/10.1016/0022-0728(86)90237-8
+echemdbSchemaVersion: 0.11.0

@@ -82,8 +82,8 @@ system:
     type: aqueous
   electrochemicalCell:
     type: flow cell attached to UHV system
-    source:
-      url: https://doi.org/10.1039/c6cp06051j
+    references:
+      - https://doi.org/10.1039/c6cp06051j
 source:
   citationKey: engstfeld_2018_polycrystalline_17743
   url: https://doi.org/10.1002/chem.201803418
@@ -125,4 +125,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-01-21
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

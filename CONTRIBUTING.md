@@ -141,9 +141,9 @@ All references live in a single file,
 
 ### Works cited in the metadata
 
-Some fields point to another publication by its DOI, for example the
-`preparationProcedure.url` of an electrode (the paper that describes the
-preparation) or the `source.url` of the `electrochemicalCell`. Every work cited
+Some fields list other publications by their DOI URLs, for example the
+`preparationProcedure.references` of an electrode (the papers that describe the
+preparation) or the `references` of the `electrochemicalCell`. Every work cited
 with a `https://doi.org/` URL outside the top-level `source.url` must be an entry
 of `bibliography.bib` as well. A work that is a dataset entry itself is already
 there. Add the others from their DOIs:

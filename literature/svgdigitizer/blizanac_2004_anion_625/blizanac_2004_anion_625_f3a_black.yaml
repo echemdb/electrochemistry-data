@@ -53,7 +53,8 @@ system:
           - mounted in the RRDE setup
           - contact electrolyte under potentiostatic control at ≈0.1 V vs. SCE
           - electrode was not rotated (0 rpm) during measurement
-        url: https://doi.org/10.1016/s0013-4686(02)00347-x
+        references:
+          - https://doi.org/10.1016/s0013-4686(02)00347-x
       geometricElectrolyteContactArea:
         value: 0.283
         unit: cm2
@@ -75,4 +76,4 @@ experimental:
       value: 25
       unit: deg_C
   comment: Experimental details described in Tidswell, Markovic, Lucas, Ross, Phys. Rev. B 47 (1993) 16542 (ref. 11, https://doi.org/10.1103/physrevb.47.16542), Lucas, Markovic, Ross, Surf. Sci. 340 (1995) L949 (ref. 12, https://doi.org/10.1016/0039-6028(95)00710-5), Lucas, Markovic, Ross, Phys. Rev. Lett. 77 (1996) 4922 (ref. 13, https://doi.org/10.1103/physrevlett.77.4922) and Lucas, Markovic, Grgur, Ross, Surf. Sci. 448 (2000) 65 (ref. 14, https://doi.org/10.1016/s0039-6028(99)01127-9).
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

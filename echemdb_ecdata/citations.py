@@ -2,8 +2,8 @@ r"""
 Works cited in the metadata and their entries in ``bibliography.bib``.
 
 Besides the publications of the dataset, the YAML files point to other works
-by their DOI, for example ``preparationProcedure.url`` of an electrode (a
-paper that describes the preparation) or ``source.url`` of an
+by their DOI, for example ``preparationProcedure.references`` of an electrode
+(papers that describe the preparation) or ``references`` of the
 ``electrochemicalCell``. These works are kept in the same
 ``literature/bibliography/bibliography.bib``, keyed with
 ``svgdigitizer.pdf.Pdf.build_identifier`` like all other entries. A work that
@@ -130,17 +130,21 @@ def cited_dois(metadata):
         ...         "electrodes": [{
         ...             "name": "WE",
         ...             "preparationProcedure": {
-        ...                 "url": "https://doi.org/10.1000/B",
+        ...                 "references": [
+        ...                     "https://doi.org/10.1000/B",
+        ...                     "https://doi.org/10.1000/f",
+        ...                 ],
         ...                 "comment": "See https://doi.org/10.1000/c.",
         ...             },
         ...         }],
-        ...         "electrochemicalCell": {"source": {"url": "http://dx.doi.org/10.1000/d"}},
+        ...         "electrochemicalCell": {"references": ["http://dx.doi.org/10.1000/d"]},
         ...     },
         ...     "curation": {"process": [{"orcid": "https://orcid.org/0000-0002-7451-9994"}]},
         ... }
         >>> cited_dois(metadata)  # doctest: +NORMALIZE_WHITESPACE
-        [('system.electrodes[0].preparationProcedure.url', '10.1000/B'),
-         ('system.electrochemicalCell.source.url', '10.1000/d')]
+        [('system.electrodes[0].preparationProcedure.references[0]', '10.1000/B'),
+         ('system.electrodes[0].preparationProcedure.references[1]', '10.1000/f'),
+         ('system.electrochemicalCell.references[0]', '10.1000/d')]
 
     """
     found = []
@@ -323,15 +327,15 @@ def validate_cited_dois(bib_path=BIB_PATH, literature_dir="literature"):
         ...     "source:\n  citationKey: a_2020_x_1\n  url: https://doi.org/10.1000/a\n"
         ...     "system:\n  electrodes:\n"
         ...     "  - name: WE\n    preparationProcedure:\n"
-        ...     "      url: https://doi.org/10.1000/b\n"
+        ...     "      references:\n      - https://doi.org/10.1000/b\n"
         ...     "  - name: CE\n    preparationProcedure:\n"
-        ...     "      url: https://doi.org/10.1000/e\n"
-        ...     "  electrochemicalCell:\n    source:\n"
-        ...     "      url: https://doi.org/10.1000/A\n",
+        ...     "      references:\n      - https://doi.org/10.1000/e\n"
+        ...     "  electrochemicalCell:\n    references:\n"
+        ...     "    - https://doi.org/10.1000/A\n",
         ...     encoding="utf-8")
         >>> errors = validate_cited_dois(tmp / "refs.bib", tmp)  # doctest: +NORMALIZE_WHITESPACE
         DUPLICATE DOI: doi '10.1000/b' appears in entries 'b_2020_x_1', 'c_2020_x_1'
-        OWN DOI: a.yaml: system.electrochemicalCell.source.url cites '10.1000/A',
+        OWN DOI: a.yaml: system.electrochemicalCell.references[0] cites '10.1000/A',
             the doi of the entry itself
         UNKNOWN DOI: '10.1000/e' is not the doi of an entry of the bibliography
             (cited by a_2020_x_1)

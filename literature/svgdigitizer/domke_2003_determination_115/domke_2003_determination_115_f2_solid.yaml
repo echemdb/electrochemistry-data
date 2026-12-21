@@ -59,4 +59,4 @@ system:
         steps:
           - heating for 10 s in a gas-oxygen flame
           - cooled in a reductive atmosphere (H2+Ar)
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0

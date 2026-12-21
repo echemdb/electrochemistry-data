@@ -23,7 +23,8 @@ system:
           - Electrode etched with a cyanide solution.
           - Rinsed with Milli-Q water.
           - Annealed in an H2 flame for 30 s.
-        url: https://doi.org/10.1016/s0022-0728(75)80172-0
+        references:
+          - https://doi.org/10.1016/s0022-0728(75)80172-0
       shape:
         diameter:
           value: 4
@@ -80,4 +81,4 @@ experimental:
     temperature:
       unit: K
       value: 293
-echemdbSchemaVersion: 0.10.0
+echemdbSchemaVersion: 0.11.0
