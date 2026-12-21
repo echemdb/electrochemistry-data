@@ -52,7 +52,7 @@ system:
           supplier: Merck/EMD
           purity:
             grade: ultrapure
-        comment: '< 10 ppm chloride, Li-free synthesis.'
+        comment: 'Named [BMP]Tf2N in the paper. < 10 ppm chloride, Li-free synthesis.'
         type: solvent
     type: ionic liquid
 source:
