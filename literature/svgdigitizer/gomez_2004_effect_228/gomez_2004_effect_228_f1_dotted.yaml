@@ -8,15 +8,22 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: potentiostat
+    - name: AMEL 551
       type: potentiostat
-      model: AMEL 551
-    - name: recorder
+      model: '551'
+      manufacturer: AMEL
+    - name: Philips PM 8133
       type: recorder
-      model: Philips PM 8133 X-Y
-    - name: universal programmer
+      model: PM 8133
+      manufacturer: Philips
+    - name: EG&G PARC 175
       type: universal programmer
-      model: EG&G PAR model 175
+      model: '175'
+      manufacturer: EG&G PAR
+    - name: Haake FK
+      type: thermostat
+      manufacturer: Haake
+      model: FK
   operationParameters:
     temperature:
       value: 293

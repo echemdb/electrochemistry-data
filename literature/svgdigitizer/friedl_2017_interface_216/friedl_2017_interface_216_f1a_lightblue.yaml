@@ -4,8 +4,10 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: SP-300 Biologic
+    - name: Bio-Logic SP-300
       type: potentiostat
+      model: SP-300
+      manufacturer: Bio-Logic
   operationParameters:
     temperature:
       unit: K

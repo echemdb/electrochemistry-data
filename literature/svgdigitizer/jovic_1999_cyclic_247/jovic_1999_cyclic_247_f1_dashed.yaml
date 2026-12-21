@@ -60,4 +60,17 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  instrumentation:
+    - name: Houston Instrument 2000R
+      type: X-Y recorder
+      manufacturer: Houston Instruments
+      model: 2000R
+    - name: Princeton Applied Research M-173
+      type: potentiostat
+      manufacturer: PAR
+      model: M-173
+    - name: Princeton Applied Research M-175
+      type: universal programmer
+      manufacturer: PAR
+      model: M-175
 echemdbSchemaVersion: 0.12.0

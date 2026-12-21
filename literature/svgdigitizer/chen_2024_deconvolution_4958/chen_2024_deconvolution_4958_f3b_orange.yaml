@@ -4,12 +4,13 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - manufacturer: Metrohm
-      name: PGSTAT302N
+    - name: Autolab PGSTAT302N
       type: potentiostat
+      model: PGSTAT302N
     - manufacturer: Biologic
-      name: VSP-300
+      name: Bio-Logic VSP-300
       type: potentiostat
+      model: VSP-300
 system:
   type: electrochemical
   electrodes:

@@ -69,4 +69,9 @@ experimental:
     temperature:
       value: 25
       unit: deg_C
+  instrumentation:
+    - name: HOKUTO HAB-151
+      type: potentiostat
+      manufacturer: HOKUTO
+      model: HAB-151
 echemdbSchemaVersion: 0.12.0

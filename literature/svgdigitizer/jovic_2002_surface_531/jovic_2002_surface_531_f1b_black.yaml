@@ -13,15 +13,18 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: programmer
-      supplier: PAR
+    - name: Princeton Applied Research M-175
       model: M-175
-    - name: potentiostat
-      supplier: PAR
+      type: universal programmer
+      manufacturer: PAR
+    - name: Princeton Applied Research M-173
       model: M-173
-    - name: X-Y recorder
-      supplier: Houston Instrument
+      type: potentiostat
+      manufacturer: PAR
+    - name: Houston Instrument 2000R
       model: 2000R
+      type: X-Y recorder
+      manufacturer: Houston Instrument
   operationParameters:
     temperature:
       value: 25

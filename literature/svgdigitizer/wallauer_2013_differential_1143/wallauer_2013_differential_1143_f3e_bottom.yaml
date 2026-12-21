@@ -6,6 +6,17 @@ experimental:
   instrumentation:
     - name: potgal 10v/15a
       type: potentiostat
+      model: PotGAL 10V/15A
+      comment: Connected to an Alpha high-performance frequency analyzer (Novocontrol).
+    - name: Novocontrol Alpha
+      type: frequency analyzer
+      manufacturer: Novocontrol
+      model: Alpha
+    - name: rhd instruments Microcell HC
+      type: thermostat
+      manufacturer: rhd instruments
+      model: Microcell HC
+      comment: Platform that heats or cools the cell via a Peltier element and measures the temperature with a Pt100 probe in the sample holder base.
   operationParameters:
     temperature:
       unit: K

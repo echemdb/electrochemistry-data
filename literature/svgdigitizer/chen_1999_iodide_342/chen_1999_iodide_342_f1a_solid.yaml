@@ -98,4 +98,15 @@ experimental:
       uncertainty:
         value: 2
   comment: Experimental details described in Richer, Lipkowski, J. Electroanal. Chem. 251 (1988) 217 (ref. 22, https://doi.org/10.1016/0022-0728(88)80398-x) and Lipkowski, Stolberg, in Adsorption of Molecules at Metal Electrodes (Eds. Lipkowski, Ross), Chapter 4, VCH (1992) (ref. 23).
+  instrumentation:
+    - name: Princeton Applied Research 173
+      type: potentiostat
+      manufacturer: PAR
+      model: '173'
+      comment: Controlled by a computer.
+    - name: RC Electronics IS-160
+      type: data acquisition
+      manufacturer: RC Electronics
+      model: IS-160
+      comment: Plug-in acquisition board.
 echemdbSchemaVersion: 0.12.0

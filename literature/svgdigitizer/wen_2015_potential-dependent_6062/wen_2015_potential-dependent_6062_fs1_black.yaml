@@ -5,8 +5,14 @@ experimental:
     - BCV
   instrumentation:
     - manufacturer: Ivium Technologies
-      name: Compactstat
+      name: Ivium Compactstat
       type: potentiostat
+      model: Compactstat
+      comment: Commercial electrochemical work station.
+    - type: glovebox
+      manufacturer: MBRAUN Company
+      model: LABstar
+      name: MBRAUN LABstar
   operationParameters:
     temperature:
       unit: K

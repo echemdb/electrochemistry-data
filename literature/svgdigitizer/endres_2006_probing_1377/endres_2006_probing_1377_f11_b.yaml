@@ -2,8 +2,10 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: PAR Versastat II
+    - name: Princeton Applied Research Versastat II
       type: potentiostat, galvanostat
+      model: Versastat II
+      manufacturer: PAR
   operationParameters:
     temperature:
       unit: K

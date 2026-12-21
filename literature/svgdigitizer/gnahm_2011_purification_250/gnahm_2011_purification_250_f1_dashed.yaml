@@ -6,6 +6,9 @@ experimental:
   instrumentation:
     - name: Heka PG 310 USB
       type: potentiostat
+      model: PG 310 USB
+      manufacturer: Heka
+      comment: Potentiostat-galvanostat controlled by the Heka Potmaster software.
   operationParameters:
     temperature:
       unit: K

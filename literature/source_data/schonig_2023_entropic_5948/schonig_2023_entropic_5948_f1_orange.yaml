@@ -6,6 +6,7 @@ experimental:
   instrumentation:
     - name: PotentiostatIV
       type: potentiostat
+      manufacturer: homemade
   operationParameters:
     temperature:
       unit: K

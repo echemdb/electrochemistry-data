@@ -8,6 +8,7 @@ experimental:
       model: AFCBP-1
       manufacturer: Pine Instruments
       name: Pine bipotentiostat
+      comment: Added by the curator, a co-author of the paper.
   operationParameters:
     temperature:
       unit: K

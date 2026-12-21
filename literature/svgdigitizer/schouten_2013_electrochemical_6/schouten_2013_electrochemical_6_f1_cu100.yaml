@@ -15,7 +15,8 @@ experimental:
   instrumentation:
     - type: potentiostat
       manufacturer: Ivium
-      name: A06075
+      name: Ivium A06075
+      model: A06075
   operationParameters:
     temperature:
       value: 298

@@ -4,10 +4,13 @@ experimental:
   instrumentation:
     - type: potentiostat
       manufacturer: Metrohm
-      name: Autolab PGSTAT302N
-    - type: voltage function generator
-      manufacturer: Agilent
-      name: 33220A
+      name: Metrohm Autolab PGSTAT302N
+      model: PGSTAT302N
+    - name: Keithley 3706
+      type: data acquisition
+      manufacturer: Keithley
+      model: '3706'
+      comment: System Switch/Multimeter that acquired the Δϕsol vs. t data through a 100X battery powered differential amplifier (Texas Instrument, INA131). Controlled with the Labview platform.
   operationParameters:
     temperature:
       value: 25

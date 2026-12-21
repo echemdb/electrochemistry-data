@@ -59,4 +59,13 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  instrumentation:
+    - name: EG&G 273
+      type: potentiostat
+      manufacturer: EG & G
+      model: '273'
+      comment: Potentioscan type apparatus (Potentiostat, Galvanostat).
+    - name: Omnigraphic Series 2000
+      type: X-Y recorder
+      model: Omnigraphic Series 2000
 echemdbSchemaVersion: 0.12.0

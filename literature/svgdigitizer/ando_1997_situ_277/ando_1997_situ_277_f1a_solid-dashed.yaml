@@ -8,8 +8,10 @@ experimental:
   tags:
     - BCV
   instrumentation:
-    - name: PAR Model 273A
+    - name: Princeton Applied Research 273A
       type: potentiostat
+      model: 273A
+      manufacturer: PAR
 source:
   url: https://doi.org/10.1016/S0022-0728(97)00208-8
   citationKey: ando_1997_situ_277

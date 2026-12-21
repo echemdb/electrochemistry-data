@@ -51,4 +51,7 @@ experimental:
   operationParameters:
     temperature:
       value: rt
+  instrumentation:
+    - name: potentiostat
+      type: potentiostat
 echemdbSchemaVersion: 0.12.0

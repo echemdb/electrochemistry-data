@@ -65,4 +65,10 @@ experimental:
     temperature:
       value: 293
       unit: K
+  instrumentation:
+    - name: potentiostat
+      type: potentiostat
+      comment: Computer-controlled potentiostat/galvanostat.
+    - name: water bath
+      type: thermostat
 echemdbSchemaVersion: 0.12.0
