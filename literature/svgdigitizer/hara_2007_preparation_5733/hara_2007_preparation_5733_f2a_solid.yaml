@@ -65,7 +65,6 @@ system:
           - Polishing of the bead to achieve the desired surface orientation.
           - Inductive annealed for 6h at 900 °C in 5N argon.
           - 15 min inductive annealing before each measurement.
-          - details see https://doi.org/10.1016/j.electacta.2006.11.048.
   electrochemicalCell:
     type: three compartment glass cell
     preparationProcedure:
