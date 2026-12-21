@@ -26,6 +26,7 @@ experimental:
     temperature:
       value: 22
       unit: deg_C
+  comment: Experimental details described in Droog, C. Alderliesten, P.T. Alderliesten, Bootsma, J. Electroanal. Chem. 111 (1980) 61 (ref. 1, https://doi.org/10.1016/s0022-0728(80)80075-1) and Droog, Alderliesten, Bootsma, J. Electroanal. Chem. 99 (1979) 173 (ref. 2, https://doi.org/10.1016/s0022-0728(79)80245-4).
 system:
   type: electrochemical
   electrolyte:
@@ -77,4 +78,5 @@ system:
           - Cleaned carefully after each process.
           - Electropolished at 0 °C in a solution of 2 parts methanol and 1 part HNO3 (65%), following Kötz and Lewerenz.
           - Details see https://doi.org/10.1016/S0022-0728(79)80245-4 and https://doi.org/10.1016/S0022-0728(80)80075-1.
+        url: https://doi.org/10.1016/0039-6028(78)90224-8
 echemdbSchemaVersion: 0.10.0

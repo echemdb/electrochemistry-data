@@ -55,4 +55,5 @@ experimental:
     temperature:
       unit: K
       value: 298.15
+  comment: Experimental details described in Shi, Wu, Lipkowski, J. Electroanal. Chem. 384 (1995) 171 (ref. 1, https://doi.org/10.1016/0022-0728(94)03747-q), Shi, Lipkowski, Gamboa, Zelenay, Wieckowski, J. Electroanal. Chem. 366 (1994) 317 (ref. 5, https://doi.org/10.1016/0022-0728(93)03008-d), Shi, Lipkowski, Mirwald, Pettinger, J. Electroanal. Chem. 396 (1995) 115 (ref. 6, https://doi.org/10.1016/0022-0728(95)03989-t), Lipkowski, Stolberg, in Adsorption of Molecules at Metal Electrodes (Eds. Lipkowski, Ross), VCH (1992) 171 (ref. 7) and Richer, Lipkowski, J. Electrochem. Soc. 133 (1986) 121 (ref. 8, https://doi.org/10.1149/1.2108505).
 echemdbSchemaVersion: 0.10.0

@@ -16,6 +16,8 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Pt
+      preparationProcedure:
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:
@@ -55,6 +57,8 @@ system:
     ph:
       value: 3
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Korzeniewski, Climent, Feliu, in Electroanalytical Chemistry Vol. 24 (Eds. Bard, Zoski), CRC Press (2012) 75 (ref. 35).
 source:
   citationKey: briega-martos_2018_understandings_j3045
   url: https://doi.org/10.1149/2.0081815jes

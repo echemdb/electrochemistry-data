@@ -35,6 +35,7 @@ system:
           - Annealed in a propane-flame
           - cooled in Ar/H2 (3:1) reducing atmosphere
           - protected with an ultrapure water drop.
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     type: aqueous
     components:
@@ -57,6 +58,8 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+  electrochemicalCell:
+    comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at platinum single crystal electrodes, in Electroanalytical Chemistry (Eds. Bard, Zoski), CRC Press (2012) 75 (ref. 25).
 source:
   citationKey: briega-martos_2020_hydrogen_135452
   url: https://doi.org/10.1016/j.electacta.2019.135452

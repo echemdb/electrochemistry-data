@@ -12,6 +12,7 @@ source:
 experimental:
   tags:
     - BCV
+  comment: Experimental details described in Besocke, Surf. Sci. 181 (1987) 145 (ref. 11, https://doi.org/10.1016/0039-6028(87)90151-8) and Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
 system:
   type: electrochemical
   electrolyte:
@@ -42,12 +43,12 @@ system:
       crystallographicOrientation: '111'
       preparationProcedure:
         steps:
-          - Made out of single crystal rod.
-          - Oriented with Laue backscattering.
-          - Polished mechanically with diamond paste with different grain sizes down to 25 μm.
-          - Electropolished to remove copper oxide (details see https://doi.org/10.1016/S0022-0728(99)00463-5).
-          - Polishing of the bead to achieve the desired surface orientation.
-          - Inductive annealed for 6h at 900 °C in 5N argon.
-          - 15 min inductive annealing before each measurement.
-          - details see https://doi.org/10.1016/j.electacta.2006.11.048.
+          - Cut from a single crystal rod.
+          - Oriented by Laue backscattering.
+          - Polished mechanically with diamond paste of different grain sizes down to 0.25 µm.
+          - Electropolished in 50% orthophosphoric acid at 2 V against a platinum foil for about 40 s to remove copper oxide.
+          - Protected by a drop of purged electrolyte after electropolishing.
+        url: https://doi.org/10.1021/la00006a060
+  electrochemicalCell:
+    comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
 echemdbSchemaVersion: 0.10.0

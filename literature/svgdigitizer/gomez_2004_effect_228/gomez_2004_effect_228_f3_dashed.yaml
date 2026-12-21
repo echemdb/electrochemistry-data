@@ -21,6 +21,7 @@ experimental:
     temperature:
       value: 293.2
       unit: K
+  url: https://doi.org/10.1016/0013-4686(76)85072-4
 source:
   citationKey: gomez_2004_effect_228
   url: https://doi.org/10.1021/jp034982g
@@ -74,4 +75,5 @@ system:
           - cooled in H2/Ar
           - transfer with the surface protected by a droplet of ultrapure water
           - immersed under potential control
+        comment: Preparation described in Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. 205 (1986) 267 (ref. 18, https://doi.org/10.1016/0022-0728(86)90237-8) and Clavilier, El Achi, Petit, Rodes, Zamakhchari, J. Electroanal. Chem. 295 (1990) 333 (ref. 19, https://doi.org/10.1016/0022-0728(90)85026-2).
 echemdbSchemaVersion: 0.10.0

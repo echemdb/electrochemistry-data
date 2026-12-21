@@ -65,7 +65,7 @@ system:
       material: Cu
       crystallographicOrientation: '111'
       preparationProcedure:
-        url: https://doi.org/10.1016/j.jelechem.2013.03.018
+        url: https://doi.org/10.1016/S0013-4686(01)00654-5
         steps:
           - Bead electrodes, cut and polished to within 0.5° of the orientation.
           - Before each experiment, electropolished in 66% H3PO4 for 10 s at 3 V against a Cu counter electrode, then rinsed with water.

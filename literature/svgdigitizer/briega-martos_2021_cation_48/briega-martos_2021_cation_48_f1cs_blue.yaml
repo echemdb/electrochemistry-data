@@ -23,6 +23,8 @@ system:
           value: 2
           comment: Approximate value, reported as '~2 mm in diameter'.
         type: bead
+      preparationProcedure:
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:
@@ -55,6 +57,8 @@ system:
     ph:
       value: 3.5
     type: aqueous
+  electrochemicalCell:
+    comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at Platinum Single Crystal Electrodes, in Electroanalytical Chemistry Vol. 24 (Eds. Bard, Zoski), CRC Press (2012) (ref. 56).
 source:
   citationKey: briega-martos_2021_cation_48
   url: https://doi.org/10.1021/acsmeasuresciau.1c00004

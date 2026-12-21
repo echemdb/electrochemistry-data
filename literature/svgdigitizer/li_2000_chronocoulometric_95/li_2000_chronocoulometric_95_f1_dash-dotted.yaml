@@ -25,6 +25,7 @@ system:
           - The electrode was annealed in a hydrogen+air flame.
           - Cooled in a hydrogen atmosphere.
           - Quenched with ultrapure water.
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:

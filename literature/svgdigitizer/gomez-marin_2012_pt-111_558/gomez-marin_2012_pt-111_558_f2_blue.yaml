@@ -21,6 +21,7 @@ system:
           - Flame annealed.
           - Cooled in a hydrogen/argon atmosphere.
           - Moved to the cell, covered by a drop of ultra-pure water that was saturated with the hydrogen/argon mixture.
+        url: https://doi.org/10.1016/0022-0728(86)90237-8
   electrolyte:
     components:
       - concentration:
