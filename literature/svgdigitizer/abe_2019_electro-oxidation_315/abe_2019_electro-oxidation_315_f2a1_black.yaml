@@ -48,9 +48,6 @@ system:
       - name: N2
         type: gas
   electrodes:
-    - name: RE
-      function: reference electrode
-      type: RHE
     - name: WE
       function: working electrode
       type: single crystal

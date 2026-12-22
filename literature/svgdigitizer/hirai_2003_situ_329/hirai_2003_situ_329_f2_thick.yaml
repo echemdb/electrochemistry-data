@@ -47,6 +47,11 @@ system:
         steps:
           - Chemically polished with a mixed solution of acetic acid and hydrogen peroxide.
           - Washed with ethanol.
+    - name: CE
+      function: counter electrode
+      material: Au
+      shape:
+        type: wire
 experimental:
   tags:
     - BCV

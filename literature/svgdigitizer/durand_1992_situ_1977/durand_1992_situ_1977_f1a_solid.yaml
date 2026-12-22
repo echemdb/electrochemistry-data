@@ -7,9 +7,6 @@ curation:
 system:
   type: electrochemical
   electrodes:
-    - name: RE
-      function: reference electrode
-      type: SCE
     - name: WE
       function: working electrode
       type: single crystal

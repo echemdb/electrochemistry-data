@@ -3,11 +3,6 @@
 system:
   type: electrochemical
   electrodes:
-    - name: CE
-      function: counter electrode
-      material: Pt
-      shape:
-        type: wire
     - name: RE
       function: reference electrode
       type: SCE

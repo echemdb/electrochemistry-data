@@ -45,6 +45,15 @@ system:
           - details see https://doi.org/10.1016/S0022-0728(79)80022-4
         references:
           - https://doi.org/10.1016/S0022-0728(79)80022-4
+    - name: RE
+      function: reference electrode
+      type: Ag/AgCl-3M
+      description: Commercial electrode.
+      comment: Named "commercial Ag/AgCl (cCl = 3 M)" in the paper.
+    - name: CE
+      function: counter electrode
+      material: Pt
+      description: Platinized Pt electrode.
   atmosphere:
     type: inert chamber
     components:
