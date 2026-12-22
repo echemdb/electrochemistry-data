@@ -76,4 +76,6 @@ system:
       description: Bead obtained by fusion and slow crystallization of a Pt wire, oriented by reflection of visible light on the (111) and (100) facets with a precision of about 3 min of arc. Stepped surface Pt(511) vicinal to the (100) pole in the [01-1] zone.
       shape:
         type: bead
+  electrochemicalCell:
+    type: classical two-compartment electrochemical cell
 echemdbSchemaVersion: 0.12.0

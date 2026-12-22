@@ -70,8 +70,20 @@ system:
           - https://doi.org/10.1016/s0022-0728(03)00336-x
       type: single crystal
   electrochemicalCell:
-    references:
-      - https://doi.org/10.1016/s0022-0728(03)00336-x
+    type: three compartment glass cell
+    cellDescription: Conventional three compartment glass cell used for experiments involving single crystals. The tip of a double-barrel capillary with two μ-ref electrodes was placed close to the electrode surface.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+      - name: double-barrel capillary
+        type: capillary
+        description: Supplied by Sutter Instrument (2BF100-75-10) with an outer diameter of 1 mm and an inner diameter of 0.75 mm. Pulled to tips of ca. 80 μm outer and ca. 60 μm inner diameter. Houses the two μ-ref electrodes. Its tip was placed in contact with the Pt facet and then pulled back ca. 10 μm.
+        components:
+          - name: double-barrel capillary
+            material: glass
 source:
   citationKey: feng_2017_new_1003
   url: https://doi.org/10.1134/S1023193517090051

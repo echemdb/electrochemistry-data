@@ -56,6 +56,12 @@ system:
           value: 100
           unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    parts:
+      - name: salt bridge
+        type: salt bridge
+        description: Connects the external saturated calomel reference electrode to the cell.
+    cellDescription: The external saturated calomel reference electrode was connected to the cell through a salt bridge.
 source:
   citationKey: shi_1996_chloride_225
   url: https://doi.org/10.1016/0022-0728(95)04313-6

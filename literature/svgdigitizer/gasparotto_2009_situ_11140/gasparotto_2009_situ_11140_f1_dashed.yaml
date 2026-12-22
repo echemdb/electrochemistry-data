@@ -61,6 +61,26 @@ system:
           value: 100
         type: solvent
     type: ionic liquid
+  electrochemicalCell:
+    parts:
+      - name: electrochemical cell
+        type: vessel
+        components:
+          - name: electrochemical cell
+            material: Teflon
+      - name: o-ring
+        type: seal
+        description: The cell is clamped over the o-ring onto the substrate.
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
+    cellDescription: The cell was clamped over the o-ring onto the substrate.
+    preparationProcedure:
+      steps:
+        - All parts in contact with the electrolyte were cleaned in a 50/50 vol.% mixture of H2SO4 and H2O2.
+        - The parts were refluxed in pyrogen-free water (aqua destillata ad iniectabilia).
 source:
   citationKey: gasparotto_2009_situ_11140
   url: https://doi.org/10.1039/b916809e

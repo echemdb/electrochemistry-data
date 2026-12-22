@@ -66,4 +66,6 @@ system:
           value: 1.8
           unit: mm
         type: bead
+  electrochemicalCell:
+    cellDescription: The electrode surface was put in capillary contact with the surface of the electrolyte solution at a controlled potential.
 echemdbSchemaVersion: 0.12.0

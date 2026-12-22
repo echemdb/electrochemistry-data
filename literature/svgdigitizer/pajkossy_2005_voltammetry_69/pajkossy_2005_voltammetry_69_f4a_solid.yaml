@@ -44,6 +44,8 @@ system:
         diameter:
           value: 4
           unit: mm
+  electrochemicalCell:
+    cellDescription: The annealed crystal was transferred to the cell under argon or in a nitrogen stream, where a hanging meniscus configuration was formed.
 experimental:
   tags:
     - BCV
