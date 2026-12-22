@@ -41,6 +41,8 @@ system:
         references:
           - https://doi.org/10.1021/j100011a001
         comment: Preparation described in Markovic, Gasteiger, Ross, J. Phys. Chem. 99 (1995) 3411 (ref. 4, https://doi.org/10.1021/j100011a001) and Markovic, Hanson, McDougal, Yeager, J. Electroanal. Chem. 241 (1986) 309 (ref. 12).
+  electrochemicalCell:
+    cellDescription: The working electrode is the disk of a rotating ring-disk electrode (RRDPt(hkl)E configuration). The Pt ring is potentiostated at 1.15 V.
 experimental:
   tags:
     - BCV

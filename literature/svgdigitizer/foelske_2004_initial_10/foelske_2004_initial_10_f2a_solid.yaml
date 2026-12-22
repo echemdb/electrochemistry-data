@@ -62,4 +62,6 @@ system:
         steps:
           - Oriented by Laue diffraction, mechanically and chemically polished.
           - Annealed at 653 K for 48 h in ultrapure hydrogen (6 N) at normal pressure (1 atm).
+  electrochemicalCell:
+    cellDescription: The working electrode is mounted in a small electrochemical STM cell made of PCTFE (Kel-F).
 echemdbSchemaVersion: 0.12.0

@@ -88,4 +88,6 @@ system:
           - Electrochemically polished in a phosphoric acid solution at constant voltage.
           - Thoroughly washed with pure water, cleaned in H2SO4 and washed again with pure water.
       description: Embedded in epoxy resin (EPON 828 + hardener TETA). Only the disc face was in contact with the solution.
+  electrochemicalCell:
+    cellDescription: The counter electrode is placed parallel to the working electrode.
 echemdbSchemaVersion: 0.12.0

@@ -68,6 +68,8 @@ system:
           value: 1
           unit: ppm
         comment: Below 1 ppm.
+  electrochemicalCell:
+    cellDescription: A PTFE cylinder is pressed onto the working electrode film over a PTFE-covered Viton O-ring to form the cell.
 source:
   citationKey: endres_2006_probing_1377
   url: https://doi.org/10.1524/zpch.2006.220.10.1377

@@ -43,6 +43,7 @@ system:
           - Covered with a droplet of MilliQ water.
   electrochemicalCell:
     type: standard three-compartment electrochemical cell
+    cellDescription: The working electrode is mounted in a rotating disk electrode.
 source:
   citationKey: strmcnik_2010_enhanced_880
   url: https://doi.org/10.1038/nchem.771
