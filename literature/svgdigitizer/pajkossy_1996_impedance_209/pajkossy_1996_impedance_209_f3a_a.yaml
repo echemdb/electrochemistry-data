@@ -36,11 +36,18 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
       - concentration:
           unit: mmol / l
           value: 0.15
@@ -49,7 +56,24 @@ system:
         chemicalIdentifiers:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    cellDescription: Contact of the crystal with the electrolyte was established under potential control by the hanging meniscus technique. The cell had several compartments with rather high resistances between them. Platinum wires serving as auxiliary a.c. electrodes were placed in the main compartment.
 source:
   citationKey: pajkossy_1996_impedance_209
   url: https://doi.org/10.1016/0022-0728(96)04700-6

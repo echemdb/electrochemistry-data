@@ -42,6 +42,9 @@ system:
             unit: pct
       - name: N2
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: CE
       function: counter electrode
@@ -70,7 +73,7 @@ system:
         steps:
           - Polished with alumina slurries (0.3 µm, Struers) to a mirror-like finish.
           - Electropolished in H3PO4/H2SO4 (130 mL 85% H3PO4, 20 mL 95% H2SO4, 60 mL water) at +2 A/cm2 for 1 s.
-          - Rinsed with deionized water and 0.1 mM HClO4 immediately afterwards.
+          - Rinsed immediately with deionized water and 0.1 mM HClO4.
       source:
         supplier: MTI Corp.
         purity:
@@ -81,4 +84,11 @@ system:
         diameter:
           value: 10
           unit: mm
+  electrochemicalCell:
+    type: two-compartment electrochemical cell
+    parts:
+      - name: anion exchange membrane
+        type: membrane
+        description: Selemion AMV from AGC Asahi Glass. Separates the anodic compartment from the cathodic compartment.
+    cellDescription: The cathodic compartment holds 6.4 mL of electrolyte with about 2 mL of headspace. The anodic compartment holds 8 mL of electrolyte with about 2 mL of headspace. The counter electrode compartment is separated by an anion exchange membrane (Selemion AMV, AGC Asahi Glass).
 echemdbSchemaVersion: 0.12.0

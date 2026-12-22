@@ -31,11 +31,29 @@ system:
         chemicalIdentifiers:
           cas: 7601-89-0
           smiles: '[O-]Cl(=O)(=O)=O.[Na+]'
+        source:
+          supplier: Fluka
+          purity:
+            grade: puriss. p.a.
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     references:

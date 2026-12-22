@@ -45,11 +45,20 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Merck
+          purity:
+            grade: for analysis
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
       - concentration:
           unit: mol / l
           value: 0.082
@@ -58,11 +67,21 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          supplier: Merck
+          purity:
+            grade: EMSURE ACS for analysis
       - concentration:
           unit: mol / l
           value: 0.017
         name: NaF
         type: salt
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
       - concentration:
           unit: mmol / l
           value: 10
@@ -71,11 +90,40 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          supplier: Air Liquide
+          purity:
+            grade: N50
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 3
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Korzeniewski, Climent, Feliu, in Electroanalytical Chemistry Vol. 24 (Eds. Bard, Zoski), CRC Press (2012) 75 (ref. 35).
+    type: glass electrochemical cell
+    cellDescription: Three-electrode cell.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    preparationProcedure:
+      steps:
+        - Glassware was cleaned with ultrapure water (Elga PureLab Ultra, 18.2 MΩ cm).
 source:
   citationKey: briega-martos_2018_understandings_j3045
   url: https://doi.org/10.1149/2.0081815jes

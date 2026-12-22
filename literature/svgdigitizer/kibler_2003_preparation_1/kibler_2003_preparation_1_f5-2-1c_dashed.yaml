@@ -5,11 +5,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q system.
-        purity:
-          grade: ultrapure
       - name: H2SO4
         type: acid
         source:
@@ -34,6 +29,19 @@ system:
           - Cooled in a stream of inert gas or in air just above the surface of Milli-Q water, below 100 °C before contact with water (no quenching).
           - Protected by a drop of Milli-Q water and dipped into the electrolyte after about 10 minutes waiting time.
       type: single crystal
+  electrochemicalCell:
+    type: conventional electrochemical glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    cellDescription: The working electrode forms a meniscus with the electrolyte. Only the oriented and polished surface of the working electrode is in contact with the electrolyte (dipping technique).
+    preparationProcedure:
+      steps:
+        - Glassware, Teflon or Kel-F is best immersed in conc. H2SO4 + 30% H2O2 (Caro's acid) for several hours.
+        - The parts are rinsed or boiled repeatedly with Milli-Q water.
 source:
   citationKey: kibler_2003_preparation_1
   url: https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.080/mitarbeiter/Kibler/KiblerSingleCrystals2003.pdf

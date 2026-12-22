@@ -25,10 +25,6 @@ system:
         concentration:
           value: 1
           unit: mol / l
-        source:
-          supplier: Baker
-          purity:
-            grade: analytical reagent
     comment: measurements were performed in an argon atmosphere.
   electrodes:
     - name: RE

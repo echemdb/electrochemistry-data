@@ -53,6 +53,10 @@ system:
           unit: volume percent
           value: 100
         type: solvent
+        source:
+          supplier: IoLiTec
+          purity:
+            grade: high purity
       - concentration:
           unit: ppm
           value: 60
@@ -60,7 +64,14 @@ system:
         type: solute
     type: ionic liquid
   electrochemicalCell:
-    cellDescription: The counter electrode is placed on the face of the cell opposite the working electrode.
+    cellDescription: The Au(111) working electrode and the polycrystalline Au counter electrode were placed on opposite faces of the cell.
+    type: symmetric electrochemical cell
+    parts:
+      - name: cell
+        type: vessel
+        components:
+          - name: cell
+            material: Kel-F
 source:
   citationKey: friedl_2017_interface_216
   url: https://doi.org/10.1002/celc.201600557

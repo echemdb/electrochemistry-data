@@ -46,6 +46,10 @@ system:
           unit: volume percent
           value: 100
         type: solvent
+        source:
+          supplier: IoLiTec
+          purity:
+            grade: highest available quality
     type: ionic liquid
   atmosphere:
     type: glovebox
@@ -67,6 +71,14 @@ system:
           value: 2
           unit: ppm
         comment: Below 2 ppm.
+  electrochemicalCell:
+    parts:
+      - name: O-ring
+        type: seal
+        components:
+          - name: O-ring
+            material: Teflon
+    cellDescription: Home-made electrochemical cell. The cell was assembled in the glove box.
 source:
   citationKey: wen_2015_potential-dependent_6062
   url: https://doi.org/10.1002/anie.201501715

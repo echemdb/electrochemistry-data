@@ -27,11 +27,6 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        preparationProcedure:
-          steps:
-            - Purified with an Elga PureUltra system.
-        purity:
-          grade: ultrapure
       - name: NaOH
         type: base
         concentration:
@@ -39,6 +34,12 @@ system:
           unit: mol / l
       - name: Ar
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          purity:
+            grade: N66
   electrodes:
     - name: WE
       function: working electrode
@@ -61,5 +62,6 @@ system:
       type: Hg/HgO
       comment: Named "Hg/HgO electrode" in the paper.
   electrochemicalCell:
-    comment: The paper used two-compartment cells of 100 to 120 mL for the pulse voltammetry and a smaller cell of 10 mL for the AC electrolysis. It does not say in which cell the CVs of Figure S5 were recorded.
+    cellDescription: Total volume of 100-120 mL.
+    type: two-compartment electrochemical cell
 echemdbSchemaVersion: 0.12.0

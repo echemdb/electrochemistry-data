@@ -40,12 +40,29 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with an Elga-Vivendi Purelab Ultra system.
+        purity:
+          grade: ultrapure
     type: aqueous
+  electrochemicalCell:
+    type: two-compartment three electrode all-glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 source:
   citationKey: gomez-marin_2012_pt-111_558
   url: https://doi.org/10.1016/j.electacta.2012.04.066

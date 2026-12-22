@@ -16,20 +16,11 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q system.
-        purity:
-          grade: ultrapure
       - name: KClO4
         type: salt
         concentration:
           value: 0.1
           unit: mol / l
-        source:
-          supplier: Fluka
-          purity:
-            grade: puriss
       - name: N2
         type: gas
         source:
@@ -53,6 +44,8 @@ system:
         diameter:
           value: 4
           unit: mm
+  electrochemicalCell:
+    cellDescription: The annealed crystal was transferred to the cell under argon or in a nitrogen stream, where a hanging meniscus configuration was formed.
 experimental:
   tags:
     - BCV

@@ -24,8 +24,6 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        purity:
-          grade: ultrapure
       - name: H2SO4
         type: acid
         chemicalIdentifiers:
@@ -34,6 +32,14 @@ system:
         concentration:
           value: 0.5
           unit: mol / l
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: RE
       function: reference electrode
@@ -60,4 +66,6 @@ system:
           value: 1.8
           unit: mm
         type: bead
+  electrochemicalCell:
+    cellDescription: The electrode surface was put in capillary contact with the surface of the electrolyte solution at a controlled potential.
 echemdbSchemaVersion: 0.12.0

@@ -43,6 +43,14 @@ system:
           supplier: Merck
           purity:
             grade: suprapure
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE
@@ -72,5 +80,12 @@ system:
     cellDescription: The working electrode was contacted with the electrolyte in the hanging meniscus configuration.
     preparationProcedure:
       steps:
-        - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
+        - Cleaned in a hot 1:1 mixture of H2SO4 and HNO3.
+        - Rinsed repeatedly with Milli-Q water.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 echemdbSchemaVersion: 0.12.0

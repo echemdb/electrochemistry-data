@@ -53,7 +53,14 @@ system:
       shape:
         type: wire
   electrochemicalCell:
-    cellDescription: The working electrode forms the bottom of the EC-AFM cell. The electrolyte fills the space between the working electrode, the cantilever mount and the O-ring.
+    cellDescription: The space surrounded by the working electrode, the cantilever mount and the O-ring was filled with the electrolyte. The schematic in Fig. 1 shows an electrolyte inlet and outlet, an Au wire counter electrode and a Hg/Hg2SO4 reference electrode.
+    type: EC-AFM cell
+    parts:
+      - name: O-ring
+        type: seal
+      - name: cantilever mount
+        type: holder
+        description: The schematic in Fig. 1 shows the electrolyte inlet and outlet in the mount.
     comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
 experimental:
   tags:

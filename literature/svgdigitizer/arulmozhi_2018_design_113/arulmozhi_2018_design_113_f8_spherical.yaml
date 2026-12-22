@@ -33,9 +33,19 @@ system:
           value: 0.5
           unit: mol / l
         source:
-          supplier: Merck
           purity:
             grade: suprapur
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          purity:
+            grade: '5.0'
   electrodes:
     - name: WE
       function: working electrode
@@ -72,7 +82,50 @@ system:
       shape:
         type: mesh
   electrochemicalCell:
-    cellDescription: The reference electrode assembly is fitted with a Luggin capillary.
+    cellDescription: The main cell body has five ports in the form of female joints and is placed inside a custom-built Faraday cage. The cell is equipped with Teflon stopcocks, gas inlets and a gas bubbler. The cell is filled with about 35 mL of electrolyte. The reference electrode is a reversible hydrogen electrode with a Luggin capillary. The working electrode is used in the hanging meniscus configuration.
+    type: jacketed Pyrex glass cell
+    parts:
+      - name: main cell body
+        type: vessel
+        description: Jacketed. Has five ports in the form of female joints.
+        components:
+          - name: main cell body
+            material: Pyrex glass
+      - name: stopcocks
+        type: valve
+        components:
+          - name: stopcocks
+            material: Teflon
+      - name: gas bubbler
+        type: gas outlet
+        description: Outgassing bubbler connected to the cell.
+      - name: Teflon tubes
+        type: tubing
+        description: Supply the gases to the cell.
+        components:
+          - name: Teflon tubes
+            material: Teflon
+      - name: wash bottles
+        type: reservoir
+        description: Part of the gas supply system.
+      - name: Luggin capillary
+        type: capillary
+        description: Part of the reference electrode assembly.
+      - name: Teflon connector
+        type: holder
+        description: Locks the position of the working electrode and the height of the hanging meniscus.
+        components:
+          - name: Teflon connector
+            material: Teflon
+    preparationProcedure:
+      steps:
+        - Degreased with hot acetone before the first cleaning.
+        - Soaked in acidified KMnO4 solution (about 3.0 g/L KMnO4 with 200 mL/L concentrated H2SO4).
+        - Treated with piranha solution (H2SO4, UHP water and H2O2 in 1:1:4 ratio by volume) and rinsed with UHP water, repeated at least three times.
+        - Rinsed with UHP water at least ten times.
+        - Soaked in vigorously boiling UHP water for at least 2 h followed by rinsing, repeated at least three times.
+        - Stored in a closed container submerged in H2SO4 solution and used within a week, with a final boiling step before use.
+        - Teflon and Viton parts were cleaned in an ultrasonic bath in acetone, ethanol and UHP water for at least 10 min each and rinsed at least ten times with flowing UHP water.
 experimental:
   tags:
     - BCV

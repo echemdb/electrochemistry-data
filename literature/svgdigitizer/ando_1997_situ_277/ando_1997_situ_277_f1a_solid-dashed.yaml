@@ -37,11 +37,11 @@ system:
         concentration:
           value: 0.05
           unit: mol / l
-        source:
-          purity:
-            grade: ultrahigh purity
       - name: N2
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
       - name: NaOH
         type: base
         chemicalIdentifiers:
@@ -66,7 +66,9 @@ system:
       preparationProcedure:
         steps:
           - Polished and metallographically finished with 0.25 µm diamond paste.
-          - Sonicated in trichloroethylene, acetone and finally pure water.
+          - Sonicated in trichloroethylene.
+          - Sonicated in acetone.
+          - Sonicated in pure water.
           - Either annealed in a H2 flow at 640 K for 10 h, cooled to room temperature under H2, dropped into hydrogen-saturated water and mounted in the STM cell.
           - Or electropolished in 85 wt% H3PO4 at a cell voltage of 1.8-2 V for a few min with a Pt plate cathode, rinsed with pure water and mounted in the STM cell.
         comment: After the polish, the paper describes two preparations of the surface. One is annealing in a H2 flow at 640 K for 10 h, followed by cooling to room temperature under H2 and transfer through hydrogen-saturated water. The other is electropolishing in 85 wt% H3PO4 followed by anodic dissolution in the Na2SO4 solution. The paper does not say which one was used for this curve.

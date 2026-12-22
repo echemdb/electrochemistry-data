@@ -7,14 +7,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q SP-TOC system.
-        purity:
-          grade: ultrapure
-          totalIonConductivity:
-            value: 18.2
-            unit: MOhm cm
       - name: H2SO4
         type: acid
         source:
@@ -47,6 +39,9 @@ system:
       - name: Ar
         type: gas
     type: gas
+  electrochemicalCell:
+    type: three-compartment electrochemical cell
+    cellDescription: Measured with the hanging meniscus method. The cell was placed in a clean bench to avoid contamination.
 source:
   citationKey: sato_2006_effect_725
   url: https://doi.org/10.1016/j.elecom.2006.03.001

@@ -32,15 +32,42 @@ system:
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+        source:
+          supplier: Aldrich
+          purity:
+            grade: high purity
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore Milli-Q system.
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            value: 99.999
+            unit: pct
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
+    type: X-ray diffraction cell
+    cellDescription: The electrolyte forms a 10-20 µm thin layer between the electrode and the window.
+    parts:
+      - name: X-ray window
+        type: window
+        components:
+          - name: X-ray window
+            material: polypropylene
     comment: The paper describes only an X-ray diffraction cell. It does not say whether the voltammograms were recorded in it.
 source:
   citationKey: wang_1996_ordered_6672

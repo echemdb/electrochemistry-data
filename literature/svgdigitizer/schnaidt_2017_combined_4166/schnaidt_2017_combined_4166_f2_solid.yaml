@@ -72,6 +72,9 @@ system:
             - Purified with a Millipore Milli-Q system.
         purity:
           grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
@@ -94,10 +97,45 @@ system:
           supplier: MTI
           purity:
             grade: 6N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Heinen, Chen, Jusys, Behm, Electrochim. Acta 52 (2007) 5634 (ref. 47, https://doi.org/10.1016/j.electacta.2007.01.055), Jusys, Massong, Baltruschat, J. Electrochem. Soc. 146 (1999) 1093 (ref. 52, https://doi.org/10.1149/1.1391726) and Jusys, Behm, J. Phys. Chem. B 105 (2001) 10874 (ref. 55, https://doi.org/10.1021/jp011510y).
     cellDescription: The working electrode is mounted on a tantalum sample holder and pressed face down by a copper rod against the O-ring of the dual thin-layer flow cell.
+    type: dual thin-layer flow cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: Kel-F
+      - name: O-ring
+        type: seal
+        description: 7 mm inner diameter and 0.5 mm thick.
+        components:
+          - name: O-ring
+            material: perfluoroelastomer
+            description: FPM grade.
+            source:
+              supplier: Arcus GmbH
+      - name: glass frit
+        type: frit
+        components:
+          - name: glass frit
+            material: glass
+      - name: supply bottles
+        type: reservoir
+      - name: capillaries
+        type: tubing
+        description: 1/16″ capillaries, enclosed in N2-flushed tubes so that less O2 diffuses through their walls.
+        components:
+          - name: capillaries
+            material: PFA+
+            source:
+              manufacturer: DuPont
+              supplier: IDEX
   atmosphere:
     type: inert chamber
     components:

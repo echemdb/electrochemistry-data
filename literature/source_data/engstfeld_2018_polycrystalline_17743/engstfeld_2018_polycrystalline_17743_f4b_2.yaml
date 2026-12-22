@@ -61,7 +61,7 @@ system:
       - name: H2O
         preparationProcedure:
           steps:
-            - Purified with a Millipore Milli-Q system.
+            - Purified with a Millipore Milli-Q Integral system.
         purity:
           grade: ultrapure
         type: solvent
@@ -76,15 +76,53 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+            value: 99.995
+            unit: pct
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          supplier: AGA
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
-    type: flow cell attached to UHV system
+    type: flow cell
     references:
       - https://doi.org/10.1039/c6cp06051j
+    cellDescription: The flow cell is mounted in the load lock chamber of a UHV-XPS set-up. It closely resembles a design reported earlier but was modified to hold a different type of UHV sample holder. It can be operated with electrolyte flow or with stagnant electrolyte. The CVs of this figure were recorded after the flow was stopped. The geometric area is defined by the inner diameter of the O-ring (4.4 mm). Residual O2 likely diffuses into the electrolyte through the connectors at the inlets of the cell.
+    parts:
+      - name: O-ring
+        type: seal
+        description: The electrode sits pressed on this ring, which has an inner diameter of 4.4 mm.
+      - name: PFA tubing
+        type: tubing
+        description: Connects the supply bottle and the flow cell.
+        components:
+          - name: PFA tubing
+            material: PFA
+      - name: connectors
+        type: connector
+        description: Join the line from the supply bottle to the cell inlets.
+      - name: electrolyte supply bottle
+        type: reservoir
+        components:
+          - name: electrolyte supply bottle
+            material: glass
+    preparationProcedure:
+      steps:
+        - Highly concentrated KOH was used to clean the glass supply bottle, followed by boiling in MilliQ water.
+        - Before every experiment, the tubes to the cell were flushed with Ar-purged MilliQ water.
+        - Before every experiment, the tubes to the cell were flushed with Ar-purged electrolyte.
   atmosphere:
     type: inert chamber
     components:

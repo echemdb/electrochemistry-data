@@ -35,6 +35,10 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          totalIonConductivity:
+            value: 18
+            unit: MOhm cm
       - concentration:
           unit: mol / l
           value: 0.001
@@ -43,7 +47,26 @@ system:
         chemicalIdentifiers:
           cas: 7447-40-7
           smiles: '[K+].[Cl-]'
+        source:
+          supplier: Alfa Johnson Matthey
+          purity:
+            value: 99.999
+            unit: pct
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    parts:
+      - name: salt bridge
+        type: salt bridge
+        description: Connects the external saturated calomel reference electrode to the cell.
+    cellDescription: The external saturated calomel reference electrode was connected to the cell through a salt bridge.
 source:
   citationKey: shi_1996_chloride_225
   url: https://doi.org/10.1016/0022-0728(95)04313-6

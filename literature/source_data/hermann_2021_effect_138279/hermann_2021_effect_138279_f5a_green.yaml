@@ -53,10 +53,6 @@ system:
           unit: mol / l
       - name: HCOOH
         type: acid
-        source:
-          supplier: Merck
-          purity:
-            grade: Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
           smiles: OC=O
@@ -102,8 +98,21 @@ system:
           - Cleanliness and surface quality checked by voltammograms in 0.1 M H2SO4 (Merck, suprapur) in the double-layer region.
           - Rinsed thoroughly with ultrapure water to remove sulfate before immersion.
   electrochemicalCell:
-    type: beaker cell
+    type: jacketed glass cell
     cellDescription: The working electrode was immersed in the hanging meniscus configuration.
+    parts:
+      - name: cell body
+        type: vessel
+        description: Surrounded by a water jacket.
+        components:
+          - name: cell body
+            material: glass
+      - name: Haber-Luggin capillary
+        type: capillary
+        description: Connects the reference electrode.
+    preparationProcedure:
+      steps:
+        - Ultrapure water (18.2 MOhm cm, TOC 3 ppb or less) was used for apparatus cleaning.
 source:
   citationKey: hermann_2021_effect_138279
   url: https://doi.org/10.1016/j.electacta.2021.138279

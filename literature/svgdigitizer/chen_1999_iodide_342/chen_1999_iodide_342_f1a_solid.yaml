@@ -40,24 +40,16 @@ system:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       # purification: Purified by calcination, recrystallization, and drying.
-        source:
-          supplier: Fisher
-          purity:
-            grade: ACS Certified
         preparationProcedure:
           steps:
             - Purified as described in the reference.
           references:
             - https://doi.org/10.1149/1.2108505
-      - concentration:
-          unit: mmol / l
-          value: 1
-        name: KOH
+      - name: KOH
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
-        comment: Estimated the concentration necessary to adjust pH.
         source:
           supplier: Merck
           purity:
@@ -84,10 +76,19 @@ system:
           purity:
             value: 99.99
             unit: pct
+            comment: Purity stated as >99.99 %.
         type: salt
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 11
     type: aqueous

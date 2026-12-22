@@ -29,11 +29,19 @@ system:
         chemicalIdentifiers:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
+        source:
+          supplier: Wako
+          purity:
+            grade: high purity
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          totalIonConductivity:
+            value: 18.3
+            unit: MOhm cm
       - concentration:
           unit: mol / l
           value: 0.05
@@ -42,7 +50,21 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          supplier: Wako
+          purity:
+            grade: high purity
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    type: conventional electrochemical cell
 source:
   citationKey: endo_1999_in-situ_19
   url: https://doi.org/10.1016/S0022-0728(99)00148-5
