@@ -59,7 +59,7 @@ system:
           supplier: Merck
           purity:
             grade: EMSURE ACS for analysis
-            comment: Assay 99.5 % to 100.5 %.
+            comment: Printed as 99.5%−100.5% after the grade.
       - concentration:
           unit: mol / l
           value: 0.01
