@@ -36,6 +36,10 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Merck
+          purity:
+            grade: for analysis
       - name: H2O
         type: solvent
         preparationProcedure:
@@ -51,6 +55,11 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          supplier: Merck
+          purity:
+            grade: EMSURE ACS for analysis
+            comment: Assay 99.5 % to 100.5 %.
       - concentration:
           unit: mol / l
           value: 0.01
@@ -59,6 +68,12 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
     ph:
       value: 2.2
     type: aqueous

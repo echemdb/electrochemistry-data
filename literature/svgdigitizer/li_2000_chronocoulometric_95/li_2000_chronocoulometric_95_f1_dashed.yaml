@@ -43,6 +43,8 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Seastar Chemicals
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -68,6 +70,11 @@ system:
         chemicalIdentifiers:
           cas: 7447-40-7
           smiles: '[K+].[Cl-]'
+        source:
+          supplier: Aldrich
+          purity:
+            value: 99.98
+            unit: pct
       - name: Ar
         type: gas
         chemicalIdentifiers:

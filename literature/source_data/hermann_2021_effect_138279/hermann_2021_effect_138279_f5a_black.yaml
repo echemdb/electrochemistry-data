@@ -41,10 +41,6 @@ system:
           unit: mol / l
       - name: HCOOH
         type: acid
-        source:
-          supplier: Merck
-          purity:
-            grade: Suprapur
         chemicalIdentifiers:
           cas: 64-18-6
           smiles: OC=O

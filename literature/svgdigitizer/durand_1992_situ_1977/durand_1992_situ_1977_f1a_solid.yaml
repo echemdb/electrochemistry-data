@@ -59,9 +59,6 @@ system:
           unit: mol / l
           value: 0.0001
         name: Cu2+
-        source:
-          purity:
-            grade: 5N
         type: solute
         chemicalIdentifiers:
           cas: 15158-11-9

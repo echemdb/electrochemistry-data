@@ -37,6 +37,10 @@ system:
           value: 0.09
         name: NaF
         type: salt
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -53,6 +57,10 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
       - name: Ar
         type: gas
         chemicalIdentifiers:

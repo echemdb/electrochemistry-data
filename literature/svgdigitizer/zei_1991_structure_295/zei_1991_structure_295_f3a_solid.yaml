@@ -27,6 +27,10 @@ system:
         chemicalIdentifiers:
           cas: 7647-14-5
           smiles: '[Na+].[Cl-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
       - name: H2O
         type: solvent
         chemicalIdentifiers:

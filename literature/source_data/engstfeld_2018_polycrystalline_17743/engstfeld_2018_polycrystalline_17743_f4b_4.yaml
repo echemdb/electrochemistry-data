@@ -76,6 +76,8 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+            value: 99.995
+            unit: pct
         type: base
         chemicalIdentifiers:
           cas: 1310-73-2

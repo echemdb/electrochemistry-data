@@ -36,6 +36,10 @@ system:
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+        source:
+          supplier: Aldrich
+          purity:
+            grade: high purity
       - name: H2O
         type: solvent
         chemicalIdentifiers:

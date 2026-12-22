@@ -27,7 +27,6 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: Merck
           purity:
             grade: 69-72.0%
       - name: Ar

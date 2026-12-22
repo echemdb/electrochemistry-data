@@ -63,6 +63,8 @@ system:
         name: HClO4
         source:
           supplier: Merck
+          purity:
+            grade: Suprapur
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3

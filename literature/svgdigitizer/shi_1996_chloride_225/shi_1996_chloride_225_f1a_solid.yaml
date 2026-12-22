@@ -47,6 +47,11 @@ system:
         chemicalIdentifiers:
           cas: 7447-40-7
           smiles: '[K+].[Cl-]'
+        source:
+          supplier: Alfa Johnson Matthey
+          purity:
+            value: 99.999
+            unit: pct
       - name: Ar
         type: gas
         chemicalIdentifiers:

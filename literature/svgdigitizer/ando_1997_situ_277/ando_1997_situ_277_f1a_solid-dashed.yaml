@@ -37,9 +37,6 @@ system:
         concentration:
           value: 0.05
           unit: mol / l
-        source:
-          purity:
-            grade: ultrahigh purity
       - name: N2
         type: gas
         proportion:

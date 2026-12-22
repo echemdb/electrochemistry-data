@@ -18,6 +18,9 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          purity:
+            grade: highest purity available
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -28,6 +31,9 @@ system:
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+        source:
+          purity:
+            grade: highest purity available
     type: aqueous
 source:
   citationKey: kerner_2002_measurement_2055

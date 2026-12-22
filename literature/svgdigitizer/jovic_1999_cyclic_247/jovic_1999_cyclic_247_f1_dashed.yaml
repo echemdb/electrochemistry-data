@@ -38,6 +38,11 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          supplier: Mallinckrodt
+          purity:
+            value: 99
+            unit: pct
       - name: H2O
         type: solvent
         chemicalIdentifiers:

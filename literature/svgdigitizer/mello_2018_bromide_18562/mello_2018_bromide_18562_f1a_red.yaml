@@ -39,6 +39,10 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
+        source:
+          supplier: Merck
+          purity:
+            grade: for analysis
       - name: H2O
         type: solvent
         preparationProcedure:
@@ -62,6 +66,12 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
     ph:
       value: 1.2
     type: aqueous

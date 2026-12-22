@@ -76,7 +76,7 @@ system:
         source:
           supplier: Merck
           purity:
-            grade: '>99%'
+            grade: 'for analysis'
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3

@@ -72,8 +72,9 @@ system:
         source:
           supplier: Alfa Aesar
           purity:
-            value: 99.98
+            value: 99.9
             grade: metals basis
+            unit: pct
         type: salt
       - name: Ar
         type: gas

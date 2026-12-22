@@ -33,6 +33,10 @@ system:
           value: 0.01
         name: CsI
         type: salt
+        source:
+          supplier: Aldrich
+          purity:
+            grade: high purity
       - name: H2O
         type: solvent
         preparationProcedure:

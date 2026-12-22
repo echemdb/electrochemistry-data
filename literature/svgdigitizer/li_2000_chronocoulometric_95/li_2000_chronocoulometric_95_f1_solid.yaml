@@ -43,6 +43,8 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Seastar Chemicals
       - name: H2O
         type: solvent
         chemicalIdentifiers:
