@@ -6,13 +6,6 @@ experimental:
       manufacturer: Metrohm
       name: Metrohm Autolab PGSTAT302N
       model: PGSTAT302N
-  operationParameters:
-    temperature:
-      value: 25
-      unit: deg_C
-      uncertainty:
-        value: 1
-        unit: deg_C
 system:
   type: electrochemical
   electrolyte:

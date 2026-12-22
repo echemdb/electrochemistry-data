@@ -17,6 +17,11 @@ experimental:
       type: waveform generator
       manufacturer: EG&G PARC
       comment: Signal generator.
+  operationParameters:
+    temperature:
+      value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
 system:
   type: electrochemical
   electrodes:

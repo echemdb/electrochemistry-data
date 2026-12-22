@@ -98,6 +98,7 @@ experimental:
       value: 20
       uncertainty:
         value: 2
+      comment: Given as room temperature.
   comment: Experimental details described in Richer, Lipkowski, J. Electroanal. Chem. 251 (1988) 217 (ref. 22, https://doi.org/10.1016/0022-0728(88)80398-x) and Lipkowski, Stolberg, in Adsorption of Molecules at Metal Electrodes (Eds. Lipkowski, Ross), Chapter 4, VCH (1992) (ref. 23).
   instrumentation:
     - name: Princeton Applied Research 173

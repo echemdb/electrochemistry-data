@@ -8,10 +8,6 @@ experimental:
     - name: PotentiostatIV
       type: potentiostat
       manufacturer: homemade
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
   references:
     - https://doi.org/10.1002/anie.201600337
 system:

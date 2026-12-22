@@ -32,6 +32,8 @@ experimental:
       uncertainty:
         value: 0.1
         unit: deg_C
+      control:
+        description: The electrochemical cell is thermostated.
 system:
   type: electrochemical
   electrolyte:

@@ -52,7 +52,9 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      value: rt
+      value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
   instrumentation:
     - name: potentiostat
       type: potentiostat

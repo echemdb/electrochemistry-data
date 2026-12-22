@@ -12,11 +12,6 @@ source:
 experimental:
   tags:
     - BCV
-  instrumentation: []
-  operationParameters:
-    temperature:
-      value: 22
-      unit: deg_C
   comment: Experimental details described in Droog, C. Alderliesten, P.T. Alderliesten, Bootsma, J. Electroanal. Chem. 111 (1980) 61 (ref. 1, https://doi.org/10.1016/s0022-0728(80)80075-1) and Droog, Alderliesten, Bootsma, J. Electroanal. Chem. 99 (1979) 173 (ref. 2, https://doi.org/10.1016/s0022-0728(79)80245-4).
 system:
   type: electrochemical

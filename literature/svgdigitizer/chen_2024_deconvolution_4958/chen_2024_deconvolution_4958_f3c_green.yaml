@@ -11,6 +11,11 @@ experimental:
       name: Bio-Logic VSP-300
       type: potentiostat
       model: VSP-300
+  operationParameters:
+    temperature:
+      value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
 system:
   type: electrochemical
   electrodes:

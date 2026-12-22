@@ -9,10 +9,6 @@ experimental:
       type: potentiostat
       model: IM6
       comment: Controlled by the Thales Z 1.20 USB software.
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:

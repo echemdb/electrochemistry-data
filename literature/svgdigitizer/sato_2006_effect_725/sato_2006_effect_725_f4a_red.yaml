@@ -67,7 +67,7 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      value: 25
+      value: 20
       unit: deg_C
   instrumentation:
     - name: HOKUTO HAB-151

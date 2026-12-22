@@ -72,8 +72,12 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      unit: K
-      value: 298.15
+      value: 20
+      unit: deg_C
+      uncertainty:
+        value: 2
+        unit: deg_C
+      comment: Given as room temperature.
   instrumentation:
     - name: Princeton Applied Research 173
       type: potentiostat

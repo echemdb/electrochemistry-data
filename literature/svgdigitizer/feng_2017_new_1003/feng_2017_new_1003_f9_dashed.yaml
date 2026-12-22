@@ -11,13 +11,6 @@ experimental:
       manufacturer: Keithley
       model: '3706'
       comment: System Switch/Multimeter that acquired the Δϕsol vs. t data through a 100X battery powered differential amplifier (Texas Instrument, INA131). Controlled with the Labview platform.
-  operationParameters:
-    temperature:
-      value: 25
-      unit: deg_C
-      uncertainty:
-        value: 1
-        unit: deg_C
 system:
   type: electrochemical
   electrolyte:

@@ -9,10 +9,6 @@ experimental:
       manufacturer: Pine Instruments
       name: Pine bipotentiostat
       comment: Added by the curator, a co-author of the paper.
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
   references:
     - https://doi.org/10.1016/0039-6028(93)90533-P
 system:

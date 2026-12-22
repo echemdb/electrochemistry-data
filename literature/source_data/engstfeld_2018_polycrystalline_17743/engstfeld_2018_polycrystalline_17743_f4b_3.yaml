@@ -9,10 +9,6 @@ experimental:
       model: SP-300
       manufacturer: BioLogic
       comment: The data were collected with the BioLogic EC-Lab V11.12 software.
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:

@@ -11,8 +11,8 @@ experimental:
       comment: PC-controlled. Equipped with frequency response analysis.
   operationParameters:
     temperature:
-      unit: K
-      value: 298.15
+      value: 23
+      unit: deg_C
 system:
   type: electrochemical
   electrodes:

@@ -32,10 +32,25 @@ experimental:
       type: water bath
       manufacturer: Haake
       model: W13
+    - name: Fluke 80 TK
+      type: thermocouple
+      manufacturer: Fluke
+      model: 80 TK
+      comment: K-type thermocouple that checked the temperature of the water bath and the cells.
+    - name: mercury thermometer
+      type: thermometer
+      comment: Mercury thermometers checked the temperature of the water bath and the cells.
   operationParameters:
     temperature:
       value: 298
       unit: K
+      uncertainty:
+        value: 0.5
+        unit: K
+      control:
+        instrument: Haake D1
+        description: Cells placed in a water bath (Haake W13), the water above the electrolyte level. A thermostat (Haake D1) held the temperature within 0.5 K. Mercury thermometers and a K-type thermocouple (80 TK Fluke) served as checks.
+      comment: Control accuracy of the thermostat.
 source:
   citationKey: jerkiewicz_2009_effect_12309
   url: https://doi.org/10.1021/jp900478u

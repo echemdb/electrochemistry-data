@@ -24,10 +24,22 @@ experimental:
       type: thermostat
       manufacturer: Haake
       model: FK
+    - name: Crison 638Pt
+      type: thermometer
+      manufacturer: Crison
+      model: 638Pt
+      comment: Platinum resistance thermometer that measured the temperature of the water bath.
   operationParameters:
     temperature:
       value: 293.2
       unit: K
+      comment: Control accuracy of the thermostat.
+      control:
+        description: The cell was immersed in a water bath controlled by a thermostat. The bath temperature was measured with a platinum resistance thermometer (Crison 638Pt).
+        instrument: Haake FK
+      uncertainty:
+        value: 0.1
+        unit: K
   references:
     - https://doi.org/10.1016/0013-4686(76)85072-4
 source:

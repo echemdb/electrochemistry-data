@@ -11,8 +11,8 @@ experimental:
       comment: Controlled by PowerCV software.
   operationParameters:
     temperature:
-      unit: K
-      value: 298.15
+      value: 25
+      unit: deg_C
 system:
   type: electrochemical
   electrodes:

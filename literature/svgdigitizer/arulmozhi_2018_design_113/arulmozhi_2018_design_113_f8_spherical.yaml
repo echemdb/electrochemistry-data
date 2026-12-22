@@ -67,6 +67,8 @@ experimental:
     temperature:
       value: 293
       unit: K
+      control:
+        description: Jacketed electrochemical cell. The workstation comprises a water bath and a chiller.
   instrumentation:
     - name: potentiostat
       type: potentiostat
