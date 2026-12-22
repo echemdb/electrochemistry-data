@@ -83,4 +83,11 @@ system:
         diameter:
           value: 10
           unit: mm
+  electrochemicalCell:
+    type: two-compartment electrochemical cell
+    parts:
+      - name: anion exchange membrane
+        type: membrane
+        description: Selemion AMV from AGC Asahi Glass. Separates the anodic compartment from the cathodic compartment.
+    cellDescription: The cathodic compartment holds 6.4 mL of electrolyte with about 2 mL of headspace. The anodic compartment holds 8 mL of electrolyte with about 2 mL of headspace. The counter electrode compartment is separated by an anion exchange membrane (Selemion AMV, AGC Asahi Glass).
 echemdbSchemaVersion: 0.12.0

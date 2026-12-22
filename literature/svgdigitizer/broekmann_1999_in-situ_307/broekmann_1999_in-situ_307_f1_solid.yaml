@@ -64,4 +64,5 @@ system:
       description: Surface orientation within 0.5 deg of the (111) plane.
   electrochemicalCell:
     comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
+    cellDescription: Cell of a home-built electrochemical scanning tunneling microscope based on a modified Besocke type.
 echemdbSchemaVersion: 0.12.0

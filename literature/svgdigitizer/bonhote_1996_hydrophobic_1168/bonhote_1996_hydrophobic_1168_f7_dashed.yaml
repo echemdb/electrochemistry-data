@@ -54,6 +54,21 @@ system:
           manufacturer: homemade
         type: solvent
     type: ionic liquid
+  electrochemicalCell:
+    type: two-compartment glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+      - name: glass frit
+        type: frit
+        description: Connects the reference electrode solution to the main body of the cell.
+        components:
+          - name: glass frit
+            material: glass
+    cellDescription: The cell contained about 2 mL of solution. A fine glass frit connected the reference electrode solution to the main body of the cell.
 source:
   citationKey: bonhote_1996_hydrophobic_1168
   url: https://doi.org/10.1021/ic951325x

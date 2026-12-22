@@ -54,7 +54,12 @@ system:
     description: Purified nitrogen.
     type: gas
   electrochemicalCell:
-    cellDescription: The counter electrode is placed in the same solution as the working electrode.
+    cellDescription: The counter electrode was placed in the same solution as the working electrode. The reference electrode was placed in a separate compartment connected to the working compartment by a Luggin capillary.
+    type: two-compartment electrochemical cell
+    parts:
+      - name: Luggin capillary
+        type: capillary
+        description: Connects the reference electrode compartment to the working compartment.
 source:
   citationKey: jovic_1999_cyclic_247
   url: https://doi.org/10.1016/S1388-2481(99)00049-1

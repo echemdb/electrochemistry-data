@@ -64,6 +64,8 @@ system:
       - name: cell body
         type: vessel
         description: Kel-F hanging meniscus cell body.
+    references:
+      - https://doi.org/10.1002/cphc.201900588
   electrodes:
     - name: CE
       function: counter electrode

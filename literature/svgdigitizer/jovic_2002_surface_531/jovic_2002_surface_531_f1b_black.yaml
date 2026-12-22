@@ -93,5 +93,10 @@ system:
           - Washed with pure water (Barnstead EASY pure UV), cleaned for 30 s in 10 vol.% H2SO4, washed again with pure water and transferred into the cell.
       description: Embedded in epoxy resin (EPON 828 + hardener TETA). Only the disc face was in contact with the solution.
   electrochemicalCell:
-    cellDescription: The counter electrode is placed parallel to the working electrode.
+    cellDescription: The reference electrode was placed in a separate compartment and connected to the working compartment by a Luggin capillary. The counter electrode sheet was placed parallel to the working electrode.
+    type: two-compartment electrochemical cell
+    parts:
+      - name: Luggin capillary
+        type: capillary
+        description: Connects the reference electrode compartment to the working compartment.
 echemdbSchemaVersion: 0.12.0

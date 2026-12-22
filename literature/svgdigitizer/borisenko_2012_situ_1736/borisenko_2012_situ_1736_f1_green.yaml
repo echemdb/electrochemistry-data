@@ -111,6 +111,22 @@ system:
           value: 2
           unit: ppm
         comment: Below 2 ppm.
+  electrochemicalCell:
+    parts:
+      - name: electrochemical cell
+        type: vessel
+        components:
+          - name: electrochemical cell
+            material: polytetrafluoroethylene
+            description: Called Teflon in the paper.
+      - name: O-ring
+        type: seal
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
+    cellDescription: The cell was clamped over the O-ring onto the substrate.
 source:
   citationKey: borisenko_2012_situ_1736
   url: https://doi.org/10.1002/cphc.201100873

@@ -53,4 +53,6 @@ system:
           - Annealed at about 1000 K for 16 h in a flow of ultra-pure (6N) hydrogen at normal pressure.
           - Exposed to the electrolyte at open circuit potential.
           - Scanned once from -0.25 to -1.30 V (SHE) to reduce the air-formed oxide.
+  electrochemicalCell:
+    type: classical electrochemical cell
 echemdbSchemaVersion: 0.12.0

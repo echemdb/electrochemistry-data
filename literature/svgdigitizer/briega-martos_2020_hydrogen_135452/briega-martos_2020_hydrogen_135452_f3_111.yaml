@@ -96,6 +96,14 @@ system:
           unit: volume percent
   electrochemicalCell:
     comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at platinum single crystal electrodes, in Electroanalytical Chemistry (Eds. Bard, Zoski), CRC Press (2012) 75 (ref. 25).
+    type: two-compartment electrochemical glass cell
+    cellDescription: Three-electrode cell.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 source:
   citationKey: briega-martos_2020_hydrogen_135452
   url: https://doi.org/10.1016/j.electacta.2019.135452

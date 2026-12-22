@@ -55,6 +55,8 @@ system:
           value: 100
           unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    type: conventional electrochemical cell
 source:
   citationKey: endo_1999_in-situ_19
   url: https://doi.org/10.1016/S0022-0728(99)00148-5

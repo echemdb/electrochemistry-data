@@ -89,6 +89,18 @@ system:
     references:
       - https://doi.org/10.1063/1.4922859
     comment: Cell described in Etzel, Bickel, Schuster, Rev. Sci. Instrum. 81 (2010) 034101 (SI ref. 1, https://doi.org/10.1063/1.3309785) and Frittmann, Halka, Jaramillo, Schuster, Rev. Sci. Instrum. 86 (2015) 064102 (SI ref. 2, https://doi.org/10.1063/1.4922859).
+    cellDescription: Home-built calorimeter. The thin film working electrode was placed directly on top of a 25 µm thick LiTaO3 pyroelectric sensor with an additional 50 µm sapphire sheet in between. The cell was placed on top of the working electrode and sealed with an O-ring against leakage.
+    parts:
+      - name: electrochemical cell
+        type: vessel
+        components:
+          - name: electrochemical cell
+            material: Kel-F
+      - name: O-Ring
+        type: seal
+        components:
+          - name: O-Ring
+            material: Viton
 source:
   citationKey: schonig_2023_entropic_5948
   url: https://doi.org/10.1039/D2CP04680F
