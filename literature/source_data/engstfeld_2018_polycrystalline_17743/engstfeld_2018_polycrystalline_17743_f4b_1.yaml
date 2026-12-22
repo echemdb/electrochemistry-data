@@ -79,8 +79,6 @@ system:
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
-    ph:
-      value: 13
     type: aqueous
   electrochemicalCell:
     type: hanging meniscus cell attached to UHV system

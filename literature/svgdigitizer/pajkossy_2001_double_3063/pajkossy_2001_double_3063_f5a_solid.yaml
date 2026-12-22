@@ -45,6 +45,8 @@ system:
           cas: 7732-18-5
           smiles: O
     type: aqueous
+    ph:
+      value: 7
 source:
   citationKey: pajkossy_2001_double_3063
   url: https://doi.org/10.1016/S0013-4686(01)00597-7

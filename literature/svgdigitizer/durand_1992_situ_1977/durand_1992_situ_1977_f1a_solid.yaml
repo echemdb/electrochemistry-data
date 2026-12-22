@@ -76,10 +76,6 @@ system:
           unit: volume percent
           value: 100
         type: gas
-    ph:
-      uncertainty:
-        value: 0.1
-      value: 0.29
     type: aqueous
   electrochemicalCell:
     references:

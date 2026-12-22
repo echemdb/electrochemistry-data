@@ -53,8 +53,6 @@ system:
           value: 100
           unit: volume percent
         type: gas
-    ph:
-      value: 1
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
