@@ -3,10 +3,6 @@
 system:
   type: electrochemical
   electrodes:
-    - name: RE
-      function: reference electrode
-      type: Ag/AgCl_3M
-      comment: Named "Ag/AgCl(3 M KCl)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal
@@ -39,6 +35,7 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
+    comment: The paper describes only an X-ray diffraction cell. It does not say whether the voltammograms were recorded in it.
 source:
   citationKey: wang_1996_ordered_6672
   url: https://doi.org/10.1021/jp952938y

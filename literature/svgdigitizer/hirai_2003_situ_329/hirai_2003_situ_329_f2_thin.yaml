@@ -54,6 +54,7 @@ system:
         type: wire
   electrochemicalCell:
     cellDescription: The working electrode forms the bottom of the EC-AFM cell. The electrolyte fills the space between the working electrode, the cantilever mount and the O-ring.
+    comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
 experimental:
   tags:
     - BCV

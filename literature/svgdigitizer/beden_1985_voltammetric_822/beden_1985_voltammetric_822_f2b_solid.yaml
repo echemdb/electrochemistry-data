@@ -79,6 +79,5 @@ system:
           - Rinsed thoroughly with ultrapure water.
           - Transferred rapidly to the electrochemical cell, protected by a water droplet.
           - Contacted under potential control close to 0 V vs. RHE to minimize oxide formation.
-          - Treatment repeated before each measurement.
       description: Oriented plane perpendicular to the cylinder axis.
 echemdbSchemaVersion: 0.12.0

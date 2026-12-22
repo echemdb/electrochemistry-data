@@ -52,6 +52,7 @@ system:
         purity:
           value: 99.999
           unit: pct
+        comment: Spark-cut to within 2° of the desired orientation from copper rods.
       shape:
         diameter:
           value: 6.4
@@ -59,9 +60,9 @@ system:
         type: disk
       preparationProcedure:
         steps:
-          - Electrode surfaces were ground with carborundum paper and polished with diamond paste.
+          - Ground with carborundum paper.
+          - Polished with diamond pastes (6-0.25 µm).
           - Cleaned carefully after each process.
-          - Electropolished at 0 °C in a solution of 2 parts methanol and 1 part HNO3 (65%), following Kötz and Lewerenz.
-          - Details see https://doi.org/10.1016/S0022-0728(79)80245-4 and https://doi.org/10.1016/S0022-0728(80)80075-1.
+          - Electropolished at 0 °C in a solution of 2 parts methanol and 1 part HNO3 (65%) by the method of Kötz and Lewerenz.
       description: Embedded in acrylic resin (Technovite 4071). Only the top face was in contact with the solution.
 echemdbSchemaVersion: 0.12.0

@@ -53,8 +53,11 @@ system:
         purity:
           value: 99.9
           unit: pct
+        comment: Prepared from a Fe single crystal rod. The orientation was verified within ±1° by Laue backscattering.
       preparationProcedure:
         steps:
-          - Created from a single crystalline rod.
-          - Orientation by Laue backscattering, mechanically polished and etched.
+          - Mechanically polished.
+          - Etched in 3% HF - 97% H2O2 solution for 10 min to remove the damaged layers.
+  electrochemicalCell:
+    comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
 echemdbSchemaVersion: 0.12.0
