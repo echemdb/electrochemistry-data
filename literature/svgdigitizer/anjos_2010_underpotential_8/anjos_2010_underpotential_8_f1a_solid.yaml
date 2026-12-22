@@ -30,6 +30,17 @@ system:
           supplier: Merck
           purity:
             grade: 95-98.0%
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          purity:
+            grade: ultra-high purity
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: WE
       function: working electrode

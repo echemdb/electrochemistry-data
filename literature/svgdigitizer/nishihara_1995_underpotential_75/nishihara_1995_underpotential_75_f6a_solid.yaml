@@ -33,12 +33,6 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
-      - name: Ar
-        type: gas
-        source:
-          purity:
-            value: 99.9995
-            unit: pct
   electrodes:
     - name: WE
       function: working electrode

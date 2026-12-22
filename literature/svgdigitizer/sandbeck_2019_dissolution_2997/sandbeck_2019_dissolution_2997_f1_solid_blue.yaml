@@ -44,6 +44,13 @@ system:
             grade: Suprapur
       - name: Ar
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          supplier: Air Liquide
+          purity:
+            grade: '5.0'
   electrodes:
     - name: RE
       function: reference electrode

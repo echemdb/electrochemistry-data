@@ -37,6 +37,17 @@ system:
         source:
           purity:
             grade: reagent grade
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        preparationProcedure:
+          steps:
+            - Dual stage gas purification system.
+        proportion:
+          value: 100
+          unit: volume percent
     comment: Purged with Ar for several hours before use. A two-stage gas purifier lowered the oxygen content of the Ar.
   electrodes:
     - name: WE

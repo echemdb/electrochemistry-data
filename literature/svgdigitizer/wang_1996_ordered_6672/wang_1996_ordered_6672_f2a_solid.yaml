@@ -44,6 +44,18 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Millipore Milli-Q system.
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            value: 99.999
+            unit: pct
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     references:

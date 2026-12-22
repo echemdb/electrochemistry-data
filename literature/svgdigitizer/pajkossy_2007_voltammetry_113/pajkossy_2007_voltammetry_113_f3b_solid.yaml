@@ -24,11 +24,6 @@ system:
         source:
           purity:
             grade: suprapur
-      - name: N2
-        type: gas
-        source:
-          purity:
-            grade: 5N
     ph:
       value: 10
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6

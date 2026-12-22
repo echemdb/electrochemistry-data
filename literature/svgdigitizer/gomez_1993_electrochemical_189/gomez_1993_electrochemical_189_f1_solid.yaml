@@ -46,6 +46,9 @@ system:
             grade: suprapur
       - name: Ar
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: RE
       function: reference electrode

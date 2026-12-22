@@ -34,6 +34,9 @@ system:
           supplier: Air Liquide
           purity:
             grade: "5.0"
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: WE
       function: working electrode
