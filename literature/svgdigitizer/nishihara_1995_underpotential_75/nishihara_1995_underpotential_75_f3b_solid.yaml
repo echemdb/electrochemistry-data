@@ -63,7 +63,7 @@ system:
           - Annealing in a hydrogen/air flame.
           - Quenched in hydrogen-bubbled water under an argon atmosphere.
         references:
-          - https://doi.org/10.1016/s0022-0728(79)80022-4
+          - https://doi.org/10.1016/0022-0728(92)80430-c
       source:
         manufacturer: homemade
       description: Stepped surface 6.5(111)x(100) (nominal). Deviated slightly, with kinks within 2 deg. Surface between (755) and (433) per Laue back-scattering.

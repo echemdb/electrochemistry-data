@@ -29,6 +29,7 @@ system:
       crystallographicOrientation: '100'
       source:
         manufacturer: MaTecK
+        comment: The curators know that MaTecK made this crystal, which the publication does not state.
       shape:
         type: cylinder
       preparationProcedure:

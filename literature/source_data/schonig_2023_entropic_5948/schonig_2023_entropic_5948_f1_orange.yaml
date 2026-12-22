@@ -22,6 +22,7 @@ system:
       function: reference electrode
       source:
         manufacturer: homemade
+        comment: The curators know that the pseudo-reference electrode was homemade, which the publication does not state.
       type: pseudo-reference
       description: Potentials were converted to the SCE scale by shifting the first sharp CV peak of each anion to the potential that Lipkowski et al. reported for this peak on Au(111) single crystals against an SCE.
       material: Pt
@@ -42,10 +43,12 @@ system:
         steps:
           - Flame annealing with butane flame
       shape:
+        type: film on sapphire
         height:
           value: 200
           unit: nm
           comment: Film thickness.
+        comment: Au film evaporated onto a 50 µm thick c-cut sapphire sheet supplied by Kyburz.
   electrolyte:
     components:
       - name: H2O

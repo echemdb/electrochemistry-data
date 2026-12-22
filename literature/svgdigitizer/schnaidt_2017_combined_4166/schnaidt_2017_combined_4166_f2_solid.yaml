@@ -27,6 +27,7 @@ system:
       function: reference electrode
       source:
         manufacturer: homemade
+        comment: The curators know that the RHE was homemade, which the publication does not state.
       type: RHE
       comment: Named "reversible hydrogen electrode (RHE)" in the paper.
     - name: WE
@@ -47,6 +48,7 @@ system:
           unit: mm
           value: 10
         type: hat shaped
+        comment: The curators know the height of the crystal, which the publication does not state.
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.

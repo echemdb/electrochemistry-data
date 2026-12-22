@@ -35,6 +35,7 @@ system:
       material: Pt
       shape:
         type: disk
+        comment: The paper describes a round electrode.
       source:
         supplier: Goldschmiede Meusser
     - name: RE

@@ -83,6 +83,7 @@ system:
         diameter:
           value: 4
           unit: mm
+        comment: The curators know that the crystal is a cylinder, which the publication does not state.
       comment: One of two Au(111) electrodes of different quality used in the study (oriented to better than 1° and < 0.1°).
   electrochemicalCell:
     type: beaker cell

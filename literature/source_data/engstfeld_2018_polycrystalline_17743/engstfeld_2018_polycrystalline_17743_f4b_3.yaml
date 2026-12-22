@@ -18,6 +18,7 @@ system:
       material: Au
       shape:
         type: mesh
+      comment: The curators know that a Au counter electrode was used in the flow cell, which the publication does not state.
     - name: RE
       function: reference electrode
       source:
@@ -43,7 +44,8 @@ system:
         height:
           unit: mm
           value: 2
-        type: head shaped
+        type: hat shaped
+        comment: The curators know that the crystal is hat shaped, which the publication does not state.
       source:
         manufacturer: Mateck
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
