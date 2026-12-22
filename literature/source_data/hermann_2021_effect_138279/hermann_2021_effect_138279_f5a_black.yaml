@@ -87,6 +87,7 @@ system:
       comment: One of two Au(111) electrodes of different quality used in the study (oriented to better than 1° and < 0.1°).
   electrochemicalCell:
     type: beaker cell
+    cellDescription: The working electrode was immersed in the hanging meniscus configuration.
 source:
   citationKey: hermann_2021_effect_138279
   url: https://doi.org/10.1016/j.electacta.2021.138279

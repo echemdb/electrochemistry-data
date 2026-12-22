@@ -52,6 +52,8 @@ system:
       material: Au
       shape:
         type: wire
+  electrochemicalCell:
+    cellDescription: The working electrode forms the bottom of the EC-AFM cell. The electrolyte fills the space between the working electrode, the cantilever mount and the O-ring.
 experimental:
   tags:
     - BCV

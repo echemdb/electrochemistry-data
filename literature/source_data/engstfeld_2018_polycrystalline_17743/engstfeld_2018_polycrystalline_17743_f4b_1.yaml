@@ -81,6 +81,7 @@ system:
     type: aqueous
   electrochemicalCell:
     type: hanging meniscus cell attached to UHV system
+    cellDescription: The counter electrode is mounted in the first inlet of the hanging meniscus cell.
   atmosphere:
     type: inert chamber
     components:

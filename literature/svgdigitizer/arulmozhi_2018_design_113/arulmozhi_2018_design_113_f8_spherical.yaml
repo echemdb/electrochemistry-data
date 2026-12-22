@@ -63,6 +63,8 @@ system:
       function: counter electrode
       material: Pt
       description: Pt mesh spot-welded to a Pt wire sealed in a glass tube.
+  electrochemicalCell:
+    cellDescription: The reference electrode assembly is fitted with a Luggin capillary.
 experimental:
   tags:
     - BCV

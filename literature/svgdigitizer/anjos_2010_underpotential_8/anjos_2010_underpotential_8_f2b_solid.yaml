@@ -59,6 +59,8 @@ system:
     components:
       - name: Ar
         type: gas
+  electrochemicalCell:
+    cellDescription: The cell is the EC chamber of a combined XPS-electrochemistry instrument under argon.
 experimental:
   tags:
     - BCV

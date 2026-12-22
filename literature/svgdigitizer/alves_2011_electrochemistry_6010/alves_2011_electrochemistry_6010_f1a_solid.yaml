@@ -57,6 +57,7 @@ system:
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
+    cellDescription: The working electrode is pressed onto an O-ring gasket (Kalrez, 6 mm diameter) on top of a miniaturized KEL-F flow cell inside a UHV-electrochemistry transfer system. Electrical contact to the working electrode is made with a wobble stick.
   atmosphere:
     components:
       - name: N2

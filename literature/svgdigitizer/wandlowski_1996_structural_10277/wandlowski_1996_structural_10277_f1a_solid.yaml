@@ -37,6 +37,7 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
+    cellDescription: The electrochemical measurements were performed in Ulm in the hanging meniscus configuration.
 source:
   citationKey: wandlowski_1996_structural_10277
   url: https://doi.org/10.1021/jp9600064
