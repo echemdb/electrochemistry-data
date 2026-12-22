@@ -16,7 +16,7 @@ experimental:
     - name: Autolab PGSTAT12
       type: potentiostat
       model: PGSTAT12
-      comment: The uncompensated solution resistance was measured using the positive feedback mode of the potentiostat.
+      comment: The uncompensated solution resistance was measured using the positive feedback mode of the potentiostat. All voltammetries have been corrected by the resistance.
 system:
   type: electrochemical
   electrolyte:
