@@ -77,10 +77,7 @@ system:
         diameter:
           value: 4
           unit: mm
-      preparationProcedure:
-        steps:
-          - oval shape with 4 and 3.95 mm diameter
-      description: One of two Au(111) electrodes of different quality used in the study (oriented to better than 1° and < 0.1°).
+      comment: One of two Au(111) electrodes of different quality used in the study (oriented to better than 1° and < 0.1°).
   electrochemicalCell:
     type: beaker cell
 source:

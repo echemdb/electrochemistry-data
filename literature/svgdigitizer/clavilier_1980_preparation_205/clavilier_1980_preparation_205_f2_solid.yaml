@@ -43,7 +43,7 @@ system:
       crystallographicOrientation: '110'
       source:
         manufacturer: homemade
-        comment: The bead was made from 5 N Pt wire of 1 mm diameter supplied by Johnson Matthey. Plane surface cut from a single crystal bead grown by melting the end of a 1 mm Pt wire (etched in aqua regia) in a hydrogen-oxygen flame. A second wire fused opposite the cut plane holds the electrode.
+        comment: The bead was grown by melting the end of a 1 mm Pt wire (5 N, Johnson Matthey, etched in aqua regia) in a hydrogen-oxygen flame, and the plane surface was cut from it.
       preparationProcedure:
         steps:
           - Annealing and protecting the electrode surface with a droplet of ultra-pure water.
@@ -53,5 +53,5 @@ system:
           unit: mm
           comment: Approximate diameter of the single-crystal bead.
 
-      description: Orientation better than 1 degree (X-ray, Bragg method). No holder or resin delimits the contact area.
+      description: A second wire fused opposite the cut plane holds the electrode. Orientation better than 1 degree (X-ray, Bragg method). No holder or resin delimits the contact area.
 echemdbSchemaVersion: 0.12.0
