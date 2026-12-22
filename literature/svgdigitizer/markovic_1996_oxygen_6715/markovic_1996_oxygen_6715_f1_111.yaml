@@ -48,5 +48,10 @@ experimental:
     temperature:
       value: 25
       unit: deg_C
+    massTransport:
+      rotation:
+        rate:
+          value: 1600
+          unit: 1 / min
   comment: Experimental details described in Pine Instrument Co. (ref. 13).
 echemdbSchemaVersion: 0.12.0

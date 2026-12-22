@@ -54,7 +54,7 @@ system:
   electrolyte:
     components:
       - name: EMIm-TFSI
-        comment: Named [EMIm]TFSA in the paper.
+        comment: Named [EMIm]TFSA in the paper. Li-free synthesis.
         chemicalIdentifiers:
           cas: 174899-82-2
           inchi: InChI=1S/C6H11N2.C2F6NO4S2/c1-3-8-5-4-7(2)6-8;3-1(4,5)14(10,11)9-15(12,13)2(6,7)8/h4-6H,3H2,1-2H3;/q+1;-1
@@ -66,11 +66,34 @@ system:
           supplier: MERCK/emd
           purity:
             grade: ultrapure
+            value: 10
+            unit: ppm
+            comment: Chloride below 10 ppm.
         preparationProcedure:
           steps:
             - Vacuum dried at 120 °C.
         type: solvent
     type: ionic liquid
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+      - name: H2O
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
+      - name: O2
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
 source:
   citationKey: atkin_2009_afm_13266
   url: https://doi.org/10.1021/jp9026755

@@ -74,6 +74,26 @@ system:
           supplier: Merck
         type: solvent
     type: ionic liquid
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+      - name: H2O
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
+      - name: O2
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
 source:
   citationKey: borisenko_2012_situ_1736
   url: https://doi.org/10.1002/cphc.201100873
