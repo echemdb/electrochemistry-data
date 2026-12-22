@@ -80,8 +80,6 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
-    ph:
-      value: 13
     type: aqueous
   electrochemicalCell:
     type: flow cell attached to UHV system

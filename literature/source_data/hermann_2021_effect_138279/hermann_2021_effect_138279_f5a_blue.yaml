@@ -46,8 +46,7 @@ system:
           value: 0.1
           unit: mol / l
     ph:
-      comment: "Estimated with CurTiPot (v4.4.0) using a temperature of 25 °C."
-      value: 1.037
+      value: 1
   electrodes:
     - name: RE
       function: reference electrode
