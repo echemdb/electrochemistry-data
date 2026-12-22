@@ -60,7 +60,6 @@ system:
       crystallographicOrientation: '15,11,11'
       preparationProcedure:
         steps:
-          - Made according to Clavilier's method.
           - Oriented by Back-Laue X-ray diffraction and cut by spark erosion.
           - Polished and annealed.
           - Quenched in water bubbled with argon.
@@ -68,5 +67,6 @@ system:
           - https://doi.org/10.1016/0022-0728(92)80430-c
       source:
         manufacturer: homemade
+        comment: Made according to Clavilier's method.
       description: Stepped surface 6.5(111)x(100) (nominal). Deviated slightly, with kinks within 2 deg. Surface between (755) and (433) per Laue back-scattering.
 echemdbSchemaVersion: 0.12.0

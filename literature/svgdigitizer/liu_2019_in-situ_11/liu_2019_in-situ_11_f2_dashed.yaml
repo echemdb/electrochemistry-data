@@ -20,10 +20,10 @@ system:
         type: polished bead
       source:
         manufacturer: homemade
+        comment: Made by a modified Clavilier method.
       preparationProcedure:
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. Interfacial Electrochem. 107 (1980) 205 (ref. 51, https://doi.org/10.1016/s0022-0728(79)80022-4), Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. Interfacial Electrochem. 205 (1986) 267 (ref. 52, https://doi.org/10.1016/0022-0728(86)90237-8) and Rodes, Herrero, Feliu, Aldaz, J. Chem. Soc., Faraday Trans. 92 (1996) 3769 (ref. 53, https://doi.org/10.1039/ft9969203769).
         steps:
-          - Made by a modified Clavilier method.
           - Before each experiment the electrode was electropolished, annealed in an H2 flame and cooled in N2.
   electrolyte:
     components:

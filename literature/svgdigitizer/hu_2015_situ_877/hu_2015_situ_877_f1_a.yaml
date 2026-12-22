@@ -40,13 +40,13 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Bead oriented and polished to expose the (111) surface.
           - Electrochemically polished and flame annealed prior to each experiment.
           - Quickly transferred into the glove box.
       shape:
         type: disk
       source:
         manufacturer: homemade
+        comment: Bead oriented and polished to expose the (111) surface.
   electrolyte:
     components:
       - name: EMIm-TFSI

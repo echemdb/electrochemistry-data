@@ -33,16 +33,12 @@ system:
       material: Pt
       crystallographicOrientation: '111'
       preparationProcedure:
+        steps:
+          - Thermally treated as described in Clavilier, Faure, Guinet and Durand, J. Electroanal. Chem. 107 (1980) 205.
+          - Brought into contact with the solution by the dipping technique at a controlled potential between the hydrogen and oxygen adsorption regions.
         references:
           - https://doi.org/10.1016/S0022-0728(79)80022-4
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 5, https://doi.org/10.1016/s0022-0728(79)80022-4) and Faure, Memoire, Grenoble (1979) (ref. 6).
-
-        steps:
-          - Thermally treated as described in Clavilier, Faure, Guinet and Durand, J.
-          - Electroanal.
-          - Chem.
-          - 107 (1980) 205.
-          - Brought into contact with the solution by the dipping technique at a controlled potential between the hydrogen and oxygen adsorption regions.
       source:
         supplier: R. Faure, Laboratoire d'Energétique Electrochimique, Grenoble
 echemdbSchemaVersion: 0.12.0

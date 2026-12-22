@@ -14,6 +14,7 @@ system:
       material: Au
       source:
         manufacturer: homemade
+        comment: Grown, cut and polished in the authors' laboratory.
       shape:
         type: cylinder
         diameter:
@@ -21,7 +22,6 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - Grown, cut and polished in the authors' laboratory.
           - Flame annealed and quenched with Millipore water before each experiment.
   electrolyte:
     components:
