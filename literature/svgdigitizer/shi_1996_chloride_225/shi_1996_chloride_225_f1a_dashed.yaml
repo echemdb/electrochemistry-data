@@ -35,6 +35,10 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          totalIonConductivity:
+            value: 18
+            unit: MOhm cm
     type: aqueous
 source:
   citationKey: shi_1996_chloride_225

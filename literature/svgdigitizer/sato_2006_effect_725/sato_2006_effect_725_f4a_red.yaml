@@ -7,14 +7,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q SP-TOC system.
-        purity:
-          grade: ultrapure
-          totalIonConductivity:
-            value: 18.2
-            unit: MOhm cm
       - name: H2SO4
         type: acid
         source:

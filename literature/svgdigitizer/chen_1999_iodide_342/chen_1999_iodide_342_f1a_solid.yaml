@@ -40,15 +40,11 @@ system:
             - Purified as described in the reference.
           references:
             - https://doi.org/10.1149/1.2108505
-      - concentration:
-          unit: mmol / l
-          value: 1
-        name: KOH
+      - name: KOH
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
-        comment: Estimated the concentration necessary to adjust pH.
         source:
           supplier: Merck
           purity:

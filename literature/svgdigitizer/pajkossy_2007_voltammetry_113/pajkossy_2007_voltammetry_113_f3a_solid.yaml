@@ -16,11 +16,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q system.
-        purity:
-          grade: ultrapure
       - name: KClO4
         type: salt
         concentration:
