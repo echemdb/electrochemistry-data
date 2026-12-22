@@ -53,6 +53,10 @@ system:
           unit: volume percent
           value: 100
         type: solvent
+        source:
+          supplier: IoLiTec
+          purity:
+            grade: high purity
       - concentration:
           unit: ppm
           value: 60

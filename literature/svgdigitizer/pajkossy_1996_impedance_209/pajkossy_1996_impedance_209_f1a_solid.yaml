@@ -36,6 +36,10 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          supplier: Fluka
+          purity:
+            grade: puriss
       - name: H2O
         type: solvent
         chemicalIdentifiers:

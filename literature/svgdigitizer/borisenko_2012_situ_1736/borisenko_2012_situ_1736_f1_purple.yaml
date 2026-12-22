@@ -89,6 +89,8 @@ system:
           value: 100
         source:
           supplier: Merck
+          purity:
+            grade: highest available quality
         type: solvent
     type: ionic liquid
   atmosphere:

@@ -67,7 +67,7 @@ system:
         source:
           supplier: Merck KGaA
           purity:
-            grade: ultra-pure grade
+            grade: ultrapure
         type: solvent
       - concentration:
           unit: mol / l
@@ -76,7 +76,9 @@ system:
         source:
           supplier: Fluka
           purity:
-            grade: '> 95%'
+            value: 95
+            unit: pct
+            comment: Purity stated as >95 %.
         type: acid
     type: ionic liquid
     preparationProcedure:

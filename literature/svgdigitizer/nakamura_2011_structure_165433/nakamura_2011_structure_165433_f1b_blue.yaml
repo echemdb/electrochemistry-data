@@ -21,6 +21,8 @@ system:
           value: 0.01
         name: CsBr
         type: salt
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
     type: aqueous

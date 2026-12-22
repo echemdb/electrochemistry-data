@@ -82,6 +82,7 @@ system:
         source:
           purity:
             grade: BDH Aristar
+          supplier: BDH
       - name: CuSO4*5H2O
         type: salt
         chemicalIdentifiers:

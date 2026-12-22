@@ -42,6 +42,9 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          purity:
+            grade: analytical grade
       - name: H2O
         type: solvent
         chemicalIdentifiers:

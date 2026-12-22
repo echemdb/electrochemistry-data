@@ -21,6 +21,8 @@ system:
           value: 0.1
         name: LiBr
         type: salt
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
       - concentration:
@@ -28,6 +30,8 @@ system:
           value: 0.05
         name: LiOH
         type: base
+        source:
+          supplier: Aldrich
     ph:
       value: 12.5
     type: aqueous

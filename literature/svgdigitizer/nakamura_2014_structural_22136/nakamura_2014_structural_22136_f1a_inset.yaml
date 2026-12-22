@@ -31,6 +31,8 @@ system:
           value: 0.1
         name: CsBr
         type: salt
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
       - concentration:
@@ -38,6 +40,8 @@ system:
           value: 0.05
         name: CsOH
         type: base
+        source:
+          supplier: Aldrich
     ph:
       value: 12.5
     type: aqueous

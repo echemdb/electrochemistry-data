@@ -29,6 +29,10 @@ system:
         chemicalIdentifiers:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
+        source:
+          supplier: Wako
+          purity:
+            grade: high purity
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -46,6 +50,10 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          supplier: Wako
+          purity:
+            grade: high purity
       - name: Ar
         type: gas
         chemicalIdentifiers:

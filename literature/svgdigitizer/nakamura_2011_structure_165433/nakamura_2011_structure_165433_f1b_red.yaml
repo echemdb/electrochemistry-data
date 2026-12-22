@@ -21,6 +21,8 @@ system:
           value: 0.01
         name: CsBr
         type: salt
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
       - concentration:
@@ -28,6 +30,8 @@ system:
           value: 0.04
         name: CsF
         type: salt
+        source:
+          supplier: Aldrich
     type: aqueous
 source:
   citationKey: nakamura_2011_structure_165433

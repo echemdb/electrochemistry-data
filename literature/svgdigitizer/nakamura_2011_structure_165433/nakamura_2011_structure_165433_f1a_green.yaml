@@ -24,6 +24,8 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -37,6 +39,8 @@ system:
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
+        source:
+          supplier: Aldrich
     ph:
       value: 12.5
     type: aqueous

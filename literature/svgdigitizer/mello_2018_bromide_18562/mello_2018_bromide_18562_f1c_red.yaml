@@ -36,6 +36,10 @@ system:
         chemicalIdentifiers:
           cas: 7558-79-4
           smiles: '[Na+].[Na+].[O-]P(=O)(O)[O-]'
+        source:
+          supplier: Fluka
+          purity:
+            grade: TraceSELECT
       - name: H2O
         type: solvent
         preparationProcedure:
@@ -51,6 +55,10 @@ system:
         chemicalIdentifiers:
           cas: 7558-80-7
           smiles: '[Na+].[O-]P(=O)(O)O'
+        source:
+          supplier: Fluka
+          purity:
+            grade: TraceSELECT
       - concentration:
           unit: mol / l
           value: 0.01
@@ -59,6 +67,12 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
     ph:
       value: 3.2
     type: aqueous

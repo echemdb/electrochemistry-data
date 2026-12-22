@@ -65,6 +65,10 @@ system:
         preparationProcedure:
           steps:
             - Vacuum-drying at 2E-4 mbar at 80°C for 24 h.
+        source:
+          supplier: Merck
+          purity:
+            grade: high purity
     type: ionic liquid
   electrochemicalCell:
     references:

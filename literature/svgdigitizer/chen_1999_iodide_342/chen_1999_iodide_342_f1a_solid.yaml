@@ -31,10 +31,6 @@ system:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       # purification: Purified by calcination, recrystallization, and drying.
-        source:
-          supplier: Fisher
-          purity:
-            grade: ACS Certified
         preparationProcedure:
           steps:
             - Purified as described in the reference.
@@ -71,6 +67,7 @@ system:
           purity:
             value: 99.99
             unit: pct
+            comment: Purity stated as >99.99 %.
         type: salt
         chemicalIdentifiers:
           cas: 7681-11-0

@@ -46,6 +46,10 @@ system:
           unit: volume percent
           value: 100
         type: solvent
+        source:
+          supplier: IoLiTec
+          purity:
+            grade: highest available quality
     type: ionic liquid
   atmosphere:
     type: glovebox

@@ -36,7 +36,7 @@ system:
           unit: mmol / l
         source:
           purity:
-            grade: reagent grade
+            grade: reagent grade (or better)
       - name: Ar
         type: gas
         chemicalIdentifiers:

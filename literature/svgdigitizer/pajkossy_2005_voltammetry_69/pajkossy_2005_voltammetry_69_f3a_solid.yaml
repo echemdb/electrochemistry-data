@@ -21,10 +21,6 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-        source:
-          supplier: Fluka
-          purity:
-            grade: puriss
       - name: N2
         type: gas
         source:

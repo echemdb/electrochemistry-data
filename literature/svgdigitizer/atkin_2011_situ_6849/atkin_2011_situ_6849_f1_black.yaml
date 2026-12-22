@@ -83,6 +83,8 @@ system:
           value: 100
         source:
           supplier: MERCK
+          purity:
+            grade: highest available quality
         preparationProcedure:
           steps:
             - Vacuum dried at 100°C and 1e-3 mbar.
