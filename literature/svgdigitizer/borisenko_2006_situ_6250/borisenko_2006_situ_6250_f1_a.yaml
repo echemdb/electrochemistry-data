@@ -67,6 +67,25 @@ system:
         comment: 'Named [BMP]Tf2N in the paper. Li-free synthesis. Stored in a closed bottle in an argon-filled glovebox with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres).'
         type: solvent
     type: ionic liquid
+  electrochemicalCell:
+    parts:
+      - name: electrochemical cell
+        type: vessel
+        components:
+          - name: electrochemical cell
+            material: Teflon
+      - name: O-ring
+        type: seal
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
+    cellDescription: The cell was clamped over an O-ring onto the substrate, yielding a geometric working electrode area of 0.3 cm2.
+    preparationProcedure:
+      steps:
+        - All parts in contact with the electrolyte were cleaned in a 50:50 vol% mixture of H2SO4 and H2O2.
+        - The parts were then refluxed in pyrogen-free water prior to use.
 source:
   citationKey: borisenko_2006_situ_6250
   url: https://doi.org/10.1021/jp057337d

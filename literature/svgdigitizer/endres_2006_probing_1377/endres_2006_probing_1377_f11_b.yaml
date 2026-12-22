@@ -71,6 +71,19 @@ system:
         comment: Below 1 ppm.
   electrochemicalCell:
     cellDescription: A PTFE cylinder is pressed onto the working electrode film over a PTFE-covered Viton O-ring to form the cell.
+    parts:
+      - name: cylinder
+        type: vessel
+        components:
+          - name: cylinder
+            material: PTFE
+      - name: O-ring
+        type: seal
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: PTFE
 source:
   citationKey: endres_2006_probing_1377
   url: https://doi.org/10.1524/zpch.2006.220.10.1377

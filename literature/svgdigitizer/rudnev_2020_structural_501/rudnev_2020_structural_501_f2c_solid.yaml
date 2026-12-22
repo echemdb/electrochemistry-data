@@ -82,7 +82,19 @@ system:
             grade: N50
     type: ionic liquid
   electrochemicalCell:
-    cellDescription: The cell was filled in a glove box, closed and then measured in ambient atmosphere.
+    cellDescription: The cell is a custom design. It typically held 2.0 mL of ionic liquid. Measured in the hanging meniscus configuration. A decane trap at the gas outlet keeps moisture from the surroundings out. The cell was filled in a glove box, closed and then measured in ambient atmosphere.
+    type: single-compartment glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    preparationProcedure:
+      steps:
+        - The glassware and the Teflon parts were cleaned in hot 25% HNO3.
+        - The parts were heated and rinsed with Milli-Q water (R > 18.2 MΩ, TOC < 3 ppb) in three cycles.
+        - The parts were dried at 105 °C in an oven.
 source:
   citationKey: rudnev_2020_structural_501
   url: https://doi.org/10.1002/celc.201902010

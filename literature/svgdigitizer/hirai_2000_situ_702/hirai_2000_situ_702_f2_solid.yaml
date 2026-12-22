@@ -57,4 +57,15 @@ system:
         steps:
           - Created from a single crystalline rod.
           - Orientation by Laue backscattering, mechanically polished and etched.
+  electrochemicalCell:
+    type: EC-AFM cell
+    parts:
+      - name: cantilever mount
+        type: holder
+      - name: O-ring
+        type: seal
+      - name: spring clip
+        type: clamp
+        description: Holds the cantilever in the fluid space.
+    cellDescription: The space surrounded by the working electrode, the cantilever mount and the O-ring was filled with the electrolyte. The cell has a fluid inlet and a fluid outlet.
 echemdbSchemaVersion: 0.12.0

@@ -69,6 +69,23 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1016/j.electacta.2009.08.031
+    cellDescription: Home-made cell with a total volume of 0.2 cm3. The gold crystal is clamped over a Viton o-ring onto the substrate, yielding a geometric surface area of 0.58 cm2. The cell was assembled inside a glove box and flushed with nitrogen for 1 h before each measurement.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: Kel-F
+            source:
+              manufacturer: homemade
+      - name: o-ring
+        type: seal
+        components:
+          - name: o-ring
+            material: Viton
+    preparationProcedure:
+      steps:
+        - Cell and electrodes were thoroughly cleaned with acetone after the measurement.
 source:
   citationKey: gnahm_2011_purification_250
   url: https://doi.org/10.1016/j.jelechem.2010.11.019

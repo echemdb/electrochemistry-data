@@ -78,8 +78,6 @@ system:
         type: gas
     type: aqueous
   electrochemicalCell:
-    references:
-      - https://doi.org/10.1016/0022-0728(90)87221-5
     cellDescription: Fig. 1a was recorded in a standard cell with the working electrode in dipping geometry.
 source:
   citationKey: durand_1992_situ_1977

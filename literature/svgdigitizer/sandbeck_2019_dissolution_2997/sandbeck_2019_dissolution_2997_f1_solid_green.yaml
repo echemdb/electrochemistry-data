@@ -82,5 +82,13 @@ system:
           - Surface protected by a drop of Ar/H2 saturated ultrapure water for transfer.
       description: Orientation accuracy <0.1 degrees and roughness <0.1 µm. A Pt wire (Goodfellow Cambridge Ltd., 99.99%) soldered to the back of the crystal made the electrical contact.
   electrochemicalCell:
-    cellDescription: The counter electrode is placed in the main compartment with the working electrode.
+    cellDescription: Custom made. The RHE (Pt wire purged with H2) was placed in a separate compartment. The Pt wire counter electrode was placed in the main compartment with the working electrode.
+    type: glass bulk cell
+    parts:
+      - name: cell body
+        type: vessel
+        description: Custom made.
+        components:
+          - name: cell body
+            material: glass
 echemdbSchemaVersion: 0.12.0

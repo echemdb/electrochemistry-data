@@ -41,4 +41,6 @@ system:
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 5, https://doi.org/10.1016/s0022-0728(79)80022-4) and Faure, Memoire, Grenoble (1979) (ref. 6).
       source:
         supplier: R. Faure, Laboratoire d'Energétique Electrochimique, Grenoble
+  electrochemicalCell:
+    cellDescription: The Pt surface was brought in contact with the surface of the solution using the dipping technique.
 echemdbSchemaVersion: 0.12.0

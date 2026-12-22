@@ -95,6 +95,22 @@ system:
           value: 2
           unit: ppm
         comment: Below 2 ppm.
+  electrochemicalCell:
+    parts:
+      - name: electrochemical cell
+        type: vessel
+        components:
+          - name: electrochemical cell
+            material: Teflon
+      - name: O-ring
+        type: seal
+        description: Seals the cell against the substrate.
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
+    cellDescription: The cell is pressed onto the gold substrate with the O-ring in between, so the O-ring sets the exposed area of the working electrode.
 source:
   citationKey: atkin_2009_afm_13266
   url: https://doi.org/10.1021/jp9026755

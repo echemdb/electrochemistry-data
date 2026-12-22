@@ -74,6 +74,16 @@ system:
         proportion:
           value: 100
           unit: volume percent
+  electrochemicalCell:
+    type: three-electrode cell
+    parts:
+      - name: porous glass frit
+        type: frit
+        description: Separates the reference electrode from the bulk electrolyte.
+        components:
+          - name: porous glass frit
+            material: porous glass
+    cellDescription: The reference electrode was separated from the bulk electrolyte by a porous glass frit.
 source:
   citationKey: howlett_2006_electrochemistry_1483
   url: https://doi.org/10.1524/zpch.2006.220.10.1483

@@ -59,6 +59,17 @@ system:
         type: gas
   electrochemicalCell:
     cellDescription: The cell is the EC chamber of a combined XPS-electrochemistry instrument under argon.
+    type: three-electrode electrochemical cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    preparationProcedure:
+      steps:
+        - Cleaned in a NOCHROMIX bath overnight.
+        - Rinsed thoroughly with ultrapure water.
 experimental:
   tags:
     - BCV

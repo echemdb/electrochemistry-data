@@ -35,6 +35,7 @@ system:
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Zei, Qiao, Lehmpfuhl, Kolb, Ber. Bunsenges. Phys. Chem. 91 (1987) 349 (ref. 6, https://doi.org/10.1002/bbpc.19870910423) and Zei, Lehmpfuhl, Kolb, Surf. Sci. 221 (1989) 156 (ref. 7).
+    cellDescription: The crystal met the electrolyte inside an electrochemical chamber. This chamber can be evacuated and exchanges samples with the UHV chamber.
 source:
   citationKey: zei_1991_structure_295
   url: https://doi.org/10.1016/0022-0728(91)85074-Y

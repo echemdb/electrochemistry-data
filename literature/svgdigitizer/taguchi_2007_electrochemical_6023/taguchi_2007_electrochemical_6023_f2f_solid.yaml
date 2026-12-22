@@ -92,4 +92,11 @@ system:
       description: Prepared from a small Pt bead (2-3 mm diameter) obtained by melting 0.5 mm Pt wire. Orientation selected using the facets within +-3 min of arc. Bead fixed, cut and polished. Stepped surface Pt(S)[5(111)x(111)].
       shape:
         type: bead
+  electrochemicalCell:
+    type: dual-compartment electrochemical cell
+    cellDescription: Two dual-compartment cells were used, one for the measurements in 0.1 M HClO4 + 10 mM KNO3 and another for the measurements in 0.1 M HClO4. Measurements were carried out in the meniscus-hanging configuration.
+    preparationProcedure:
+      steps:
+        - All glassware was boiled in sulfuric acid.
+        - All glassware was repeatedly rinsed with ultra-pure water to remove organic contaminants before use.
 echemdbSchemaVersion: 0.12.0

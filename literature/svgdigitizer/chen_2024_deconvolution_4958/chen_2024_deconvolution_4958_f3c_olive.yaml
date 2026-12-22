@@ -68,6 +68,20 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+  electrochemicalCell:
+    type: glass cell
+    cellDescription: Standard electrochemical cell with a three-electrode assembly. The single-crystal electrode was used in the hanging meniscus configuration.
+    preparationProcedure:
+      steps:
+        - All glassware was cleaned in an acidic solution of potassium permanganate overnight.
+        - It was then rinsed with an acidic solution of hydrogen peroxide.
+        - It was rinsed repeatedly and boiled with ultrapure water.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 source:
   citationKey: chen_2024_deconvolution_4958
   url: https://doi.org/10.1021/acs.jpclett.4c01056

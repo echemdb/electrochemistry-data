@@ -48,6 +48,11 @@ system:
           cas: 7732-18-5
           smiles: O
     type: aqueous
+  electrochemicalCell:
+    parts:
+      - name: bridge
+        type: salt bridge
+        description: Links the SCE to the cell and holds the electrolyte under study, which keeps Cl- of the SCE out of the cell. Its capillary tip touches the working electrode to lower the iR drop.
 source:
   citationKey: abd_1998_electrochemical_1103
   url: https://doi.org/10.1007/PL00010123
