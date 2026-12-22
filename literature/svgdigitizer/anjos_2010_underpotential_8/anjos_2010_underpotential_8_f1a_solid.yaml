@@ -45,6 +45,11 @@ system:
           - details see https://doi.org/10.1016/S0022-0728(79)80022-4
         references:
           - https://doi.org/10.1016/S0022-0728(79)80022-4
+  atmosphere:
+    type: inert chamber
+    components:
+      - name: Ar
+        type: gas
 experimental:
   tags:
     - BCV

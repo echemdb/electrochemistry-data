@@ -69,7 +69,18 @@ system:
           steps:
             - Vacuum-dried at 60 to 80°C.
         type: solvent
+      - name: Ar
+        type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          supplier: Carbagas
+          purity:
+            grade: N50
     type: ionic liquid
+  electrochemicalCell:
+    cellDescription: The cell was filled in a glove box, closed and then measured in ambient atmosphere.
 source:
   citationKey: rudnev_2020_structural_501
   url: https://doi.org/10.1002/celc.201902010

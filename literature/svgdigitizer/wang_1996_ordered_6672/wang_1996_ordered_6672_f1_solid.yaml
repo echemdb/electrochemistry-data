@@ -63,5 +63,5 @@ experimental:
     temperature:
       value: 298.15
       unit: K
-      comment: Room temperature, no value given in the paper.
+      comment: Room temperature, no value given in the paper. Stated for the X-ray measurements in the same cell.
 echemdbSchemaVersion: 0.12.0

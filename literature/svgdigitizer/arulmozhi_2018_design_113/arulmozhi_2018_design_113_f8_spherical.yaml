@@ -78,4 +78,6 @@ experimental:
       comment: Computer-controlled potentiostat/galvanostat.
     - name: water bath
       type: thermostat
+    - name: chiller
+      type: thermostat
 echemdbSchemaVersion: 0.12.0

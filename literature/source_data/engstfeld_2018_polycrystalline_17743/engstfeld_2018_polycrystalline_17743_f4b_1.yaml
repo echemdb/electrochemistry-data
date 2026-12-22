@@ -80,6 +80,12 @@ system:
     type: aqueous
   electrochemicalCell:
     type: hanging meniscus cell attached to UHV system
+  atmosphere:
+    type: inert chamber
+    components:
+      - name: N2
+        type: gas
+    description: The cell is operated in a load lock chamber attached to a UHV set-up. The load lock is flooded with N2 (AGA 5n) for the electrochemical measurements.
 source:
   citationKey: engstfeld_2018_polycrystalline_17743
   url: https://doi.org/10.1002/chem.201803418
