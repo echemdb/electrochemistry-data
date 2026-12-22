@@ -31,6 +31,8 @@ system:
         references:
           - https://doi.org/10.1016/0022-0728(86)90237-8
       description: Single crystal bead cut along the (111) orientation.
+      shape:
+        type: bead
   electrolyte:
     components:
       - concentration:

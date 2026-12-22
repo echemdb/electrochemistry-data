@@ -42,10 +42,6 @@ system:
       type: single crystal
       material: Pt
       crystallographicOrientation: poly
-      source:
-        purity:
-          value: 99.95
-          unit: pct
       preparationProcedure:
         steps:
           - Flame and oxygen annealed before measurement.
@@ -53,6 +49,8 @@ system:
         comment: Preparation described in Arulmozhi, Jerkiewicz, Electrocatalysis 7 (2016) 507 (ref. 1, https://doi.org/10.1007/s12678-016-0331-0) and Arulmozhi, Jerkiewicz, Electrocatalysis 8 (2017) 399 (ref. 2, https://doi.org/10.1007/s12678-017-0385-7).
       description: Spherical, polyoriented monocrystalline Pt electrode, measured as a whole sphere. Held in a quartz-tube electrode holder with Pt wire contacts.
       comment: Labelled "Pt(spherical)" in the figure and "Pt(poly)" in the caption.
+      shape:
+        type: bead
     - name: RE
       function: reference electrode
       type: reversible hydrogen electrode
@@ -63,6 +61,8 @@ system:
       function: counter electrode
       material: Pt
       description: Pt mesh spot-welded to a Pt wire sealed in a glass tube.
+      shape:
+        type: mesh
   electrochemicalCell:
     cellDescription: The reference electrode assembly is fitted with a Luggin capillary.
 experimental:

@@ -55,6 +55,10 @@ system:
           value: 12
         type: disk
         comment: The SI gives the diameter and the thickness of the crystal.
+        height:
+          value: 2
+          unit: mm
+          comment: Crystal thickness.
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.

@@ -67,6 +67,8 @@ system:
           - Inductive annealed for 6h at 900 °C in 5N argon.
           - 15 min inductive annealing before each measurement.
       description: Single crystal bead, typical bead diameters 2 to 3 mm. Polished to a hemispherical shape.
+      shape:
+        type: bead
   electrochemicalCell:
     type: three compartment glass cell
     preparationProcedure:

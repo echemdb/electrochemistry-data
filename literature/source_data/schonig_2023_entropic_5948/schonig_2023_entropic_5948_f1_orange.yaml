@@ -17,7 +17,7 @@ system:
       crystallographicOrientation: poly
       material: Pt
       shape:
-        type: coil
+        type: wire
     - name: RE
       function: reference electrode
       source:

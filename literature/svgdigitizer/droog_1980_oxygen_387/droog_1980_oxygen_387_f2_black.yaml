@@ -52,6 +52,7 @@ system:
         diameter:
           value: 6.4
           unit: mm
+        type: disk
       preparationProcedure:
         steps:
           - Electrode surfaces were ground with carborundum paper and polished with diamond paste.

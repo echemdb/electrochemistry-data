@@ -29,8 +29,6 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Au
-      shape:
-        type: disk
       source:
         supplier: Mateck
       preparationProcedure:

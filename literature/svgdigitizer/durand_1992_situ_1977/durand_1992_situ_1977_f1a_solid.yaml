@@ -28,6 +28,10 @@ system:
           - Covered with a droplet of high purity (18 MOhm cm) water.
         references:
           - https://doi.org/10.1016/s0022-0728(79)80022-4
+      source:
+        purity:
+          value: 99.999
+          unit: pct
   electrolyte:
     components:
       - name: H2O

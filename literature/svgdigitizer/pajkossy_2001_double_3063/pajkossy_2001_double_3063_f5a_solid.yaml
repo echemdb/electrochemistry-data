@@ -21,6 +21,14 @@ system:
       source:
         supplier: MaTecK
       description: Platinum wire attached to the rear for mounting.
+      shape:
+        diameter:
+          value: 4
+          unit: mm
+        height:
+          value: 4
+          unit: mm
+        type: cylinder
   electrolyte:
     components:
       - concentration:

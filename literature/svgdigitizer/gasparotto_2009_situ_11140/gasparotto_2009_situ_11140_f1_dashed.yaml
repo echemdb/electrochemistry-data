@@ -15,7 +15,7 @@ system:
       function: counter electrode
       material: Pt
       shape:
-        type: wire
+        type: ring
       preparationProcedure:
         steps:
           - Heated in a hydrogen flame to remove organic contaminations.
@@ -43,6 +43,7 @@ system:
           value: 300
           unit: nm
           comment: Film thickness.
+        type: film on mica
       source:
         supplier: Agilent Technologies
       preparationProcedure:

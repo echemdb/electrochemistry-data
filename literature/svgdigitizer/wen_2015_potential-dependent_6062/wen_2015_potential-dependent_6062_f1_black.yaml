@@ -33,8 +33,6 @@ system:
         steps:
           - Flame annealed in a butane flame before use.
           - Immediately transferred into an Ar-filled glove box to avoid contamination.
-      shape:
-        type: disk
   electrolyte:
     components:
       - name: BMPyr-TFSI

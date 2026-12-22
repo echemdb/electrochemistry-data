@@ -56,5 +56,6 @@ system:
           unit: mm
           comment: Approximate diameter of the single-crystal bead.
 
+        type: bead
       description: A second wire fused opposite the cut plane holds the electrode. Orientation better than 1 degree (X-ray, Bragg method). No holder or resin delimits the contact area.
 echemdbSchemaVersion: 0.12.0

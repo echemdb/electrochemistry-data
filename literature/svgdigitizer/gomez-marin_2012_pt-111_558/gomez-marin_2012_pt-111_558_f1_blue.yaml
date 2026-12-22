@@ -7,7 +7,7 @@ system:
       function: counter electrode
       material: Pt
       shape:
-        type: wire
+        type: coil
       preparationProcedure:
         steps:
           - Cleaned in a flame.
@@ -28,6 +28,8 @@ system:
       source:
         manufacturer: homemade
       description: Small Pt beads of about 2-3 mm diameter. Cycling in the low potential region served as the check of surface order and cleanliness.
+      shape:
+        type: bead
   electrolyte:
     components:
       - concentration:

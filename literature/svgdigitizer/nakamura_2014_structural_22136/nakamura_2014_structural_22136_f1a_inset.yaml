@@ -21,7 +21,6 @@ system:
         diameter:
           unit: mm
           value: 10
-        type: sphere
       source:
         supplier: Surface Preparation Laboratory
       description: Cut within 0.1 degree.

@@ -44,7 +44,7 @@ system:
           - Electrochemically polished and flame annealed prior to each experiment.
           - Quickly transferred into the glove box.
       shape:
-        type: disk
+        type: bead
       source:
         manufacturer: homemade
         comment: Bead oriented and polished to expose the (111) surface.

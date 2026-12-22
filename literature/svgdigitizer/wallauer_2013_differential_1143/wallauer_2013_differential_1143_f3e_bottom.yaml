@@ -57,8 +57,13 @@ system:
           value: 200
           unit: nm
           comment: Film thickness, given as approximately 200 nm in the publication.
+        type: film on mica
       source:
         supplier: Agilent Technologies or Phasis
+      geometricElectrolyteContactArea:
+        value: 0.38
+        unit: cm2
+        comment: Active surface limited by a Viton O-ring clamped onto the working electrode by a PEEK cover.
   electrolyte:
     components:
       - name: EMIm-TFSI

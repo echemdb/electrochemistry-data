@@ -26,7 +26,12 @@ system:
         value: 0.1256
       source:
         supplier: Koch light laboratories
+        purity:
+          value: 99.99
+          unit: pct
       description: Axially embedded in an araldite holder exposing a flat disc shaped surface.
+      shape:
+        type: disk
   electrolyte:
     components:
       - concentration:

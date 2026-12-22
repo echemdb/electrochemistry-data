@@ -15,6 +15,10 @@ system:
           - Transferred into the cell protected by Milli-Q water.
       source:
         supplier: Techno Chemics
+      shape:
+        diameter:
+          value: 10
+          unit: mm
   electrolyte:
     components:
       - concentration:
