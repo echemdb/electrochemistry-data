@@ -81,7 +81,8 @@ system:
     type: three compartment glass cell
     preparationProcedure:
       steps:
-        - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
+        - Cleaned in a hot 1:1 mixture of H2SO4 and HNO3.
+        - Rinsed repeatedly with Milli-Q water.
     parts:
       - name: cell body
         type: vessel

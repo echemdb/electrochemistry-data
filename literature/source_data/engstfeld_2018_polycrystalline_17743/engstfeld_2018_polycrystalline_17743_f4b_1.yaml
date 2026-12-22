@@ -121,7 +121,8 @@ system:
     preparationProcedure:
       steps:
         - Highly concentrated KOH was used to clean the glass supply bottle, followed by boiling in MilliQ water.
-        - Before every experiment, Ar-purged MilliQ water and then Ar-purged electrolyte were used to flush the tubes to the cell.
+        - Before every experiment, the tubes to the cell were flushed with Ar-purged MilliQ water.
+        - Before every experiment, the tubes to the cell were flushed with Ar-purged electrolyte.
   atmosphere:
     type: inert chamber
     components:

@@ -86,8 +86,9 @@ system:
     preparationProcedure:
       steps:
         - All glassware was cleaned in an acidic solution of potassium permanganate overnight.
-        - It was then rinsed with an acidic solution of hydrogen peroxide.
-        - It was rinsed repeatedly and boiled with ultrapure water.
+        - The glassware was rinsed with an acidic solution of hydrogen peroxide.
+        - The glassware was rinsed repeatedly with ultrapure water.
+        - The glassware was boiled with ultrapure water.
     parts:
       - name: cell body
         type: vessel
