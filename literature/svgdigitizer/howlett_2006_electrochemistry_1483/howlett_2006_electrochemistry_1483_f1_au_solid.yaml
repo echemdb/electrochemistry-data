@@ -53,6 +53,8 @@ system:
         preparationProcedure:
           steps:
             - Washed several times with very hot water, purified by flash chromatography on activated alumina and dried under dynamic vacuum at 80 °C for 7 days.
+          references:
+            - https://doi.org/10.1021/jp984145s
         type: solvent
       - concentration:
           unit: ppm
@@ -60,9 +62,6 @@ system:
         name: H2O
         type: solute
     type: ionic liquid
-    preparationProcedure:
-      references:
-        - https://doi.org/10.1021/jp984145s
   atmosphere:
     type: glovebox
     components:

@@ -62,6 +62,8 @@ system:
         type: solute
     type: ionic liquid
     preparationProcedure:
+      steps:
+        - Placed under vacuum in the electrochemical cell for ca. 120 min before each experiment.
       references:
         - https://doi.org/10.1021/je800678e
   electrochemicalCell:

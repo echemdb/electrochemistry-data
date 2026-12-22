@@ -39,11 +39,10 @@ system:
         preparationProcedure:
           steps:
             - Addition of 0.3 nm molecular sieve and vacuum dried at 80 °C for 8h in a argon-filled glovebox.
+          references:
+            - https://doi.org/10.1016/j.jelechem.2010.11.019
         type: solvent
     type: ionic liquid
-    preparationProcedure:
-      references:
-        - https://doi.org/10.1016/j.jelechem.2010.11.019
   atmosphere:
     type: glovebox
     components:

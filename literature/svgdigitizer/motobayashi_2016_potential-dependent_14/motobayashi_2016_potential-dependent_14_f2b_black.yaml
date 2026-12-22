@@ -20,6 +20,9 @@ system:
           value: 100
         source:
           supplier: IoLiTec
+        preparationProcedure:
+          references:
+            - https://doi.org/10.1021/jz401645c
         type: solvent
       - concentration:
           unit: ppm
@@ -27,9 +30,6 @@ system:
         name: H2O
         type: solute
     type: ionic liquid
-    preparationProcedure:
-      references:
-        - https://doi.org/10.1021/jz401645c
   electrochemicalCell:
     references:
       - https://doi.org/10.1021/jz401645c
