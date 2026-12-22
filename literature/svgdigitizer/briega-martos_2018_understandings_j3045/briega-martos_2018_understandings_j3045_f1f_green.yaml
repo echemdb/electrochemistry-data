@@ -76,6 +76,18 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          supplier: Air Liquide
+          purity:
+            grade: N50
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 3
     type: aqueous

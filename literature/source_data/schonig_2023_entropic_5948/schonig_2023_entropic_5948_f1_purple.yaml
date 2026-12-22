@@ -75,6 +75,14 @@ system:
             value: 99.98
             grade: metals basis
         type: salt
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     type: electrochemical microcalorimetry cell

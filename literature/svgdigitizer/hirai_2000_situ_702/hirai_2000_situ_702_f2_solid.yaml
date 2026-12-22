@@ -36,6 +36,14 @@ system:
           supplier: Wako
           purity:
             grade: Superior
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 6.5
   electrodes:

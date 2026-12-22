@@ -52,6 +52,17 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
 source:
   citationKey: pajkossy_1996_impedance_209

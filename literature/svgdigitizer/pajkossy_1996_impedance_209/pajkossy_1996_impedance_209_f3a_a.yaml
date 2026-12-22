@@ -52,6 +52,17 @@ system:
         chemicalIdentifiers:
           cas: 7647-15-6
           smiles: '[Na+].[Br-]'
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
 source:
   citationKey: pajkossy_1996_impedance_209

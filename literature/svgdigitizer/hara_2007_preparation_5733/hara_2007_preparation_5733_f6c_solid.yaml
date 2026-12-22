@@ -43,6 +43,14 @@ system:
           supplier: Merck
           purity:
             grade: suprapure
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE
