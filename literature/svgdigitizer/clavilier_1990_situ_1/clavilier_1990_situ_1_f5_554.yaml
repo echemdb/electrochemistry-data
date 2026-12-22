@@ -62,7 +62,4 @@ system:
         type: bead
   electrochemicalCell:
     cellDescription: The electrode surface was put in capillary contact with the surface of the electrolyte solution at a controlled potential.
-    preparationProcedure:
-      steps:
-        - Cell cleaning was done in the usual way.
 echemdbSchemaVersion: 0.12.0

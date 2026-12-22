@@ -80,7 +80,7 @@ system:
     preparationProcedure:
       steps:
         - All parts in contact with the electrolyte were cleaned in a 50/50 vol.% mixture of H2SO4 and H2O2.
-        - Afterwards they were refluxed in pyrogen-free water (aqua destillata ad iniectabilia).
+        - The parts were refluxed in pyrogen-free water (aqua destillata ad iniectabilia).
 source:
   citationKey: gasparotto_2009_situ_11140
   url: https://doi.org/10.1039/b916809e

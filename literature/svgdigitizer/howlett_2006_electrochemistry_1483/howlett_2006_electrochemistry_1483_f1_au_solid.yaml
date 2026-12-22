@@ -82,7 +82,7 @@ system:
         description: Separates the reference electrode from the bulk electrolyte.
         components:
           - name: porous glass frit
-            material: porous glass
+            material: glass
     cellDescription: The reference electrode was separated from the bulk electrolyte by a porous glass frit.
 source:
   citationKey: howlett_2006_electrochemistry_1483
