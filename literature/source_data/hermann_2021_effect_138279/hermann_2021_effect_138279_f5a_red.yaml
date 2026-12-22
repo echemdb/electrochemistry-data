@@ -82,6 +82,11 @@ system:
           unit: mm
         comment: The curators know that the crystal is a cylinder, which the publication does not state.
       comment: One of two Au(111) electrodes of different quality used in the study (oriented to better than 1° and < 0.1°).
+      preparationProcedure:
+        steps:
+          - Flame annealed.
+          - Cleanliness and surface quality checked by voltammograms in 0.1 M H2SO4 (Merck, suprapur) in the double-layer region.
+          - Rinsed thoroughly with ultrapure water to remove sulfate before immersion.
   electrochemicalCell:
     type: beaker cell
     cellDescription: The working electrode was immersed in the hanging meniscus configuration.

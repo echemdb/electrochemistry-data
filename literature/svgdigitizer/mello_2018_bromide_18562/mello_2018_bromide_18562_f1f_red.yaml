@@ -8,6 +8,10 @@ system:
       material: Pt
       shape:
         type: wire
+      preparationProcedure:
+        steps:
+          - Flame annealed for cleaning.
+          - Quenched with ultrapure water.
     - name: RE
       function: reference electrode
       type: RHE

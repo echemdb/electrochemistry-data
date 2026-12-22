@@ -14,10 +14,10 @@ system:
       material: Pt
       preparationProcedure:
         steps:
-          - The electrode was annealed in a hydrogen or propane gas flame.
-          - Cooling in N2 for about 1 min.
-          - Immersed in water.
-          - Transferred to the electrochemicalCell with water protecting the surface.
+          - Annealed in a hydrogen or propane gas flame.
+          - Cooled in nitrogen for about 1 min.
+          - Immersed in water and transferred to the electrochemical cell with a protecting water droplet.
+          - Contacted with the electrolyte under potential control.
       source:
         supplier: MaTecK
       description: Platinum wire attached to the rear for mounting.

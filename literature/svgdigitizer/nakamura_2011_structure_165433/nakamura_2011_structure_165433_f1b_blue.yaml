@@ -11,7 +11,7 @@ system:
       preparationProcedure:
         steps:
           - Etched with chromic acid.
-          - Annealed in H2/Ar in an induction heating furnace.
+          - Annealed under H2 + Ar in an induction furnace (AMBRELL).
       source:
         supplier: Surface Preparation Laboratory
   electrolyte:

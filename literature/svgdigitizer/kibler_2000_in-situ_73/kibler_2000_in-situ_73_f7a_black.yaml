@@ -50,8 +50,12 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - Annealed in hydrogen or bunsen burner flame.
-          - Cooled down in CO + N2 for 1 min.
+          - Heated to white heat for 1-5 min in a hydrogen flame or a small Bunsen burner.
+          - Put into a flask with flowing cooling gas while still glowing orange-yellow.
+          - Cooling gas CO + N2 (CO added to the N2 stream).
+          - Cooling time about 1 min (4 mm crystals).
+          - Moved to the electrochemical cell under a drop of Milli-Q water (18.2 MOhm cm, 3 ppb TOC).
+          - Immersed at a potential between -0.2 and 0.6 V vs. SCE.
       description: Oriented to better than 1 degree and polished down to 0.03 µm (MaTecK).
 source:
   citationKey: kibler_2000_in-situ_73

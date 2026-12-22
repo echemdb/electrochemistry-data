@@ -46,7 +46,10 @@ system:
         comment: The bead was grown by melting the end of a 1 mm Pt wire (5 N, Johnson Matthey, etched in aqua regia) in a hydrogen-oxygen flame, and the plane surface was cut from it.
       preparationProcedure:
         steps:
-          - Annealing and protecting the electrode surface with a droplet of ultra-pure water.
+          - Bead cut parallel to the (110) plane, polished and annealed in a hydrogen-oxygen flame near 1100 °C for about ten minutes.
+          - Before measurements annealed either in argon atmosphere at 1000 °C or in a gas-oxygen flame with slow or fast cooling (same electrochemical results).
+          - Protected by a droplet of ultra-pure water during transfer to the solution.
+          - Brought in contact with the solution by the dipping technique.
       shape:
         diameter:
           value: 3

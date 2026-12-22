@@ -21,6 +21,9 @@ system:
         type: wire
       material: Ag
       comment: Named "micro-Ag/Ag+ reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Ag wire cleaned with dilute HNO3 and plenty of water.
     - name: WE
       function: working electrode
       type: poly crystal
@@ -36,6 +39,12 @@ system:
         manufacturer: homemade
         comment: The electrode was fabricated from a gold micro-wire (Goodfellow, UK, diameter 0.01 mm, purity >99.99 %).
       description: Sealed in glass. The wire is connected with silver epoxy.
+      preparationProcedure:
+        steps:
+          - Gold micro-wire sealed into a glass tube by heating to the softening point (fusion at 600 °C) under vacuum, then cooled gradually.
+          - Polished on hard and soft lapping pads until the metal was visible.
+          - Radius calibrated with ferrocene in 0.1 M tetrabutylammonium perchlorate/acetonitrile.
+          - Polished with 1.0, 0.3 and 0.05 µm alumina slurries on a microcloth pad before immediate transfer into the ionic liquid.
   electrolyte:
     components:
       - name: EMIm-TFSI

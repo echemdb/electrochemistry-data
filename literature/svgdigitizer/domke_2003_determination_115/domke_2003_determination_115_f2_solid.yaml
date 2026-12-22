@@ -63,7 +63,8 @@ system:
         comment: The bead was obtained by fusion and slow crystallization of a 99.999 % platinum wire from Goodfellow Metals.
       preparationProcedure:
         steps:
-          - heating for 10 s in a gas-oxygen flame
-          - cooled in a reductive atmosphere (H2+Ar)
+          - Cut and polished from an oriented single crystal bead, with 0.25 µm diamond paste in the last step.
+          - After polishing annealed for several minutes at about 1100 °C.
+          - Before every experiment heated for 10 s in a gas/oxygen flame and cooled in reducing H2/Ar.
       description: Bead obtained by fusion and slow crystallization of a Pt wire, oriented by reflection of visible light on the (111) and (100) facets with a precision of about 3 min of arc.
 echemdbSchemaVersion: 0.12.0

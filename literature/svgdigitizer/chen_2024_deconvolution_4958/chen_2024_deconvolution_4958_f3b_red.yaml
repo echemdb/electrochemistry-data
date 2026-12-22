@@ -44,9 +44,7 @@ system:
         type: bead
       preparationProcedure:
         steps:
-          - flame annealing
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - Prepared by repeated flame annealing according to the Clavilier method.
       source:
         supplier: MaTecK
       description: Stepped surface Pt(s)-[n(100)x(111)] with n = 5 atom wide (100) terraces and monatomic (111) steps.

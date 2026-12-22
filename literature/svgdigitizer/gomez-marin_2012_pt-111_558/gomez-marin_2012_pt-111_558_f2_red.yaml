@@ -8,6 +8,9 @@ system:
       material: Pt
       shape:
         type: wire
+      preparationProcedure:
+        steps:
+          - Cleaned in a flame.
     - name: RE
       function: reference electrode
       type: RHE
@@ -21,9 +24,7 @@ system:
         steps:
           - Flame annealed.
           - Cooled in a hydrogen/argon atmosphere.
-          - Moved to the cell, covered by a drop of ultra-pure water that was saturated with the hydrogen/argon mixture.
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - Transferred to the cell protected by a drop of ultrapure water saturated with these gases.
       source:
         manufacturer: homemade
       description: Small Pt beads of about 2-3 mm diameter. Cycling in the low potential region served as the check of surface order and cleanliness.

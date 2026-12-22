@@ -47,9 +47,17 @@ system:
       material: Pt
       description: Calibrated against the peaks of the Co polarization curve in 0.1 M NaOH (Fig. 1). The paper found it stable enough.
       comment: Named "Pt pseudo-reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Rinsed thoroughly with Millipore water.
     - name: CE
       function: counter electrode
       material: Pt
+      preparationProcedure:
+        steps:
+          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Rinsed thoroughly with Millipore water.
     - name: WE
       function: working electrode
       type: single crystal
@@ -60,8 +68,12 @@ system:
         unit: cm2
       preparationProcedure:
         steps:
-          - Oriented by Laue diffraction, mechanically and chemically polished.
-          - Annealed at 653 K for 48 h in ultrapure hydrogen (6 N) at normal pressure (1 atm).
+          - Oriented by Laue diffraction with a precision of <1 degree.
+          - Mechanically polished with diamond spray with a final 0.25 µm grading.
+          - Chemically polished in a mixture of 40 ml lactic acid (90%), 30 ml HCl (32%) and 5 ml HNO3 (65%) for 15 min.
+          - Rinsed with Millipore water and absolute ethanol and blown dry with nitrogen.
+          - Annealed at 653 K for at least 48 h in a flow of ultra-pure (6N) hydrogen at 1 atm.
+          - Mounted in the electrochemical STM cell and exposed to the electrolyte at -1.0 V, scanned to -1.2 V and back to -1.0 V to reduce the air-formed oxide film.
   electrochemicalCell:
     cellDescription: The working electrode is mounted in a small electrochemical STM cell made of PCTFE (Kel-F).
 echemdbSchemaVersion: 0.12.0

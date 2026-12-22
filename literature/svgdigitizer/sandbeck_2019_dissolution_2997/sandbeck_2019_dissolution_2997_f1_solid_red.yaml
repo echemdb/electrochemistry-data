@@ -77,9 +77,9 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - flame annealing in a butane torch, while glowing red hot for at least 30 s
-          - cooling in Ar/H2 (ca. 40% H2) for 2 min
-          - protecting surface with a drop of Ar/H2 saturated ultrapure water
+          - Flame annealed with a butane torch until glowing red hot for at least 30 s.
+          - Cooled in a flow of Ar/H2 (ca. 40% H2) for 2 min.
+          - Surface protected by a drop of Ar/H2 saturated ultrapure water for transfer.
       description: Orientation accuracy <0.1 degrees and roughness <0.1 µm. A Pt wire (Goodfellow Cambridge Ltd., 99.99%) soldered to the back of the crystal made the electrical contact.
   electrochemicalCell:
     cellDescription: The counter electrode is placed in the main compartment with the working electrode.
