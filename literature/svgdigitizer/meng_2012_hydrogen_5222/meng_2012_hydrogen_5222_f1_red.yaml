@@ -12,13 +12,14 @@ system:
       source:
         manufacturer: homemade
       type: Ag/Ag+
-      description: Named "micro-Ag/Ag+ reference electrode" in the paper. Ag wire (Goodfellow, purity >99.99%) immersed in [C2mim][NTf2] containing 10 mM silver triflate inside a disposable micropipette tip. A 3 Å molecular sieve was placed in the tip, which was melted to ensure a good seal, and the sieve was then reduced to 2 mm length. The top was plugged with glass wool, and for studies involving H2 gas the electrode was sealed gas tight with black wax. Tested against solutions of ferrocene in [C2mim][NTf2], giving E0f of ferrocene of -0.273 ± 0.003 V at 25 °C. Checked between every experiment and replaced if the E1/2 of ferrocene shifted by more than 5 mV.
+      description: Ag wire (Goodfellow, purity >99.99%) immersed in [C2mim][NTf2] containing 10 mM silver triflate inside a disposable micropipette tip. A 3 Å molecular sieve was placed in the tip, which was melted to ensure a good seal, and the sieve was then reduced to 2 mm length. The top was plugged with glass wool, and for studies involving H2 gas the electrode was sealed gas tight with black wax. Tested against solutions of ferrocene in [C2mim][NTf2], giving E0f of ferrocene of -0.273 ± 0.003 V at 25 °C. Checked between every experiment and replaced if the E1/2 of ferrocene shifted by more than 5 mV.
       shape:
         diameter:
           value: 0.5
           unit: mm
         type: wire
       material: Ag
+      comment: Named "micro-Ag/Ag+ reference electrode" in the paper.
     - name: WE
       function: working electrode
       crystallographicOrientation: 'poly'

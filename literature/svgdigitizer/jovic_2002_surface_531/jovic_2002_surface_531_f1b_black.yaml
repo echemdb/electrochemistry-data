@@ -65,7 +65,7 @@ system:
     - name: RE
       function: reference electrode
       type: Hg/HgO-0.1M-NaOH
-      description: Named "mercury/mercury-oxide electrode (Hg|HgO) in 0.1 M NaOH" in the paper.
+      comment: Named "mercury/mercury-oxide electrode (Hg|HgO) in 0.1 M NaOH" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

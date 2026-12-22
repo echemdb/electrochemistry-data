@@ -31,7 +31,7 @@ system:
     - name: RE
       function: reference electrode
       type: SCE
-      description: Named "SCE" in the paper.
+      comment: Named "SCE" in the paper.
     - name: CE
       function: counter electrode
       material: Pt

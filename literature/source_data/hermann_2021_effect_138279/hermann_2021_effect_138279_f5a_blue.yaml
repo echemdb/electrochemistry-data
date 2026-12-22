@@ -53,8 +53,9 @@ system:
       function: reference electrode
       redoxSystem: Hg/Hg2SO4
       description: |-
-        Named "saturated mercury/ mercurous sulfate electrode (MSE)" in the paper. Connected via a Haber-Luggin capillary.
+        Connected via a Haber-Luggin capillary.
       type: MSE-sat
+      comment: Named "saturated mercury/ mercurous sulfate electrode (MSE)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

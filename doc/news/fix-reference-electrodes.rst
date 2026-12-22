@@ -1,6 +1,6 @@
 **Added:**
 
-* Added the name that the publication uses for each reference electrode to its `description`, together with what the publication states about its calibration.
+* Added the name that the publication uses for each reference electrode to its `comment`, and what the publication states about the electrode, such as its calibration, to its `description`.
 
 **Fixed:**
 

@@ -54,7 +54,7 @@ system:
     - name: RE
       function: reference electrode
       type: mercury / mercury oxide
-      description: Named "mercury-mercuric oxide reference electrode" in the paper.
+      comment: Named "mercury-mercuric oxide reference electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

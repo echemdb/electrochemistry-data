@@ -27,7 +27,7 @@ system:
       source:
         manufacturer: homemade
       type: RHE
-      description: Named "homemade RHE electrode" in the paper.
+      comment: Named "homemade RHE electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

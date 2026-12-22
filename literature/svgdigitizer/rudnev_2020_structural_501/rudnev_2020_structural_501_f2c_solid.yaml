@@ -28,7 +28,8 @@ system:
       type: Ag/AgCl-3.4M
       source:
         supplier: eDAQ
-      description: Named "leakless Ag/AgCl-3.4 M KCl (eDAQ) electrode" in the paper. The paper gives its potential as -0.37 V vs. the formal potential of ferrocene/ferrocenium in [BMP][TFSI].
+      description: The paper gives its potential as -0.37 V vs. the formal potential of ferrocene/ferrocenium in [BMP][TFSI].
+      comment: Named "leakless Ag/AgCl-3.4 M KCl (eDAQ) electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

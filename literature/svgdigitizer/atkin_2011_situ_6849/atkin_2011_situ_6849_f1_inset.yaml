@@ -34,8 +34,8 @@ system:
         purity:
           value: 99.99
           unit: pct
-      description: Named "Pt quasi-reference" in the paper.
       type: pseudo-reference
+      comment: Named "Pt quasi-reference" in the paper.
     - name: WE
       function: working electrode
       type: highly oriented thin film

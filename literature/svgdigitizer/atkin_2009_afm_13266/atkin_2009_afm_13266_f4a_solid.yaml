@@ -37,8 +37,9 @@ system:
         purity:
           value: 99.99
           unit: pct
-      description: Named "platinum quasi-reference" in the paper. Its potential was calibrated versus the ferrocene/ferrocinium (Fc/Fc+) couple measured in the employed ILs and was sufficiently stable during the experiments.
+      description: Its potential was calibrated versus the ferrocene/ferrocinium (Fc/Fc+) couple measured in the employed ILs and was sufficiently stable during the experiments.
       type: pseudo-reference
+      comment: Named "platinum quasi-reference" in the paper.
     - name: WE
       function: working electrode
       type: highly oriented thin film

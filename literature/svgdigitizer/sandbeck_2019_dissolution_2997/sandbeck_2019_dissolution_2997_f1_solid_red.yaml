@@ -50,10 +50,11 @@ system:
       type: RHE
       source:
         manufacturer: homemade
-      description: Named "RHE" in the paper. Pt wire purged with H2.
+      description: Pt wire purged with H2.
       material: Pt
       shape:
         type: wire
+      comment: Named "RHE" in the paper.
     - name: CE
       function: counter electrode
       material: carbon

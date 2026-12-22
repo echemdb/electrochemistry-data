@@ -11,7 +11,7 @@ system:
     - name: RE
       function: reference electrode
       type: SCE
-      description: Named "external saturated calomel electrode (SCE)" in the paper.
+      comment: Named "external saturated calomel electrode (SCE)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal
