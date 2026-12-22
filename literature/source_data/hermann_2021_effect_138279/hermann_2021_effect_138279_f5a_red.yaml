@@ -99,6 +99,8 @@ experimental:
     temperature:
       unit: deg_C
       value: 20
+      control:
+        description: Water jacket around the glass cell body.
   instrumentation:
     - name: Autolab PGSTAT128N
       type: potentiostat

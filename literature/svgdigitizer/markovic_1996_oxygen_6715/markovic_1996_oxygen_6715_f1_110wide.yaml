@@ -46,7 +46,7 @@ experimental:
     - BCV
   operationParameters:
     temperature:
-      value: 298
-      unit: K
+      value: 25
+      unit: deg_C
   comment: Experimental details described in Pine Instrument Co. (ref. 13).
 echemdbSchemaVersion: 0.12.0

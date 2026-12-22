@@ -51,9 +51,5 @@ experimental:
   tags:
     - BCV
     - SHA
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
   comment: Experimental details described in Nakamura, Sato, Hoshi, Sakata, ChemPhysChem 12 (2011) 1430 (ref. 4, https://doi.org/10.1002/cphc.201100011) and Nakamura, Sato, Hoshi, Sakata, Langmuir 26 (2010) 4590 (ref. 18, https://doi.org/10.1021/la100089y).
 echemdbSchemaVersion: 0.12.0

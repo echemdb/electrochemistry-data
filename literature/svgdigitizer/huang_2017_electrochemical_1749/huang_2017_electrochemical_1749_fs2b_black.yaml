@@ -20,8 +20,9 @@ experimental:
       comment: The iR drop was compensated using the current interrupt mode.
   operationParameters:
     temperature:
-      value: 298
+      value: 298.15
       unit: K
+      comment: Room temperature, no value given in the paper.
 system:
   type: electrochemical
   electrolyte:

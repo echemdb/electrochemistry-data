@@ -12,6 +12,11 @@ source:
 experimental:
   tags:
     - BCV
+  operationParameters:
+    temperature:
+      value: 298.15
+      unit: K
+      comment: Room temperature, no value given in the paper.
 system:
   type: electrochemical
   electrolyte:

@@ -18,6 +18,10 @@ experimental:
       type: potentiostat
       model: PGSTAT128N
       comment: Equipped with an analog scan module.
+  operationParameters:
+    temperature:
+      value: 293
+      unit: K
 system:
   type: electrochemical
   electrolyte:
