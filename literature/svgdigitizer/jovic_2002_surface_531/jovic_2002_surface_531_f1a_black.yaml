@@ -60,8 +60,9 @@ system:
   electrodes:
     - name: CE
       function: counter electrode
-      type: sheet
       material: Pt
+      shape:
+        type: sheet
     - name: RE
       function: reference electrode
       type: Hg/HgO-0.1M-NaOH
@@ -74,6 +75,7 @@ system:
       source:
         supplier: Monocrystals Company
       shape:
+        type: disk
         diameter:
           value: 2.54
           unit: cm

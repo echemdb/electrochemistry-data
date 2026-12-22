@@ -38,12 +38,17 @@ system:
       comment: Named "reversible hydrogen electrode (RHE)" in the paper.
     - name: CE
       function: counter electrode
-      material: Pt wire
+      material: Pt
       source:
         supplier: Alfa Aesar
         purity:
           value: 99.9
           unit: pct
+      shape:
+        type: wire
+        diameter:
+          value: 0.5
+          unit: mm
     - name: WE
       function: working electrode
       material: Pt

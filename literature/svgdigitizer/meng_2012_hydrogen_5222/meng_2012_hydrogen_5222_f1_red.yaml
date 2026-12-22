@@ -7,6 +7,7 @@ system:
       function: counter electrode
       source:
         supplier: Goodfellow
+      material: Pt
     - name: RE
       function: reference electrode
       source:
@@ -22,8 +23,8 @@ system:
       comment: Named "micro-Ag/Ag+ reference electrode" in the paper.
     - name: WE
       function: working electrode
-      crystallographicOrientation: 'poly'
-      type: disk
+      type: poly crystal
+      comment: The publication does not state the type of the Au electrode.
       material: Au
       shape:
         type: micro-electrode

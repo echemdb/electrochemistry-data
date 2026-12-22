@@ -37,7 +37,8 @@ system:
       geometricElectrolyteContactArea:
         value: 0.78
         unit: mm2
-      type: disk
+      type: poly crystal
+      comment: The publication does not state the type of the Pt electrode.
   electrolyte:
     components:
       - name: EMMIm-TFSI

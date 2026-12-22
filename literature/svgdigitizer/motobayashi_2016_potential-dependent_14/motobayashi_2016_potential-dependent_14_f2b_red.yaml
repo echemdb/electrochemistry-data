@@ -5,7 +5,6 @@ system:
   electrodes:
     - name: WE
       function: working electrode
-      crystallographicOrientation: poly
       type: poly crystal
       material: Au
       comment: The publication does not state the type of the Au electrode.
