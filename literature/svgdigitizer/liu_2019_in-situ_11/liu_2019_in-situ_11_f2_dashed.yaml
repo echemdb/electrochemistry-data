@@ -57,6 +57,19 @@ system:
     preparationProcedure:
       references:
         - https://doi.org/10.1016/j.jelechem.2010.11.019
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          purity:
+            grade: ultrapure
+            value: 99.999
+            unit: pct
 source:
   citationKey: liu_2019_in-situ_11
   url: https://doi.org/10.1016/j.electacta.2019.04.066
