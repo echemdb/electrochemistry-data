@@ -26,7 +26,12 @@ system:
       function: reference electrode
       source:
         manufacturer: homemade
-      type: AgTfO/PMP-TFSI
+      type: Ag/Ag+
+      description: Ag wire in a melt of 0.01 M AgCF3SO3 in p1,3TFSA.
+      material: Ag
+      shape:
+        type: wire
+      comment: Named "Ag+/Ag reference electrode" in the paper.
     - name: WE
       function: working electrode
       type: poly crystal

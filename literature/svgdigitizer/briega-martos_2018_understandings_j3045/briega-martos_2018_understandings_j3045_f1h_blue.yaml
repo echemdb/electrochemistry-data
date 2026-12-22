@@ -10,7 +10,8 @@ system:
         type: coil
     - name: RE
       function: reference electrode
-      type: Ag/AgCl
+      type: Ag/AgCl-sat
+      comment: Named "Ag/AgCl, KCl (saturated) electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

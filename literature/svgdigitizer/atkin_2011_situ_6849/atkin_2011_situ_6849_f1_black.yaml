@@ -26,8 +26,16 @@ system:
       material: Pt
       shape:
         type: wire
+        diameter:
+          value: 0.5
+          unit: mm
       source:
         supplier: Alfa Aesar
+        purity:
+          value: 99.99
+          unit: pct
+      type: pseudo-reference
+      comment: Named "Pt quasi-reference" in the paper.
     - name: WE
       function: working electrode
       type: highly oriented thin film

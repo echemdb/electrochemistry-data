@@ -11,6 +11,7 @@ system:
     - name: RE
       function: reference electrode
       type: RHE
+      comment: Named "Reversible Hydrogen Electrode (RHE)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

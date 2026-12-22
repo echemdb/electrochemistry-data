@@ -30,8 +30,12 @@ system:
       source:
         supplier: MaTecK GmbH
         purity:
-          grade: '>99.99%'
-      type: sheet
+          value: 99.99
+          unit: pct
+      type: pseudo-reference
+      shape:
+        type: sheet
+      comment: The potentials are given against Zn/Zn2+, but the electrolyte of this curve contains no zinc salt.
     - name: WE
       function: working electrode
       type: single crystal

@@ -28,6 +28,7 @@ system:
       source:
         manufacturer: homemade
       type: RHE
+      comment: Named "reversible hydrogen electrode (RHE)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

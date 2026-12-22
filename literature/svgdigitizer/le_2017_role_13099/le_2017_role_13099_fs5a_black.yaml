@@ -57,6 +57,7 @@ system:
     - name: RE
       function: reference electrode
       type: Hg/HgO
+      comment: Named "Hg/HgO electrode" in the paper.
   electrochemicalCell:
     comment: The paper used two-compartment cells of 100 to 120 mL for the pulse voltammetry and a smaller cell of 10 mL for the AC electrolysis. It does not say in which cell the CVs of Figure S5 were recorded.
 echemdbSchemaVersion: 0.12.0

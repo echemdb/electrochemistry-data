@@ -19,7 +19,10 @@ system:
       function: reference electrode
       material: Pt
       shape:
-        type: wire, pseudo-reference
+        type: wire
+      description: Its stability was tested against the ferrocene/ferrocenium couple in PyrTFSI (Figure S3). It stayed stable within a measurement, but shifted by more than 0.2 V from one experiment to the next.
+      type: pseudo-reference
+      comment: Named "quasi-reference" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

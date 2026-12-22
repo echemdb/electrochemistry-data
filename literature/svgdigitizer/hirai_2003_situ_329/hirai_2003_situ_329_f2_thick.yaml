@@ -34,6 +34,8 @@ system:
     - name: RE
       function: reference electrode
       redoxSystem: Hg/Hg2SO4
+      description: Its potential is 0.65 V vs. NHE as stated in the paper.
+      comment: Named "Hg/Hg2SO4 electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

@@ -11,6 +11,8 @@ system:
     - name: RE
       function: reference electrode
       type: Hg/HgO/0.1 M NaOH
+      description: Its potential is +0.165 V vs. NHE as stated in the paper.
+      comment: Named "Hg/HgO/0.1 M NaOH" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

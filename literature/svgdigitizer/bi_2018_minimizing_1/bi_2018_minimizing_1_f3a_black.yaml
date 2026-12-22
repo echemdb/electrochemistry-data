@@ -20,7 +20,6 @@ system:
       function: reference electrode
       type: pseudo-reference
       material: Ag
-      description: A silver wire was used as the reference electrode. The paper gives no calibration.
       shape:
         type: wire
     - name: WE
