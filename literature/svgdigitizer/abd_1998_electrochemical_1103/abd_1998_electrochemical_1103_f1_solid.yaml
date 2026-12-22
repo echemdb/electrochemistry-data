@@ -47,6 +47,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Doubly distilled.
     type: aqueous
   electrochemicalCell:
     parts:

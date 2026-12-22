@@ -48,6 +48,10 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
       - concentration:
           value: 0.1
           unit: mol / l

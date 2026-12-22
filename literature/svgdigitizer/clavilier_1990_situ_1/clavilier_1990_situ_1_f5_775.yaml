@@ -24,8 +24,6 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        purity:
-          grade: ultrapure
       - name: H2SO4
         type: acid
         chemicalIdentifiers:

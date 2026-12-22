@@ -27,11 +27,6 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-        preparationProcedure:
-          steps:
-            - Purified with an Elga PureUltra system.
-        purity:
-          grade: ultrapure
       - name: NaOH
         type: base
         concentration:

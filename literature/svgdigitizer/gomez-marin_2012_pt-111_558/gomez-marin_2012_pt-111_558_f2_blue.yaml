@@ -45,6 +45,11 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with an Elga-Vivendi Purelab Ultra system.
+        purity:
+          grade: ultrapure
     type: aqueous
   electrochemicalCell:
     type: two-compartment three electrode all-glass cell
