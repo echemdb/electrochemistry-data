@@ -42,7 +42,7 @@ system:
   electrodes:
     - name: WE
       function: working electrode
-      type: polycrystalline
+      type: poly crystal
       material: Co
       crystallographicOrientation: poly
       preparationProcedure:
