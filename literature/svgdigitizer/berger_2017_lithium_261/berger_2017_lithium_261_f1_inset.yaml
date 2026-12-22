@@ -65,6 +65,9 @@ system:
     components:
       - name: Ar
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
 source:
   citationKey: berger_2017_lithium_261
   url: https://doi.org/10.1002/celc.201600730

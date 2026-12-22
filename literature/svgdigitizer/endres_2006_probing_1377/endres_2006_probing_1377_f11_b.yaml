@@ -53,7 +53,19 @@ system:
     type: ionic liquid
   atmosphere:
     type: glovebox
-    description: O2 and H2O below 1 ppm.
+    components:
+      - name: O2
+        type: gas
+        concentration:
+          value: 1
+          unit: ppm
+        comment: Below 1 ppm.
+      - name: H2O
+        type: gas
+        concentration:
+          value: 1
+          unit: ppm
+        comment: Below 1 ppm.
 source:
   citationKey: endres_2006_probing_1377
   url: https://doi.org/10.1524/zpch.2006.220.10.1377

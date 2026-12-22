@@ -72,7 +72,21 @@ system:
     components:
       - name: N2
         type: gas
-    description: H2O and O2 below 0.5 ppm.
+        proportion:
+          value: 100
+          unit: volume percent
+      - name: H2O
+        type: gas
+        concentration:
+          value: 0.5
+          unit: ppm
+        comment: Below 0.5 ppm.
+      - name: O2
+        type: gas
+        concentration:
+          value: 0.5
+          unit: ppm
+        comment: Below 0.5 ppm.
 source:
   citationKey: schuett_2021_electrodeposition_20624
   url: https://doi.org/10.1002/anie.202107195

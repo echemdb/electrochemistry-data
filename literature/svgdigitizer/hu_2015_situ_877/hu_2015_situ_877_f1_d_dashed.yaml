@@ -65,6 +65,7 @@ system:
       - name: Ar
         proportion:
           value: 100
+          unit: volume percent
         type: gas
     description: Trace amounts of oxygen and water could hardly be avoided even in the glove box.
 source:

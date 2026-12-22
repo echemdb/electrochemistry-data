@@ -63,6 +63,9 @@ system:
     components:
       - name: Ar
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
 source:
   citationKey: howlett_2006_electrochemistry_1483
   url: https://doi.org/10.1524/zpch.2006.220.10.1483

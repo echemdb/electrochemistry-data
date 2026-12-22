@@ -48,7 +48,7 @@ system:
   electrolyte:
     components:
       - name: BMPyr-TFSI
-        comment: Named [BMP]TFSA in the paper.
+        comment: Named [BMP]TFSA in the paper. Li-free synthesis.
         chemicalIdentifiers:
           cas: 223437-11-4
           inchi: InChI=1S/C9H20N.C2F6NO4S2/c1-3-4-7-10(2)8-5-6-9-10;3-1(4,5)14(10,11)9-15(12,13)2(6,7)8/h3-9H2,1-2H3;/q+1;-1
@@ -60,6 +60,9 @@ system:
           supplier: MERCK/emd
           purity:
             grade: ultrapure
+            value: 10
+            unit: ppm
+            comment: Chloride below 10 ppm.
         preparationProcedure:
           steps:
             - Vacuum dried at 120 °C.
@@ -70,7 +73,21 @@ system:
     components:
       - name: Ar
         type: gas
-    description: Water and oxygen contents below 2 ppm.
+        proportion:
+          value: 100
+          unit: volume percent
+      - name: H2O
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
+      - name: O2
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
 source:
   citationKey: atkin_2009_afm_13266
   url: https://doi.org/10.1021/jp9026755

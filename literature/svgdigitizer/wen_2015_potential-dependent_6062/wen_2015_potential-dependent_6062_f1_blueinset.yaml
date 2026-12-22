@@ -54,8 +54,20 @@ system:
       - name: Ar
         proportion:
           value: 100
+          unit: volume percent
         type: gas
-    description: O2 < 1 ppm and H2O < 2 ppm.
+      - name: O2
+        type: gas
+        concentration:
+          value: 1
+          unit: ppm
+        comment: Below 1 ppm.
+      - name: H2O
+        type: gas
+        concentration:
+          value: 2
+          unit: ppm
+        comment: Below 2 ppm.
 source:
   citationKey: wen_2015_potential-dependent_6062
   url: https://doi.org/10.1002/anie.201501715
