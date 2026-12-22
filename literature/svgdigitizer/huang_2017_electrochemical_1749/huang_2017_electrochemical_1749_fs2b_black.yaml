@@ -72,7 +72,7 @@ system:
         steps:
           - Polished with alumina slurries (0.3 µm, Struers) to a mirror-like finish.
           - Electropolished in H3PO4/H2SO4 (130 mL 85% H3PO4, 20 mL 95% H2SO4, 60 mL water) at +2 A/cm2 for 1 s.
-          - Rinsed with deionized water and 0.1 mM HClO4 immediately afterwards.
+          - Rinsed immediately with deionized water and 0.1 mM HClO4.
       source:
         supplier: MTI Corp.
         purity:

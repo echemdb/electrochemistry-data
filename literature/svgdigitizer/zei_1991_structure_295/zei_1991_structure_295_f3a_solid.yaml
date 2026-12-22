@@ -16,7 +16,8 @@ system:
         steps:
           - Cleaned in UHV by repeated cycles of Ar ion sputtering (5 × 10-5 Torr, 1 h) and resistive annealing at 500-600 °C.
           - Surface checked by LEED, RHEED and Auger spectroscopy.
-          - Moved with manipulators into an electrochemical chamber filled with 5N argon, then brought into contact with the electrolyte.
+          - Moved with manipulators into an electrochemical chamber filled with 5N argon.
+          - Brought into contact with the electrolyte.
   electrolyte:
     components:
       - concentration:
