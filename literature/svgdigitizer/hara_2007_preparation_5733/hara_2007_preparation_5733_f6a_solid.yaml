@@ -50,6 +50,7 @@ system:
       shape:
         type: spiral
       material: Pt
+      comment: Named a large area platinum spiral in the paper.
     - name: WE
       function: working electrode
       type: single crystal

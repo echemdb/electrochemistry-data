@@ -38,6 +38,7 @@ system:
         supplier: MaTecK GmbH
       preparationProcedure:
         comment: Preparation described in Kibler, Int. Soc. Electrochem. (2003) 1 (ref. 27).
+      description: Terraces of several 100 nm (STM, Figure S1).
   electrolyte:
     components:
       - name: BMPyr-TFSI

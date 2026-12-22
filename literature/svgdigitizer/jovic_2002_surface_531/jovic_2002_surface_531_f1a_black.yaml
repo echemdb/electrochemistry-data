@@ -85,4 +85,5 @@ system:
           - Mechanically polished on fine grade emery papers.
           - Electrochemically polished in a phosphoric acid solution at constant voltage.
           - Thoroughly washed with pure water, cleaned in H2SO4 and washed again with pure water.
+      description: Embedded in epoxy resin (EPON 828 + hardener TETA). Only the disc face was in contact with the solution.
 echemdbSchemaVersion: 0.12.0

@@ -48,7 +48,6 @@ system:
       preparationProcedure:
         steps:
           - Annealing in a hydrogen flame.
-      description: Au(111) film on mica.
       shape:
         height:
           value: 300

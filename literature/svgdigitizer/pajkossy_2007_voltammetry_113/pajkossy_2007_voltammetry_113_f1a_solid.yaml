@@ -53,6 +53,7 @@ system:
           - Cool down in the gas stream for 2 min.
           - Transferred to the electrochemical cell under protecting gas stream.
           - Hanging meniscus configuration.
+      description: Preparation most probably yields reconstructed Ir(100)-(5x1) surfaces.
 experimental:
   tags:
     - BCV

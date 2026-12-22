@@ -114,6 +114,7 @@ system:
         type: gauze
       source:
         supplier: Aesar
+      description: Surface area several times greater than that of the WE.
     - name: WE
       function: working electrode
       type: single crystal
@@ -139,6 +140,7 @@ system:
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 38, https://doi.org/10.1016/s0022-0728(79)80022-4), Clavilier, J. Electroanal. Chem. 107 (1980) 211 (ref. 39, https://doi.org/10.1016/S0022-0728(79)80023-6), Hamelin, in Modern Aspects of Electrochemistry Vol. 16 (Eds. Bockris, Conway, White), Plenum Press (1985) (ref. 40) and Hamelin, Morin, Richer, Lipkowski, J. Electroanal. Chem. 285 (1990) 249 (ref. 41, https://doi.org/10.1016/0022-0728(90)87125-4).
       source:
         manufacturer: homemade
+      description: Bead-shaped crystal, cut to a (111) surface that is not a perfect circle.
   electrochemicalCell:
     type: glass cell
     preparationProcedure:

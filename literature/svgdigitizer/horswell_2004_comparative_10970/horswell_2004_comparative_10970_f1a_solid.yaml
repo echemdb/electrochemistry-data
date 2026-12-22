@@ -8,6 +8,7 @@ system:
       material: Pt
       shape:
         type: ring
+      description: Ring made of Pt wire.
     - name: RE
       function: reference electrode
       type: Hg/HgO/0.1 M NaOH
@@ -22,9 +23,11 @@ system:
         steps:
           - Ag surface prepared with NaCN/H2O2 etching.
           - Annealing in an H2 flame under Ar.
-        comment: Preparation described in Beltramo, Santos, Schmickler, J. Electroanal. Chem. 447 (1998) 71 (ref. 9a, https://doi.org/10.1016/s0022-0728(98)00013-8) and Savinova et al. (Savinova, Scheybal, Danckwerts, Wild, Pettinger, Doblhofer, Schlogl, Ertl), Faraday Discuss. 121 (2002) 181 (ref. 11a, https://doi.org/10.1039/b110843n).
+        references:
+          - https://doi.org/10.1039/b110843n
       source:
         manufacturer: homemade
+      description: Oriented to better than 0.5 degree.
   electrolyte:
     components:
       - concentration:

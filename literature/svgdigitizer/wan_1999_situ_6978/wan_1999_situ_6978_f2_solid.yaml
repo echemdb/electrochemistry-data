@@ -57,4 +57,5 @@ system:
           - The detailed procedure is described in the source publication.
         references:
           - https://doi.org/10.1021/j100023a031
+      description: Bead melted from a pure Ir wire of 0.8 mm diameter in a hydrogen-oxygen flame.
 echemdbSchemaVersion: 0.12.0

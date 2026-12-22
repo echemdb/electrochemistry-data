@@ -75,6 +75,7 @@ system:
           - Before each experiment, electropolished in 66% H3PO4 for 10 s at 3 V against a Cu counter electrode, then rinsed with water.
       source:
         supplier: Icryst
+      description: Stepped surface. Terraces of (100) orientation, 5 atoms wide, separated by (111) steps. Orientation accuracy 0.5°.
   electrochemicalCell:
     type: three-electrode cell
     preparationProcedure:

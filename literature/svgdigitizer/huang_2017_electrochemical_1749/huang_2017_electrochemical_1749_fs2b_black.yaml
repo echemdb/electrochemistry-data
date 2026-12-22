@@ -48,6 +48,7 @@ system:
       material: Pt
       source:
         supplier: ALS Japan
+      description: Coiled Pt wire (ALS Japan).
     - name: RE
       function: reference electrode
       material: Hg/HgO
@@ -67,4 +68,5 @@ system:
           - Mechanically and electrochemically polished, diluted acid rinsing.
       source:
         supplier: MTI Corp.
+      description: Crystal quality checked by X-ray diffraction, cyclic voltammetry and linear sweep voltammetry.
 echemdbSchemaVersion: 0.12.0

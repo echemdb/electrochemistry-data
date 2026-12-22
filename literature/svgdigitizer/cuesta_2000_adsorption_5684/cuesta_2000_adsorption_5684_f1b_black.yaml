@@ -46,6 +46,7 @@ system:
         steps:
           - Annealed in a hydrogen flame for 6 min.
           - Cooled down in nitrogen stream.
+      description: Oriented to better than 1°. Freshly prepared, thermally reconstructed surface.
       comment: The paper describes only the STM setup, in which two Pt wires served as counter and reference electrode. It does not say whether the CVs were recorded in the same cell, so the counter and reference electrode are left out.
 source:
   citationKey: cuesta_2000_adsorption_5684

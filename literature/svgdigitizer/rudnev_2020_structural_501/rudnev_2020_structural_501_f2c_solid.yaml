@@ -49,6 +49,7 @@ system:
         type: polished bead
       source:
         manufacturer: homemade
+      description: Half-bead electrode with a miscut below 0.1°.
   electrolyte:
     components:
       - name: BMPyr-TFSI

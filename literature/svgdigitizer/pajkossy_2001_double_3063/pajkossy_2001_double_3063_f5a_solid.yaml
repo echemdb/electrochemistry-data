@@ -25,6 +25,7 @@ system:
           - Transferred to the electrochemicalCell with water protecting the surface.
       source:
         supplier: MaTecK
+      description: Platinum wire attached to the rear for mounting.
   electrolyte:
     components:
       - concentration:

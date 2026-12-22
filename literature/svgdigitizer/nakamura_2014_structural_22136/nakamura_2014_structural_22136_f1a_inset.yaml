@@ -23,6 +23,7 @@ system:
         type: sphere
       source:
         supplier: Surface Preparation Laboratory
+      description: Cut within 0.1 degree.
   electrolyte:
     components:
       - concentration:

@@ -54,6 +54,7 @@ system:
           - https://doi.org/10.1016/0022-0728(86)90237-8
       source:
         manufacturer: homemade
+      description: High-quality Pt(111) with a defect density well below 1 %.
   electrolyte:
     type: aqueous
     components:

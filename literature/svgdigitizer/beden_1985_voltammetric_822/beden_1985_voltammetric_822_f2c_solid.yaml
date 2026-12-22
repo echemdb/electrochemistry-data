@@ -77,5 +77,5 @@ system:
         steps:
           - Oriented surface polished with fine alumina down to 0.05 µm.
           - Rinsed with ultrapure water and transfered protected by a water droplet.
-          - Rinsed with ultrapure water and transfered protected by a water droplet.
+      description: Oriented plane perpendicular to the cylinder axis.
 echemdbSchemaVersion: 0.12.0
