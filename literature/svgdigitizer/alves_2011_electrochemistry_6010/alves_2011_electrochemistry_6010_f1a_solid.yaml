@@ -26,11 +26,6 @@ system:
           - Oxygen adsorption/desorption cycles followed by final annealing to about 1750 K to remove residual oxygen.
           - Surface checked by STM (terraces 20-200 nm wide) and AES (contaminations below 0.01 ML).
           - Transferred into a pre-chamber filled with clean N2 to ambient pressure and contacted from below by the flow cell.
-      shape:
-        height:
-          unit: mm
-          value: 2
-        type: hat shaped
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.

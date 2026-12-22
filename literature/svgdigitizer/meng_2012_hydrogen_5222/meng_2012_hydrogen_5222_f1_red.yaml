@@ -7,7 +7,15 @@ system:
       function: counter electrode
       source:
         supplier: Goodfellow
+        purity:
+          value: 99.99
+          unit: pct
       material: Pt
+      shape:
+        diameter:
+          value: 0.1
+          unit: mm
+        type: wire
     - name: RE
       function: reference electrode
       source:
@@ -30,11 +38,11 @@ system:
       comment: The publication does not state the type of the Au electrode.
       material: Au
       shape:
-        type: micro-electrode
+        type: disk
         diameter:
-          value: 0.01
-          unit: mm
-          comment: Nominal diameter of the Au micro-wire used to fabricate the micro-electrode. The electrode radius was calibrated with ferrocene, but the calibrated value is not reported.
+          value: 0.00092
+          unit: cm
+          comment: Twice the calibrated radius of 4.6 x 10-4 cm given in Table 1 on p. 5. The gold micro-wire had a diameter of 0.01 mm (p. 2).
       source:
         manufacturer: homemade
         comment: The electrode was fabricated from a gold micro-wire (Goodfellow, UK, diameter 0.01 mm, purity >99.99 %).

@@ -36,11 +36,6 @@ system:
       function: working electrode
       material: Au
       crystallographicOrientation: '100'
-      shape:
-        type: cylinder
-        length:
-          value: 0.4
-          unit: cm
       preparationProcedure:
         steps:
           - flame annealed in a propane flame

@@ -69,16 +69,16 @@ system:
         type: coiled wire
       source:
         purity:
-          grade: 4N
+          value: 99.99
+          unit: pct
     - name: WE
       function: working electrode
       type: single crystal
       material: Pt
       crystallographicOrientation: '111'
       source:
-        purity:
-          grade: 4N
         manufacturer: homemade
+        comment: The bead (2 to 3 mm diameter) was made by melting a Pt wire (0.5 mm diameter, 99.99 %).
       preparationProcedure:
         steps:
           - Flame-annealed and immediately transferred to a stream of H2 + Ar.
@@ -87,4 +87,6 @@ system:
           - Contacted with 0.1 M HClO4 at 0.1 V vs. RHE.
           - Held at 0 V for 1 min intercalated with two or three potential cycles between 0.05 V and 0.8 V (or 0.9 V) at 50 mV/s.
       description: Prepared from a small Pt bead (2-3 mm diameter) obtained by melting 0.5 mm Pt wire. Orientation selected using the facets within +-3 min of arc. Bead fixed, cut and polished.
+      shape:
+        type: bead
 echemdbSchemaVersion: 0.12.0

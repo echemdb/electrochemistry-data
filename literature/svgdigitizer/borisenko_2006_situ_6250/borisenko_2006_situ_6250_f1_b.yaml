@@ -46,6 +46,8 @@ system:
       description: Au(111) film on mica.
       source:
         supplier: Molecular Imaging
+      shape:
+        type: film on mica
   electrolyte:
     components:
       - name: BMPyr-TFSI

@@ -24,6 +24,7 @@ system:
         height:
           unit: mm
           value: 4
+        type: cylinder
       description: A gold wire was attached to the rear for mounting.
   electrolyte:
     components:

@@ -35,6 +35,8 @@ system:
     - name: CE
       function: counter electrode
       material: Pt
+      shape:
+        type: wire
     - name: WE
       function: working electrode
       type: single crystal

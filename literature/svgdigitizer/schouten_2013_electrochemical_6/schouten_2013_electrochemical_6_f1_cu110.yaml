@@ -58,6 +58,8 @@ system:
     - name: CE
       function: counter electrode
       material: Au
+      shape:
+        type: wire
     - name: RE
       function: reference electrode
       type: RHE
@@ -77,6 +79,8 @@ system:
       source:
         supplier: Icryst
       description: Orientation accuracy 0.5°.
+      shape:
+        type: bead
   electrochemicalCell:
     type: three-electrode cell
     preparationProcedure:

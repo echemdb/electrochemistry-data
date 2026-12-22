@@ -30,6 +30,11 @@ system:
           - Electrolyte contact made at 0.1 V under potential control.
       source:
         manufacturer: homemade
+      shape:
+        diameter:
+          value: 2.1
+          unit: mm
+        type: bead
   electrolyte:
     components:
       - concentration:

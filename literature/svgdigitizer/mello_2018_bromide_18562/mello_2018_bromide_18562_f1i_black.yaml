@@ -7,7 +7,7 @@ system:
       function: counter electrode
       material: Pt
       shape:
-        type: wire
+        type: coil
       preparationProcedure:
         steps:
           - Flame annealed for cleaning.
@@ -23,6 +23,12 @@ system:
       material: Pt
       source:
         manufacturer: homemade
+      shape:
+        diameter:
+          value: 2
+          unit: mm
+        comment: Given as ca. 2 mm.
+        type: bead
   electrolyte:
     components:
       - name: NaOH

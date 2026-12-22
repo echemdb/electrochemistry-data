@@ -16,8 +16,6 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Au
-      shape:
-        type: polished bead
       source:
         manufacturer: homemade
         comment: Made by a modified Clavilier method.

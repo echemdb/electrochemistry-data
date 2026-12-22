@@ -55,4 +55,9 @@ system:
         manufacturer: homemade
         comment: Spherical single crystal prepared by melting a wire, oriented by an optical method using its (111) facets, cut and polished.
       description: Final orientation within three minutes of the nominal one. Embedded in epoxy resin in two stages.
+      shape:
+        diameter:
+          value: 1.8
+          unit: mm
+        type: bead
 echemdbSchemaVersion: 0.12.0

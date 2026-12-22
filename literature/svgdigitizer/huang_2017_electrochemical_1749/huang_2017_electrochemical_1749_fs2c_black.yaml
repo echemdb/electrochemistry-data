@@ -49,6 +49,8 @@ system:
       source:
         supplier: ALS Japan
       description: Coiled Pt wire (ALS Japan).
+      shape:
+        type: coil
     - name: RE
       function: reference electrode
       material: Hg/HgO
@@ -70,5 +72,12 @@ system:
           - Rinsed with deionized water and 0.1 mM HClO4 immediately afterwards.
       source:
         supplier: MTI Corp.
+        purity:
+          value: 99.99
+          unit: pct
       description: Crystal quality checked by X-ray diffraction, cyclic voltammetry and linear sweep voltammetry.
+      shape:
+        diameter:
+          value: 10
+          unit: mm
 echemdbSchemaVersion: 0.12.0

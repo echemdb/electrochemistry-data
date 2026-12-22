@@ -84,6 +84,10 @@ system:
       material: Pt
       shape:
         type: coiled wire
+      source:
+        purity:
+          value: 99.99
+          unit: pct
     - name: WE
       function: working electrode
       type: single crystal
