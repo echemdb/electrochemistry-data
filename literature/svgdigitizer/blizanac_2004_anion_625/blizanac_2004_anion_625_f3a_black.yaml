@@ -48,6 +48,8 @@ system:
         unit: cm2
       type: single crystal
       description: Miscut < 0.1 deg.
+  electrochemicalCell:
+    type: X-ray electrochemical cell
 source:
   citationKey: blizanac_2004_anion_625
   url: https://doi.org/10.1021/jp036483l

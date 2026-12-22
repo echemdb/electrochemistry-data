@@ -55,6 +55,14 @@ system:
         purity:
           grade: ultrapure
     type: aqueous
+  electrochemicalCell:
+    type: two-compartment three electrode all-glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 source:
   citationKey: gomez-marin_2012_pt-111_558
   url: https://doi.org/10.1016/j.electacta.2012.04.066

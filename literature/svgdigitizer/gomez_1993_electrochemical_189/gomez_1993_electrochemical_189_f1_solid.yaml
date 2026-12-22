@@ -62,7 +62,8 @@ system:
       preparationProcedure:
         steps:
           - Cleaned by heating in a gas + oxygen flame.
-          - Cooled in air down to 200-300 °C and then protected with a droplet of water in equilibrium with air.
+          - Cooled in air down to 200-300 °C.
+          - Protected with a droplet of water in equilibrium with air.
           - Stabilized by a few cycles up to 0.9 V.
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 211, as printed (ref. 1), Clavilier, El Achi, Petit, Rodes, Zamakhchari, J. Electroanal. Chem. 295 (1990) 333 (ref. 3, https://doi.org/10.1016/0022-0728(90)85026-2), Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. 205 (1986) 267 (ref. 12, https://doi.org/10.1016/0022-0728(86)90237-8) and Clavilier, El Achi, Rodes, Chem. Phys. 141 (1990) 1 (ref. 13, https://doi.org/10.1016/0301-0104(90)80014-o).
 echemdbSchemaVersion: 0.12.0

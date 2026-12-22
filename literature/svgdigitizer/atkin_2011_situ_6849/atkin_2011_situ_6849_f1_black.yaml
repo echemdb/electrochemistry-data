@@ -92,6 +92,23 @@ system:
     type: ionic liquid
   atmosphere:
     type: glovebox
+  electrochemicalCell:
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: polytetrafluoroethylene
+            description: Called Teflon in the paper.
+      - name: O-ring
+        type: seal
+        description: Sits between the cell body and the gold substrate.
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
+    cellDescription: The cell is clamped onto the substrate of the working electrode.
 source:
   citationKey: atkin_2011_situ_6849
   url: https://doi.org/10.1039/c0cp02846k

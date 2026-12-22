@@ -81,6 +81,21 @@ system:
         proportion:
           value: 100
           unit: volume percent
+  electrochemicalCell:
+    type: glass cell
+    cellDescription: Standard electrochemical cell with a three-electrode assembly. The single-crystal electrode was used in the hanging meniscus configuration.
+    preparationProcedure:
+      steps:
+        - All glassware was cleaned in an acidic solution of potassium permanganate overnight.
+        - The glassware was rinsed with an acidic solution of hydrogen peroxide.
+        - The glassware was rinsed repeatedly with ultrapure water.
+        - The glassware was boiled with ultrapure water.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 source:
   citationKey: chen_2024_deconvolution_4958
   url: https://doi.org/10.1021/acs.jpclett.4c01056

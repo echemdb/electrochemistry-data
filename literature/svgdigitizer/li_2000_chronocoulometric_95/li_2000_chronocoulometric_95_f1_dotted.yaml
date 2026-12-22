@@ -86,6 +86,17 @@ system:
     ph:
       value: 3
     type: aqueous
+  electrochemicalCell:
+    type: three-electrode glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+      - name: salt bridge
+        type: salt bridge
+        description: Filled with saturated KCl solution. Connects the SCE to the electrolyte.
 source:
   citationKey: li_2000_chronocoulometric_95
   url: https://doi.org/10.1016/S0022-0728(00)00199-6

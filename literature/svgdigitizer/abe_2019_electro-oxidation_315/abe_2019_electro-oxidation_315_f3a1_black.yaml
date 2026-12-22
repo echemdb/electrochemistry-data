@@ -72,4 +72,7 @@ system:
         type: bead
       source:
         manufacturer: homemade
+  electrochemicalCell:
+    type: three-compartment electrochemical cell
+    cellDescription: The reference and the counter electrode each have their own side compartment. A curved tube leads from the reference compartment to a point just below the crystal. Measured in the hanging meniscus configuration.
 echemdbSchemaVersion: 0.12.0
