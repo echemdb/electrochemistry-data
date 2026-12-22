@@ -60,8 +60,10 @@ system:
       crystallographicOrientation: '41,39,39'
       preparationProcedure:
         steps:
-          - Annealing in a hydrogen/air flame.
-          - Quenched in hydrogen-bubbled water under an argon atmosphere.
+          - Made according to Clavilier's method.
+          - Oriented by Back-Laue X-ray diffraction and cut by spark erosion.
+          - Polished and annealed.
+          - Quenched in water bubbled with argon.
         references:
           - https://doi.org/10.1016/0022-0728(92)80430-c
       source:

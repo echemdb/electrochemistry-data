@@ -36,6 +36,10 @@ system:
       shape:
         type: sheet
       comment: The potentials are given against Zn/Zn2+, but the electrolyte of this curve contains no zinc salt.
+      preparationProcedure:
+        steps:
+          - Polished before each measurement to get a surface without oxide.
+          - Done in a glove box under nitrogen with less than 0.5 ppm water and oxygen.
     - name: WE
       function: working electrode
       type: single crystal
@@ -43,7 +47,8 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Annealed in a furnace in air at 960°C for 2h.
+          - Annealed in a furnace (Carbolite CWF 1200) at 960 °C for 2 hours before each measurement to obtain a thermally reconstructed surface.
+          - After each measurement rinsed with acetone and ultra-high purity water, submerged in concentrated nitric acid for about 1-2 hours to remove zinc and IL remnants, and rinsed again with UHP water.
       shape:
         diameter:
           unit: mm

@@ -55,10 +55,12 @@ system:
       material: Pt
       preparationProcedure:
         steps:
-          - Annealed in hydrogen/oxygen flame
-          - subsequently cooled in air down to 473 K
-          - protected with water
-          - immediately transferred into the electrochemical cell.
+          - Orientation determined by laser beam reflection from the crystal facets.
+          - Mechanically polished with successively finer diamond pastes down to 0.25 µm (accuracy < 0.2°).
+          - Treated in a hydrogen/oxygen flame for two hours to remove polishing damage.
+          - Heated to 1450 K in an infrared image furnace filled with hydrogen and gradually cooled to 473 K, where the gas was exchanged to Ar.
+          - Placed in ultrapure water (18.2 MOhm cm, Milli-Q, Merck Millipore).
+          - Transferred carefully and immediately into the cell, covered with ultrapure water.
         comment: Preparation described in Inukai et al., J. Am. Chem. Soc. 135 (2013) 1476 (ref. 15, https://doi.org/10.1021/ja309886p), Itaya, Prog. Surf. Sci. 58 (1998) 121 (ref. 20, https://doi.org/10.1016/S0079-6816(98)00022-7), Wakisaka, Ohkanda, Yoneyama, Uchida, Watanabe, Chem. Commun. (2005) 2710 (ref. 21, https://doi.org/10.1039/b503148f), Wakisaka et al., Langmuir 26 (2010) 9191 (ref. 22, https://doi.org/10.1021/la101330x) and Furuya, Koide, Surf. Sci. 220 (1989) 18 (ref. 23, https://doi.org/10.1016/0039-6028(89)90460-3).
       shape:
         diameter:

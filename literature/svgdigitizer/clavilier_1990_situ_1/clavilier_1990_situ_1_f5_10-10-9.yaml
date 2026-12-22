@@ -46,9 +46,10 @@ system:
       crystallographicOrientation: '10 10 9'
       preparationProcedure:
         steps:
-          - heating in a gas flame
-          - cooling in air to 300-200 °C
-          - protecting the surface with a droplet of ultrapure water
+          - Flame annealed at nearly 1300 °C for 30 min after polishing.
+          - Heated in a gas flame and cooled in air to 300-200 °C.
+          - Surface protected by a droplet of ultrapure water formed in a stream of ultrapure water.
+          - Put in capillary contact with the deaerated electrolyte at a controlled potential.
         comment: Preparation described in Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. 205 (1986) 267 (ref. 4, https://doi.org/10.1016/0022-0728(86)90237-8) and Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 14, https://doi.org/10.1016/s0022-0728(79)80022-4).
       source:
         manufacturer: homemade

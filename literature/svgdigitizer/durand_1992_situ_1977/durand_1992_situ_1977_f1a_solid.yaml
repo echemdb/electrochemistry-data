@@ -24,7 +24,8 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - Annealed in an H2-O2 flame.
+          - Cleaned in the flame of a H2-O2 blow pipe.
+          - Covered with a droplet of high purity (18 MOhm cm) water.
         references:
           - https://doi.org/10.1016/s0022-0728(79)80022-4
   electrolyte:

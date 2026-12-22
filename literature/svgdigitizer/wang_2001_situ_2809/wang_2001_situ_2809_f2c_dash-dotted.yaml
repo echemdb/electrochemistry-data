@@ -47,9 +47,11 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - Preparation was performed in UHV.
-          - Sputtered with 1 keV Ar ions at room temperature. Then five cycles of oxygen adsorption and desorption.
-          - Flash annealed in UHV at 1400 °C.
+          - Sputtered in UHV at room temperature with 1 keV Ar ions.
+          - Five cycles of oxygen adsorption/desorption to remove carbon.
+          - Flash annealed in UHV at 1400 °C to remove residual oxygen.
+          - Cooled in vacuum and transferred through an Ar-filled glovebox into the electrolyte.
+          - Protected by a solution drop or by adsorbed CO (desorbed in the first oxidation cycle) during mounting in the cell.
         references:
           - https://doi.org/10.1016/0039-6028(75)90409-4
       description: Miscut from the (0001) face corrected to better than 0.1 deg. Bulk mosaic width 0.05 deg.

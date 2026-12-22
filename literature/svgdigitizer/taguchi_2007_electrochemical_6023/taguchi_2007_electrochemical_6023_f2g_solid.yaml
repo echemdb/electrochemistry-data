@@ -81,10 +81,10 @@ system:
         manufacturer: homemade
       preparationProcedure:
         steps:
-          - flame-annealing
-          - cooling in a gas stream of H2/Ar
-          - quenching with ultra-pure water saturated by with H2/Ar gas
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - Flame-annealed and immediately transferred to a stream of H2 + Ar.
+          - Cooled in this stream and quenched with ultra-pure water saturated with H2 + Ar at around 200-300 °C.
+          - Protected with a droplet of ultra-pure water during transfer to the cell.
+          - Contacted with 0.1 M HClO4 at 0.1 V vs. RHE.
+          - Held at 0 V for 1 min intercalated with two or three potential cycles between 0.05 V and 0.8 V (or 0.9 V) at 50 mV/s.
       description: Prepared from a small Pt bead (2-3 mm diameter) obtained by melting 0.5 mm Pt wire. Orientation selected using the facets within +-3 min of arc. Bead fixed, cut and polished. Stepped surface Pt(S)[4(111)x(111)].
 echemdbSchemaVersion: 0.12.0

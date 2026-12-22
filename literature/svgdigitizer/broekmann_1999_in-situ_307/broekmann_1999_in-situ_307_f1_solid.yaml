@@ -50,8 +50,6 @@ system:
           - Polished mechanically with diamond paste of different grain sizes down to 0.25 µm.
           - Electropolished in 50% orthophosphoric acid at 2 V against a platinum foil for about 40 s to remove copper oxide.
           - Protected by a drop of purged electrolyte after electropolishing.
-        references:
-          - https://doi.org/10.1021/la00006a060
       description: Surface orientation within 0.5 deg of the (111) plane.
   electrochemicalCell:
     comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).

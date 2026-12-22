@@ -41,7 +41,10 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Flame annealing with butane flame
+          - Film evaporated in a home-built chamber onto an optically polished c-cut sapphire sheet of 50 µm thickness (Kyburz).
+          - Kept at 600 °C in a tube oven after the evaporation.
+          - A new film was used for each assembly and annealed in a butane flame.
+          - Mounted into the calorimeter under Ar.
       shape:
         type: film on sapphire
         height:

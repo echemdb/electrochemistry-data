@@ -38,9 +38,11 @@ system:
       crystallographicOrientation: '111'
       preparationProcedure:
         steps:
-          - Inductively heated in a mixed 3% hydrogen / argon atmosphere at 1100 K for 10 min.
-          - Cooled slowly in that atmosphere.
-          - Covered with a droplet of MilliQ water.
+          - Annealed by inductive heating for 10 min at ca. 1100 K in an argon-hydrogen flow (3% hydrogen).
+          - Cooled slowly to room temperature in the same flow and immediately covered by a droplet of water.
+          - Embedded into the rotating disk electrode (RDE) and transferred into a three-compartment cell.
+          - Immersed at 0.27 V in O2-saturated solution and cycled five times between 0.07 and 1.05 V before the ORR curve.
+          - CVs recorded afterwards in argon-purged solution.
   electrochemicalCell:
     type: standard three-compartment electrochemical cell
     cellDescription: The working electrode is mounted in a rotating disk electrode.

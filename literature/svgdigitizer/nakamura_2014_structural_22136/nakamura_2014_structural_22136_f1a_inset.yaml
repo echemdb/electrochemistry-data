@@ -14,8 +14,9 @@ system:
       material: Ag
       preparationProcedure:
         steps:
-          - Etched with chromic acid.
-          - Annealed in H2/Ar at 700 K in an inductively heated furnace.
+          - Etched in chromic acid solution.
+          - Annealed to 700 K in H2 + Ar using an induction heating furnace (AMBRELL).
+          - Annealed surface protected with ultrapure water and transferred to the electrochemical cell.
       shape:
         diameter:
           unit: mm

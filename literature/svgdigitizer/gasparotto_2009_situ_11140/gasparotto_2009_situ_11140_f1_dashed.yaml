@@ -16,6 +16,9 @@ system:
       material: Pt
       shape:
         type: wire
+      preparationProcedure:
+        steps:
+          - Heated in a hydrogen flame to remove organic contaminations.
     - name: RE
       function: reference electrode
       material: Pt
@@ -23,6 +26,9 @@ system:
         type: wire
       type: pseudo-reference
       comment: Named "Pt quasi reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Heated in a hydrogen flame to remove organic contaminations.
     - name: WE
       function: working electrode
       type: highly oriented thin film
@@ -39,6 +45,9 @@ system:
           comment: Film thickness.
       source:
         supplier: Agilent Technologies
+      preparationProcedure:
+        steps:
+          - Carefully heated in a hydrogen flame prior to use.
   electrolyte:
     components:
       - name: BMPyr-TFSI

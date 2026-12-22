@@ -19,7 +19,7 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - The Au electrode was prepared by flame annealing.
+          - Flame annealed before experiments.
   electrolyte:
     components:
       - concentration:

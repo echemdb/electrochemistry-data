@@ -21,8 +21,10 @@ system:
       material: Ag
       preparationProcedure:
         steps:
-          - Ag surface prepared with NaCN/H2O2 etching.
-          - Annealing in an H2 flame under Ar.
+          - Chemically etched with NaCN + H2O2 solutions.
+          - Hydrogen flame annealed under a gentle Ar stream.
+          - Transferred with a drop of ultrapure water to the electrochemical cell.
+          - Immersed into the Ar-purged electrolyte under potential control at a potential below the pzc.
         references:
           - https://doi.org/10.1039/b110843n
       source:
