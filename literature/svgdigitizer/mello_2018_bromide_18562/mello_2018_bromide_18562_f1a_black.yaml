@@ -41,6 +41,14 @@ system:
           unit: mol / l
       - name: H2O
         type: solvent
+        preparationProcedure:
+          steps:
+            - Purified with an Elga PureLab Ultra system.
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
       - name: KClO4
         type: salt
         chemicalIdentifiers:

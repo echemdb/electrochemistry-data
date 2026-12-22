@@ -50,6 +50,11 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
     ph:
       value: 1.1
     type: aqueous

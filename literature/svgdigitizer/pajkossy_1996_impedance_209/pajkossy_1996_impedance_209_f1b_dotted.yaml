@@ -41,6 +41,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
       - concentration:
           unit: mol / l
           value: 0.1

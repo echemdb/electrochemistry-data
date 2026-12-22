@@ -5,11 +5,6 @@ system:
     components:
       - name: H2O
         type: solvent
-        preparationProcedure:
-          steps:
-            - Purified with a Milli-Q system.
-        purity:
-          grade: ultrapure
       - name: H2SO4
         type: acid
         source:

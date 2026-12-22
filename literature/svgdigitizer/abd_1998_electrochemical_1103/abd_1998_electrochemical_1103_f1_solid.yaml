@@ -47,6 +47,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Doubly distilled.
     type: aqueous
 source:
   citationKey: abd_1998_electrochemical_1103

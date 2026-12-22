@@ -41,8 +41,9 @@ system:
     components:
       - name: H2O
         type: solvent
-        purity:
-          grade: triply distilled
+        preparationProcedure:
+          steps:
+            - Triply distilled.
       - name: NaOH
         type: base
         concentration:
