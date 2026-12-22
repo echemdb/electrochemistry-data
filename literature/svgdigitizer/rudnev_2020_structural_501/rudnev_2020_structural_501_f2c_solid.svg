@@ -71,7 +71,7 @@
          sodipodi:role="line"
          id="tspan18408"
          x="1340.7773"
-         y="5557.1953">E2: 1 V vs. Ag/AgCl</tspan></text>
+         y="5557.1953">E2: 1 V vs. Ag/AgCl-3.4M</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="m 1320.3538,5415.7156 62.0134,141.4797"
@@ -88,7 +88,7 @@
          sodipodi:role="line"
          id="tspan16622"
          x="366.38672"
-         y="5575.0195">E1: -1.5 V vs. Ag/AgCl</tspan></text>
+         y="5575.0195">E1: -1.5 V vs. Ag/AgCl-3.4M</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 701.08594,5575.0195 663.95215,5415.0967"
