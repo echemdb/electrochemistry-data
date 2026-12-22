@@ -37,7 +37,7 @@ system:
       type: poly crystal
       crystallographicOrientation: poly
       material: Au
-      description: The electrode area was determined from ferrocene voltammetry (Randles-Sevcik equation), but no value is reported.
+      description: Electrode area determined with the Randles-Sevcik equation from CVs of 5 mM ferrocene / 0.1 M TBAPF6 / acetonitrile.
   electrolyte:
     components:
       - name: PMPyr-TFSI

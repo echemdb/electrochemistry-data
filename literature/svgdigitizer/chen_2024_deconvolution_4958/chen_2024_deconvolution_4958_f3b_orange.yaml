@@ -49,6 +49,7 @@ system:
           - https://doi.org/10.1016/0022-0728(86)90237-8
       source:
         supplier: MaTecK
+      description: Stepped surface Pt(s)-[n(100)x(111)] with n = 10 atom wide (100) terraces and monatomic (111) steps.
   electrolyte:
     type: aqueous
     components:

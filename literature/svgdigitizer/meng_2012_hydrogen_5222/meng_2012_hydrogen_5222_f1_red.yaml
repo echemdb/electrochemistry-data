@@ -34,6 +34,7 @@ system:
       source:
         manufacturer: homemade
         comment: The electrode was fabricated from a gold micro-wire (Goodfellow, UK, diameter 0.01 mm, purity >99.99 %).
+      description: Microelectrode made from a gold micro-wire (diameter 0.01 mm) sealed in glass. The wire is connected with silver epoxy.
   electrolyte:
     components:
       - name: EMIm-TFSI

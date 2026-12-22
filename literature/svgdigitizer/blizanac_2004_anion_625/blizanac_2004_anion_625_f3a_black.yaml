@@ -54,6 +54,7 @@ system:
         value: 0.283
         unit: cm2
       type: single crystal
+      description: Miscut < 0.1 deg.
 source:
   citationKey: blizanac_2004_anion_625
   url: https://doi.org/10.1021/jp036483l

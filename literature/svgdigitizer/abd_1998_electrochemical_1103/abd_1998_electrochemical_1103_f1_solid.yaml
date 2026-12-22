@@ -26,6 +26,7 @@ system:
         value: 0.1256
       source:
         supplier: Koch light laboratories
+      description: Axially embedded in an araldite holder exposing a flat disc shaped surface.
   electrolyte:
     components:
       - concentration:

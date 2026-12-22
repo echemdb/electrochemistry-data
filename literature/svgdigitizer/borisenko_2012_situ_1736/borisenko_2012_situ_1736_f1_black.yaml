@@ -51,7 +51,6 @@ system:
         value: 0.3
         unit: cm2
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
-      description: Au(111) film on mica.
       shape:
         height:
           value: 300

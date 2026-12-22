@@ -69,4 +69,5 @@ system:
           - https://doi.org/10.1016/s0022-0728(79)80022-4
       source:
         manufacturer: homemade
+      description: Orientation re-checked by Back-Laue diffraction after polishing and annealing. Orientation within 1 deg.
 echemdbSchemaVersion: 0.12.0

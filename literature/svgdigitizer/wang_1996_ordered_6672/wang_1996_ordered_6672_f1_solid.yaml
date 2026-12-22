@@ -20,6 +20,7 @@ system:
         height:
           value: 3
           unit: mm
+      description: Oriented within 0.2 deg from the <110> crystallographic planes.
   electrolyte:
     components:
       - concentration:

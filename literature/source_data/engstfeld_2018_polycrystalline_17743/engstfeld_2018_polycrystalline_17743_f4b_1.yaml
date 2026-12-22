@@ -28,7 +28,6 @@ system:
       function: working electrode
       crystallographicOrientation: '100'
       type: single crystal
-      description: The geometric area in contact with the electrolyte corresponds to the diameter of the sample (6.0 mm).
       material: Cu
       preparationProcedure:
         steps:

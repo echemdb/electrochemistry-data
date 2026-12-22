@@ -41,6 +41,7 @@ system:
           - Inductively heated in a mixed 3% hydrogen / argon atmosphere at 1100 K for 10 min.
           - Cooled slowly in that atmosphere.
           - Covered with a droplet of MilliQ water.
+      description: CN-free Pt(111).
   electrochemicalCell:
     type: standard three-compartment electrochemical cell
 source:

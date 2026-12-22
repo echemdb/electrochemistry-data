@@ -25,6 +25,7 @@ system:
           - Ag crystal polished with fine emery paper and alumina.
           - Etched with cyanide and H2O2.
         comment: Preparation described in Jovicevic, Jovic, Despic, Electrochim. Acta 29 (1984) 1625 (ref. 18, https://doi.org/10.1016/0013-4686(84)89002-7), Jovic, Parsons, Jovic, J. Electroanal. Chem. 339 (1992) 327 (ref. 19, https://doi.org/10.1016/0022-0728(92)80461-c) and Jovic, Jovic, Drazic, J. Electroanal. Chem. 399 (1995) 197 (ref. 20).
+      description: Sealed in epoxy resin (EPON 828 + hardener TETA) so that only the disc surface was exposed to the solution.
   electrolyte:
     components:
       - concentration:

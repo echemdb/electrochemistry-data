@@ -80,4 +80,5 @@ system:
           - flame annealing in a butane torch, while glowing red hot for at least 30 s
           - cooling in Ar/H2 (ca. 40% H2) for 2 min
           - protecting surface with a drop of Ar/H2 saturated ultrapure water
+      description: Orientation accuracy <0.1 degrees and roughness <0.1 µm. A Pt wire (Goodfellow Cambridge Ltd., 99.99%) soldered to the back of the crystal made the electrical contact.
 echemdbSchemaVersion: 0.12.0

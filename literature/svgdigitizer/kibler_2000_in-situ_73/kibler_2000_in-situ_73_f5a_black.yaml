@@ -52,6 +52,7 @@ system:
         steps:
           - Annealed in hydrogen or bunsen burner flame.
           - Cooled down in H2 + N2 for 1 min.
+      description: Oriented to better than 1 degree and polished down to 0.03 µm (MaTecK).
 source:
   citationKey: kibler_2000_in-situ_73
   url: https://doi.org/10.1016/S0022-0728(00)00065-6

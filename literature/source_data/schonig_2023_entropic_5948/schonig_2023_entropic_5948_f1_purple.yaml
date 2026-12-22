@@ -33,7 +33,7 @@ system:
       function: working electrode
       crystallographicOrientation: '111'
       type: highly oriented thin film
-      description: Au(111)-textured thin film on 50 µm thick sapphire sheet
+      description: (111)-textured Au film (preferentially (111)-terminated domains) placed on a 25 µm LiTaO3 pyroelectric sensor with an additional 50 µm sapphire sheet in between.
       geometricElectrolyteContactArea:
         value: 0.196
         unit: cm2

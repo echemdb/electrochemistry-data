@@ -65,4 +65,5 @@ system:
         steps:
           - heating for 10 s in a gas-oxygen flame
           - cooled in a reductive atmosphere (H2+Ar)
+      description: Bead obtained by fusion and slow crystallization of a Pt wire, oriented by reflection of visible light on the (111) and (100) facets with a precision of about 3 min of arc. Stepped surface Pt(11,1,1) vicinal to the (100) pole in the [01-1] zone.
 echemdbSchemaVersion: 0.12.0

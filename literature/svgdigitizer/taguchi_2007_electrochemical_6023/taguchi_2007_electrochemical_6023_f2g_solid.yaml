@@ -86,4 +86,5 @@ system:
           - quenching with ultra-pure water saturated by with H2/Ar gas
         references:
           - https://doi.org/10.1016/0022-0728(86)90237-8
+      description: Prepared from a small Pt bead (2-3 mm diameter) obtained by melting 0.5 mm Pt wire. Orientation selected using the facets within +-3 min of arc. Bead fixed, cut and polished. Stepped surface Pt(S)[4(111)x(111)].
 echemdbSchemaVersion: 0.12.0

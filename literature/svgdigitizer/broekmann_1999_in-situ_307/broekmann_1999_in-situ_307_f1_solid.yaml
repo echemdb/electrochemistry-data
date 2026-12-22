@@ -52,6 +52,7 @@ system:
           - Protected by a drop of purged electrolyte after electropolishing.
         references:
           - https://doi.org/10.1021/la00006a060
+      description: Surface orientation within 0.5 deg of the (111) plane.
   electrochemicalCell:
     comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
 echemdbSchemaVersion: 0.12.0
