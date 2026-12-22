@@ -88,7 +88,7 @@ system:
     type: three-electrode cell
     preparationProcedure:
       steps:
-        - Boiled in ultra clean water.
+        - The cell and glassware were boiled in ultra clean water (Millipore MilliQ gradient A10 system, 18.2 MΩ cm) before each experiment.
     parts:
       - name: glass
         type: cell

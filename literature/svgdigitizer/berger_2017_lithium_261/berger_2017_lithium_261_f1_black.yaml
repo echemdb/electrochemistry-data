@@ -92,6 +92,16 @@ system:
         proportion:
           value: 100
           unit: volume percent
+  electrochemicalCell:
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: KelF
+            source:
+              manufacturer: homemade
+    cellDescription: The cell holds 150 µL.
 source:
   citationKey: berger_2017_lithium_261
   url: https://doi.org/10.1002/celc.201600730

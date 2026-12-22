@@ -93,6 +93,21 @@ system:
     type: glovebox
   electrochemicalCell:
     cellDescription: The Teflon cell is clamped over a Teflon-covered Viton O-ring onto the working electrode.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: polytetrafluoroethylene
+            description: Called Teflon in the paper.
+      - name: O-ring
+        type: seal
+        description: Sits between the cell body and the gold substrate.
+        components:
+          - name: core
+            material: Viton
+          - name: coating
+            material: Teflon
 source:
   citationKey: atkin_2014_structure_44
   url: https://doi.org/10.1016/j.molliq.2013.08.006

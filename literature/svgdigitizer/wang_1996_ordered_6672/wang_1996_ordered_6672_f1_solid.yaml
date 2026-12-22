@@ -64,6 +64,14 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
+    type: X-ray diffraction cell
+    cellDescription: The electrolyte forms a 10-20 µm thin layer between the electrode and the window.
+    parts:
+      - name: X-ray window
+        type: window
+        components:
+          - name: X-ray window
+            material: polypropylene
 source:
   citationKey: wang_1996_ordered_6672
   url: https://doi.org/10.1021/jp952938y

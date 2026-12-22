@@ -70,6 +70,21 @@ system:
           value: 100
           unit: volume percent
     type: aqueous
+  electrochemicalCell:
+    type: Kel-F cell
+    parts:
+      - name: cell
+        type: vessel
+        components:
+          - name: cell
+            material: Kel-F
+      - name: Luggin capillary
+        type: capillary
+    cellDescription: Hanging meniscus configuration. The cell was fitted with a Luggin capillary. The counter electrode was a Pt wire ring concentric to the working electrode.
+    preparationProcedure:
+      steps:
+        - Cleaned with a 1:1 mixture of 25% NH3 and 30% H2O2.
+        - Thoroughly rinsed and soaked with ultrapure water.
 source:
   citationKey: horswell_2004_comparative_10970
   url: https://doi.org/10.1021/la0483818

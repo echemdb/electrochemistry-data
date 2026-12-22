@@ -58,4 +58,6 @@ system:
 
         type: bead
       description: A second wire fused opposite the cut plane holds the electrode. Orientation better than 1 degree (X-ray, Bragg method). No holder or resin delimits the contact area.
+  electrochemicalCell:
+    cellDescription: No holder or resin delimited the electrode surface. The electrode was brought in contact with the solution by the dipping technique.
 echemdbSchemaVersion: 0.12.0
