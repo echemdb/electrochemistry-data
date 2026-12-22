@@ -40,6 +40,12 @@ system:
           cas: 7732-18-5
           smiles: O
     type: aqueous
+  atmosphere:
+    components:
+      - name: N2
+        type: gas
+    description: Purified nitrogen.
+    type: gas
 source:
   citationKey: jovic_1999_cyclic_247
   url: https://doi.org/10.1016/S1388-2481(99)00049-1

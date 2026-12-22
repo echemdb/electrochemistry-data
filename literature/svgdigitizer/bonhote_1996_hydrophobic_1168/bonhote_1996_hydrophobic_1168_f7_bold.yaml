@@ -51,13 +51,6 @@ system:
           manufacturer: homemade
         type: solvent
     type: ionic liquid
-  atmosphere:
-    type: inert chamber
-    components:
-      - name: Ar
-        type: gas
-        proportion:
-          value: 100
 source:
   citationKey: bonhote_1996_hydrophobic_1168
   url: https://doi.org/10.1021/ic951325x

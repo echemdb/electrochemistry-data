@@ -65,6 +65,7 @@ experimental:
       uncertainty:
         value: 1
         unit: deg_C
+      comment: The uncertainty is from the experimental section, which gives (20 ± 1) °C for most of the experiments.
   references:
     - https://doi.org/10.1016/0013-4686(76)85072-4
 echemdbSchemaVersion: 0.12.0

@@ -54,6 +54,12 @@ system:
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
+  atmosphere:
+    components:
+      - name: N2
+        type: gas
+    description: The UHV pre-chamber was separated from the main chamber and filled with clean N2 to ambient pressure.
+    type: gas
 source:
   citationKey: alves_2011_electrochemistry_6010
   url: https://doi.org/10.1039/C0CP01001D

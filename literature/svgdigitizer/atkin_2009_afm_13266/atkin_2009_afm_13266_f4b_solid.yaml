@@ -65,6 +65,12 @@ system:
             - Vacuum dried at 120 °C.
         type: solvent
     type: ionic liquid
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
+    description: Water and oxygen contents below 2 ppm.
 source:
   citationKey: atkin_2009_afm_13266
   url: https://doi.org/10.1021/jp9026755

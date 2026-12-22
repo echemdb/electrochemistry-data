@@ -49,6 +49,11 @@ system:
           - Annealed in a hydrogen flame for 1 min.
           - Quenched in ultrapure water.
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 1, https://doi.org/10.1016/s0022-0728(79)80022-4) and Honbo, Sugawara, Itaya, Anal. Chem. 62 (1990) 2424 (ref. 32, https://doi.org/10.1021/ac00221a003).
+  atmosphere:
+    components:
+      - name: Ar
+        type: gas
+    type: gas
 source:
   citationKey: sato_2006_effect_725
   url: https://doi.org/10.1016/j.elecom.2006.03.001

@@ -41,6 +41,8 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1021/jz401645c
+  atmosphere:
+    type: vacuum
 source:
   citationKey: motobayashi_2016_potential-dependent_14
   url: https://doi.org/10.1016/j.elecom.2016.01.018

@@ -52,7 +52,7 @@ system:
   electrolyte:
     components:
       - name: EMIm-FAP
-        comment: Named [EMIM]FAP in the paper.
+        comment: Named [EMIM]FAP in the paper. Stored in a closed bottle in a desiccator (Newcastle), in an Ar-filled glovebox with H2O and O2 contents below 2 ppm (OMNI-LAB from Vacuum Atmospheres, Clausthal) and in a N2-filled glovebox with H2O and O2 contents below 1 ppm (LABstar from MBRAUN GmbH, Marburg).
         chemicalIdentifiers:
           cas: 377739-43-0
           inchi: InChI=1S/C6F18P.C6H11N2/c7-1(8,9)4(16,17)25(22,23,24,5(18,19)2(10,11)12)6(20,21)3(13,14)15;1-3-8-5-4-7(2)6-8/h;4-6H,3H2,1-2H3/q-1;+1
@@ -64,6 +64,8 @@ system:
         source:
           supplier: MERCK
     type: ionic liquid
+  atmosphere:
+    type: glovebox
 source:
   citationKey: atkin_2014_structure_44
   url: https://doi.org/10.1016/j.molliq.2013.08.006

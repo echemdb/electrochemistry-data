@@ -58,6 +58,11 @@ system:
     preparationProcedure:
       references:
         - https://doi.org/10.1021/jp984145s
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
 source:
   citationKey: howlett_2006_electrochemistry_1483
   url: https://doi.org/10.1524/zpch.2006.220.10.1483

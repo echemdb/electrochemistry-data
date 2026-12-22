@@ -55,6 +55,7 @@ system:
         proportion:
           value: 100
         type: gas
+    description: O2 < 1 ppm and H2O < 2 ppm.
 source:
   citationKey: wen_2015_potential-dependent_6062
   url: https://doi.org/10.1002/anie.201501715

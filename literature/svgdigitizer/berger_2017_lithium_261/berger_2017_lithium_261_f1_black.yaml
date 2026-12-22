@@ -68,6 +68,11 @@ system:
           inchi: InChI=1S/C2F6NO4S2.Li/c3-1(4,5)14(10,11)9-15(12,13)2(6,7)8;/q-1;+1
         type: salt
     type: ionic liquid
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
 source:
   citationKey: berger_2017_lithium_261
   url: https://doi.org/10.1002/celc.201600730

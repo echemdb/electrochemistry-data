@@ -57,6 +57,12 @@ system:
     preparationProcedure:
       references:
         - https://doi.org/10.1016/j.jelechem.2010.11.019
+  atmosphere:
+    type: glovebox
+    components:
+      - name: Ar
+        type: gas
+    description: Filled with ultra-pure Ar (99.999%).
 source:
   citationKey: liu_2019_in-situ_11
   url: https://doi.org/10.1016/j.electacta.2019.04.066
