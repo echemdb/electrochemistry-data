@@ -44,6 +44,7 @@ system:
       source:
         supplier: Ingold
         model: Argenthal
+      comment: Named "Ingold "Argenthal" electrode (Ag/AgCl, KCl (3M))" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

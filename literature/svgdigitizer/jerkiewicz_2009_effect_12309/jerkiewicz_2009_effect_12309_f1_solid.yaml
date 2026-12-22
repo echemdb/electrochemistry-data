@@ -106,6 +106,7 @@ system:
       description: Pt/Pt-black electrode in its own compartment, with H2 bubbling through that compartment.
       source:
         manufacturer: homemade
+      material: Pt
     - name: CE
       function: counter electrode
       material: Pt

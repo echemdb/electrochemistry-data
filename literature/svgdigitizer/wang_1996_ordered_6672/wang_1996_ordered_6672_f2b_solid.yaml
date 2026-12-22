@@ -6,6 +6,7 @@ system:
     - name: RE
       function: reference electrode
       type: Ag/AgCl_3M
+      comment: Named "Ag/AgCl(3 M KCl)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

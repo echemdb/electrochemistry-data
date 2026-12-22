@@ -30,6 +30,12 @@ system:
         type: wire
       source:
         supplier: Alfa
+        purity:
+          value: 99.99
+          unit: pct
+      description: Its potential was calibrated versus the ferrocene/ferrocinium (Fc/Fc+) couple measured in the employed ILs and was sufficiently stable during the experiments.
+      type: pseudo-reference
+      comment: Named "platinum quasi-reference" in the paper.
     - name: WE
       function: working electrode
       type: highly oriented thin film

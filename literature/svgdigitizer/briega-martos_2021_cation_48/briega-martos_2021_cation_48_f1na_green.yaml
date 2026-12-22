@@ -10,7 +10,9 @@ system:
         type: coiled wire
     - name: RE
       function: reference electrode
-      type: RHE
+      type: Ag/AgCl-sat
+      description: Before every series of measurements its standard potential was determined against a Pt wire in an H2-saturated NaH2PO4/Na2HPO4 buffer solution of pH about 7. Its potential difference to a Pt wire in the H2-saturated working solution was then used to convert the potentials to the SHE and RHE scales.
+      comment: Named "Ag/AgCl, KCl (saturated) electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

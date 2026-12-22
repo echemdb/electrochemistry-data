@@ -45,6 +45,8 @@ system:
       function: reference electrode
       type: pseudo-reference
       material: Pt
+      description: Calibrated against the peaks of the Co polarization curve in 0.1 M NaOH (Fig. 1). The paper found it stable enough.
+      comment: Named "Pt pseudo-reference electrode" in the paper.
     - name: CE
       function: counter electrode
       material: Pt

@@ -20,7 +20,9 @@ system:
       function: reference electrode
       material: Pt
       shape:
-        type: wire, pseudo-reference
+        type: wire
+      type: pseudo-reference
+      comment: Named "Pt quasi reference electrode" in the paper.
     - name: WE
       function: working electrode
       type: highly oriented thin film

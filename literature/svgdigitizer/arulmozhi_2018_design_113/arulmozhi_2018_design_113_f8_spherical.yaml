@@ -55,6 +55,8 @@ system:
       function: reference electrode
       type: reversible hydrogen electrode
       material: Pt
+      shape:
+        type: mesh
     - name: CE
       function: counter electrode
       material: Pt

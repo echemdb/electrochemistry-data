@@ -24,9 +24,12 @@ system:
         type: wire
     - name: RE
       function: reference electrode
-      material: AgCl coated Ag wire
+      material: Ag
       shape:
-        type: wire, pseudo-reference
+        type: wire
+      description: Ag wire coated with AgCl, called quasi-reference electrode in the experimental section.
+      type: pseudo-reference
+      comment: Named "Ag/AgCl pseudo-reference electrode" in the paper.
     - name: WE
       function: working electrode
       type: single crystal

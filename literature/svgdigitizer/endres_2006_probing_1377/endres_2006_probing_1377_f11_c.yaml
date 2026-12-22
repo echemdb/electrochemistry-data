@@ -19,6 +19,8 @@ system:
       material: Pt
       shape:
         type: wire
+      description: Each experiment was also done with ferrocene added to the liquid, so that potentials can be given against the ferrocene/ferrocinium couple.
+      type: pseudo-reference
     - name: WE
       function: working electrode
       type: highly oriented thin film

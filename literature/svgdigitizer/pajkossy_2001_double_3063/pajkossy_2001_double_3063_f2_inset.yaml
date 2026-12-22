@@ -10,7 +10,8 @@ system:
         type: wire
     - name: RE
       function: reference electrode
-      type: RHE
+      type: SCE
+      comment: Named "saturated calomel electrode (SCE)" in the paper.
     - name: WE
       function: working electrode
       type: single crystal
