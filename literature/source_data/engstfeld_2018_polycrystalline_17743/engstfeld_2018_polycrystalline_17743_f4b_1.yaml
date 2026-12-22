@@ -15,9 +15,9 @@ system:
     - name: CE
       function: counter electrode
       crystallographicOrientation: poly
-      material: Au
+      material: Pt
       shape:
-        type: mesh
+        type: wire
     - name: RE
       function: reference electrode
       source:

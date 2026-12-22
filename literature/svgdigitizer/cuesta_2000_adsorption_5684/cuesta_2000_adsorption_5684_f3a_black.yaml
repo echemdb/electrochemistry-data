@@ -34,7 +34,7 @@ system:
       function: working electrode
       type: single crystal
       material: Au
-      crystallographicOrientation: '111'
+      crystallographicOrientation: '100'
       source:
         manufacturer: Mateck
       shape:

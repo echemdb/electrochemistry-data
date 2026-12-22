@@ -57,9 +57,9 @@ system:
       comment: Named "RHE" in the paper.
     - name: CE
       function: counter electrode
-      material: carbon
+      material: Pt
       shape:
-        type: rod
+        type: wire
     - name: WE
       function: working electrode
       type: single crystal
