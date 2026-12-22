@@ -72,6 +72,9 @@ system:
             - Purified with a Millipore Milli-Q system.
         purity:
           grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5

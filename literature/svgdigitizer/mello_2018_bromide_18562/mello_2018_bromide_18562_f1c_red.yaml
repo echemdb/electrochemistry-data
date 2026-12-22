@@ -38,6 +38,14 @@ system:
           smiles: '[Na+].[Na+].[O-]P(=O)(O)[O-]'
       - name: H2O
         type: solvent
+        preparationProcedure:
+          steps:
+            - Purified with an Elga PureLab Ultra system.
+        purity:
+          grade: ultrapure
+          totalIonConductivity:
+            value: 18.2
+            unit: MOhm cm
       - name: NaH2PO4
         type: salt
         chemicalIdentifiers:
