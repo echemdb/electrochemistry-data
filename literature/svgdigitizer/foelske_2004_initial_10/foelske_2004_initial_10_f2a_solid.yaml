@@ -49,14 +49,18 @@ system:
       comment: Named "Pt pseudo-reference electrode" in the paper.
       preparationProcedure:
         steps:
-          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Cleaned together with the STM cell before each measurement.
+          - Cleaned in a 2:1 mixture of concentrated H2SO4 and H2O2.
+          - Cleaned in concentrated HNO3.
           - Rinsed thoroughly with Millipore water.
     - name: CE
       function: counter electrode
       material: Pt
       preparationProcedure:
         steps:
-          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Cleaned together with the STM cell before each measurement.
+          - Cleaned in a 2:1 mixture of concentrated H2SO4 and H2O2.
+          - Cleaned in concentrated HNO3.
           - Rinsed thoroughly with Millipore water.
     - name: WE
       function: working electrode
