@@ -34,6 +34,11 @@ system:
           supplier: Fisher
           purity:
             grade: ACS Certified
+        preparationProcedure:
+          steps:
+            - Purified as described in the reference.
+          references:
+            - https://doi.org/10.1149/1.2108505
       - concentration:
           unit: mmol / l
           value: 1
@@ -76,9 +81,6 @@ system:
     ph:
       value: 11
     type: aqueous
-    preparationProcedure:
-      references:
-        - https://doi.org/10.1149/1.2108505
 source:
   citationKey: chen_1999_iodide_342
   url: https://doi.org/10.1016/S0022-0728(98)00437-9
