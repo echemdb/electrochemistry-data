@@ -76,7 +76,7 @@ system:
           supplier: Fluka
           purity:
             grade: '> 95%'
-        type: solute
+        type: acid
     type: ionic liquid
     preparationProcedure:
       steps:

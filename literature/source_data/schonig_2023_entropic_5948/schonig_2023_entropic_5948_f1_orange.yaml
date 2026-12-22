@@ -69,7 +69,7 @@ system:
           supplier: Merck
           purity:
             grade: suprapur
-        type: base
+        type: acid
     type: aqueous
   electrochemicalCell:
     type: electrochemical microcalorimetry cell

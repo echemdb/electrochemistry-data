@@ -44,7 +44,7 @@ system:
           unit: mmol / l
           value: 1
         name: KOH
-        type: salt
+        type: base
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'

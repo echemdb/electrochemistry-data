@@ -67,7 +67,7 @@ system:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
         concentration:
-          value: 0.001
+          value: 0.1
           unit: mol / l
         source:
           supplier: Merck
