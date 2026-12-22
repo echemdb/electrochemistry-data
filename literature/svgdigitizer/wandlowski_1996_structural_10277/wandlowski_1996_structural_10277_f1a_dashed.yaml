@@ -10,7 +10,10 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Electrodes were annealed and quenched in water. Measurements with hanging meniscus technique.
+          - Flame annealed before each experiment.
+          - Cooled in air for a short period and quenched in Milli-Q water.
+          - Transferred into the electrochemical cell with a protecting droplet of water adhering to the polished surface.
+          - Contacted with the electrolyte under potential control at -0.800 V vs. SCE.
       shape:
         diameter:
           value: 4

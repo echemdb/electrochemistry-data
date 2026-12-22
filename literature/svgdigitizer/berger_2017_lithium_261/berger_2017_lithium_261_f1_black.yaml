@@ -19,6 +19,10 @@ system:
         supplier: MaTecK GmbH
       shape:
         type: wire
+      preparationProcedure:
+        steps:
+          - Annealed in a hydrogen flame.
+          - Cooled slowly under flowing argon.
     - name: RE
       function: reference electrode
       material: Pt
@@ -28,6 +32,10 @@ system:
       shape:
         type: wire
       comment: Named "Pt quasi-reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Annealed in a hydrogen flame.
+          - Cooled slowly under flowing argon.
     - name: WE
       function: working electrode
       type: single crystal
@@ -35,7 +43,9 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Annealed in a hydrogen stream and slowly cooled in Argon.
+          - Annealed in a hydrogen flame.
+          - Cooled slowly under flowing argon.
+          - Kept and handled in an argon glove box.
       shape:
         diameter:
           unit: mm

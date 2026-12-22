@@ -20,7 +20,12 @@ system:
         height:
           value: 3
           unit: mm
+        type: disk
       description: Oriented within 0.2 deg from the <110> crystallographic planes.
+      preparationProcedure:
+        steps:
+          - Sputtered and annealed in vacuum.
+          - Transferred to an X-ray diffraction cell.
   electrolyte:
     components:
       - concentration:

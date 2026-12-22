@@ -21,8 +21,18 @@ system:
       material: Pt
       shape:
         type: wire
+        diameter:
+          value: 0.5
+          unit: mm
       source:
         supplier: Alfa Aesar
+        purity:
+          value: 99.99
+          unit: pct
+      preparationProcedure:
+        steps:
+          - Sonicated in acetone for 15 min directly before use.
+          - Heated to red glow in a hydrogen flame for a few minutes.
     - name: RE
       function: reference electrode
       material: Pt
@@ -38,6 +48,10 @@ system:
           unit: mm
         type: wire
       comment: Named "quasi-reference" in the paper.
+      preparationProcedure:
+        steps:
+          - Sonicated in acetone for 15 min directly before use.
+          - Heated to red glow in a hydrogen flame for a few minutes.
     - name: WE
       function: working electrode
       type: highly oriented thin film
@@ -53,8 +67,12 @@ system:
           value: 300
           unit: nm
           comment: Film thickness.
+        type: film on mica
       source:
         supplier: Agilent
+      preparationProcedure:
+        steps:
+          - Carefully heated in a H2 flame directly before use.
   electrolyte:
     components:
       - name: EMIm-FAP

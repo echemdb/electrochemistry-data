@@ -29,7 +29,8 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Electrochemical polishing and annealing in an H2 flame.
+          - Electrochemically polished.
+          - Flame annealed in hydrogen and cooled under a nitrogen atmosphere prior to each experiment.
       source:
         manufacturer: homemade
   electrolyte:

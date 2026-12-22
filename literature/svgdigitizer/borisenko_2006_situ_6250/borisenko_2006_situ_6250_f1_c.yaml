@@ -16,6 +16,9 @@ system:
       material: Pt
       shape:
         type: ring
+      preparationProcedure:
+        steps:
+          - Flame-cleaned in hydrogen before use to remove organic impurities.
     - name: RE
       function: reference electrode
       material: Pt
@@ -24,6 +27,9 @@ system:
       description: Its potential was referred to the ferrocene/ferrocinium redox couple and all potentials are given vs. ferrocene/ferrocinium.
       type: pseudo-reference
       comment: Named "Pt quasi-reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Flame-cleaned in hydrogen before use to remove organic impurities.
     - name: WE
       function: working electrode
       type: highly oriented thin film
@@ -35,10 +41,13 @@ system:
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       preparationProcedure:
         steps:
-          - Annealed at 350 °C for 4h under vacuum.
+          - Annealed at 350 °C for 4 h in a quartz ampule under vacuum.
+          - Carefully heated in a hydrogen flame prior to use.
       description: Au(111) film on mica.
       source:
         supplier: Molecular Imaging
+      shape:
+        type: film on mica
   electrolyte:
     components:
       - name: BMPyr-TFSI

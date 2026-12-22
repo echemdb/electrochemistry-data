@@ -43,7 +43,9 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Annealed in butane flame, cooled in an Ar atmosphere.
+          - Annealed in a butane flame.
+          - Left to cool to room temperature under Ar.
+          - Then moved to the electrochemical cell.
         comment: Preparation described in Clavilier, in Interfacial Electrochemistry (Ed. Wieckowski), Marcel Dekker (1999) 231 (ref. 50).
       shape:
         type: polished bead

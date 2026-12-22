@@ -47,7 +47,8 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Annealed at 350°C for 4h under vacuum in a quartz ampule.
+          - Annealed at 350 °C for 4 h in a quartz ampule under vacuum.
+          - Carefully heated in a hydrogen flame prior to use.
       description: Au(111) film on mica.
       source:
         supplier: Molecular Imaging

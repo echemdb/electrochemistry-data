@@ -49,6 +49,8 @@ system:
       source:
         supplier: ALS Japan
       description: Coiled Pt wire (ALS Japan).
+      shape:
+        type: coil
     - name: RE
       function: reference electrode
       material: Hg/HgO
@@ -65,8 +67,17 @@ system:
         unit: cm2
       preparationProcedure:
         steps:
-          - Mechanically and electrochemically polished, diluted acid rinsing.
+          - Polished with alumina slurries (0.3 µm, Struers) to a mirror-like finish.
+          - Electropolished in H3PO4/H2SO4 (130 mL 85% H3PO4, 20 mL 95% H2SO4, 60 mL water) at +2 A/cm2 for 1 s.
+          - Rinsed with deionized water and 0.1 mM HClO4 immediately afterwards.
       source:
         supplier: MTI Corp.
+        purity:
+          value: 99.99
+          unit: pct
       description: Crystal quality checked by X-ray diffraction, cyclic voltammetry and linear sweep voltammetry.
+      shape:
+        diameter:
+          value: 10
+          unit: mm
 echemdbSchemaVersion: 0.12.0

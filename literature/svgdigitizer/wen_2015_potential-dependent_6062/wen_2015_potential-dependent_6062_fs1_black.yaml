@@ -29,10 +29,12 @@ system:
       type: single crystal
       crystallographicOrientation: '111'
       material: Au
-      shape:
-        type: disk
       source:
         supplier: Mateck
+      preparationProcedure:
+        steps:
+          - Flame annealed in a butane flame before use.
+          - Immediately transferred into an Ar-filled glove box to avoid contamination.
   electrolyte:
     components:
       - name: BMPyr-TFSI

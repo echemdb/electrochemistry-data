@@ -19,14 +19,19 @@ system:
       material: Ag
       preparationProcedure:
         steps:
-          - Ag electrode polished mechanically with fine grade emery paper.
-          - rinsed with acetone and distiled water
+          - Polished successively with fine grade emery papers before each experiment.
+          - Rinsed with acetone and distilled water before dipping into the cell.
       geometricElectrolyteContactArea:
         unit: cm2
         value: 0.1256
       source:
         supplier: Koch light laboratories
+        purity:
+          value: 99.99
+          unit: pct
       description: Axially embedded in an araldite holder exposing a flat disc shaped surface.
+      shape:
+        type: disk
   electrolyte:
     components:
       - concentration:

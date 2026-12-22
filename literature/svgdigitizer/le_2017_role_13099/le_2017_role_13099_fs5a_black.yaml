@@ -54,6 +54,8 @@ system:
     - name: CE
       function: counter electrode
       material: Au
+      shape:
+        type: wire
     - name: RE
       function: reference electrode
       type: Hg/HgO

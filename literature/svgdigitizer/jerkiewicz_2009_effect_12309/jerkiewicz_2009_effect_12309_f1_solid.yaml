@@ -114,6 +114,9 @@ system:
         type: gauze
       source:
         supplier: Aesar
+        purity:
+          value: 99.998
+          unit: pct
       description: Surface area several times greater than that of the WE.
     - name: WE
       function: working electrode
@@ -126,6 +129,7 @@ system:
           uncertainty:
             value: 0.0002
             unit: cm
+        type: bead
       crystallographicOrientation: '111'
       geometricElectrolyteContactArea:
         value: 0.0431
@@ -136,10 +140,14 @@ system:
         comment: Determined in air. The authors estimate the uncertainty of the area in contact with the electrolyte to be 0.0005-0.0010 cm2.
       preparationProcedure:
         steps:
-          - Annealing the Pt(111) electrode in a H2/O2 flame. Cooling in Ar/H2 (2:1) gas atmosphere. Protecting the Pt(111) surface with droplet of high purity water.
+          - Polished with alumina (0.05 µm) to a mirror-like finish.
+          - Annealed in a hydrogen/oxygen flame and cooled in a 2:1 (volume) mixture of Ar and H2.
+          - Protected by a droplet of high purity water during transfer to the cell.
+          - Surface order and cleanliness verified by CV in 0.05 M H2SO4 (0.06-0.90 V vs RHE) before transfer with a droplet of H2SO4 to the Cu-containing cell.
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 38, https://doi.org/10.1016/s0022-0728(79)80022-4), Clavilier, J. Electroanal. Chem. 107 (1980) 211 (ref. 39, https://doi.org/10.1016/S0022-0728(79)80023-6), Hamelin, in Modern Aspects of Electrochemistry Vol. 16 (Eds. Bockris, Conway, White), Plenum Press (1985) (ref. 40) and Hamelin, Morin, Richer, Lipkowski, J. Electroanal. Chem. 285 (1990) 249 (ref. 41, https://doi.org/10.1016/0022-0728(90)87125-4).
       source:
         manufacturer: homemade
+        comment: Prepared by the Clavilier method and oriented by the Hamelin method.
       description: Bead-shaped crystal, cut to a (111) surface that is not a perfect circle.
   electrochemicalCell:
     type: glass cell

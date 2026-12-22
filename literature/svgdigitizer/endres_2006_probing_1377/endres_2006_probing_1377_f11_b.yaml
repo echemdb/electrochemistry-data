@@ -36,6 +36,7 @@ system:
           value: 300
           unit: nm
           comment: Film thickness.
+        type: film on mica
       source:
         supplier: Molecular Imaging
   electrolyte:

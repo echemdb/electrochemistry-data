@@ -21,12 +21,18 @@ system:
       material: Li
       shape:
         type: ring
+      preparationProcedure:
+        steps:
+          - Oxide film scraped off the surface with a knife.
     - name: RE
       function: reference electrode
       material: Li
       shape:
         type: wire
       type: Li/Li+
+      preparationProcedure:
+        steps:
+          - Oxide film scraped off the surface with a knife.
     - name: WE
       function: working electrode
       type: single crystal
@@ -34,13 +40,13 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Electrochemical polishing and flame annealing.
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - Electrochemically polished and flame annealed prior to each experiment.
+          - Quickly transferred into the glove box.
       shape:
-        type: disk
+        type: bead
       source:
         manufacturer: homemade
+        comment: Bead oriented and polished to expose the (111) surface.
   electrolyte:
     components:
       - name: EMIm-TFSI

@@ -8,6 +8,9 @@ system:
       material: Pt
       shape:
         type: coil
+      preparationProcedure:
+        steps:
+          - Flame annealed for cleaning.
     - name: RE
       function: reference electrode
       type: SCE
@@ -22,13 +25,14 @@ system:
         value: 0.043
       preparationProcedure:
         steps:
-          - A Pt single crystal bead was cut along the (111) orientation.
-          - The electrode was annealed in a hydrogen+air flame.
-          - Cooled in a hydrogen atmosphere.
-          - Quenched with ultrapure water.
+          - Annealed in a hydrogen + air flame before each experiment.
+          - Cooled down in a hydrogen atmosphere and quenched with ultrapure water.
+          - Cleanliness checked by cyclic voltammetry.
         references:
           - https://doi.org/10.1016/0022-0728(86)90237-8
       description: Single crystal bead cut along the (111) orientation.
+      shape:
+        type: bead
   electrolyte:
     components:
       - concentration:

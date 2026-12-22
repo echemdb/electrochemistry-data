@@ -35,7 +35,7 @@ system:
           - Annealed at 1000 K for 1 hour.
           - Sputtered with Ar+ ions at 1000 K for 1 hour.
           - Annealed at 1000 K for 10 minutes.
-        comment: The paper describes a second UHV preparation procedure (ii) with 3 to 5 cycles of Ar+ ion sputtering of 5 to 10 monolayers and heating to 1000 K for 300 s. It does not say which of the two procedures was used for which curve.
+        comment: The paper describes a second UHV preparation procedure (ii) with 3 to 5 cycles of Ar+ ion sputtering of 5 to 10 monolayers and heating to 1000 K for 300 s.
       shape:
         diameter:
           unit: mm
@@ -48,6 +48,9 @@ system:
       source:
         manufacturer: Mateck
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
+        purity:
+          value: 99.9999
+          unit: pct
       geometricElectrolyteContactArea:
         value: 0.2827
         unit: cm2

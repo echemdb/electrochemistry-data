@@ -45,8 +45,8 @@ system:
         supplier: MaTeck Co.
       preparationProcedure:
         steps:
-          - Chemically polished with a mixed solution of acetic acid and hydrogen peroxide.
-          - Washed with ethanol.
+          - Chemically polished just before the EC-AFM measurement in a mixture of acetic acid and hydrogen peroxide.
+          - Rinsed with ethanol as the last step.
     - name: CE
       function: counter electrode
       material: Au

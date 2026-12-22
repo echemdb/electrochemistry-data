@@ -40,8 +40,10 @@ system:
         type: bead shaped
       preparationProcedure:
         steps:
-          - Annealed in a hydrogen flame for 1 min.
-          - Quenched in ultrapure water.
+          - Cut from a gold single crystal bead.
+          - Polished with alumina pastes of decreasing grain size.
+          - Annealed for 12 h at ca. 950 °C in an electric furnace.
+          - Before use annealed for about 1 min in a hydrogen flame, quenched in hydrogen-saturated ultrapure water (Milli-Q SP-TOC, at least 18.2 MOhm cm) and moved to the electrochemical cell without delay.
         comment: Preparation described in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 205 (ref. 1, https://doi.org/10.1016/s0022-0728(79)80022-4) and Honbo, Sugawara, Itaya, Anal. Chem. 62 (1990) 2424 (ref. 32, https://doi.org/10.1021/ac00221a003).
   atmosphere:
     components:

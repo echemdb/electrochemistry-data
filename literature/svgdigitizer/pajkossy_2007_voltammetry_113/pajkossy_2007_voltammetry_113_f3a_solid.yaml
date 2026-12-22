@@ -51,10 +51,9 @@ system:
           unit: mm
       preparationProcedure:
         steps:
-          - High temperature annealing at about 1900°C in a nitrogen-hydrogen atmosphere for 1 min.
-          - Cool down in the gas stream for 2 min.
-          - Transferred to the electrochemical cell under protecting gas stream.
-          - Hanging meniscus configuration.
+          - Heated inductively in a quartz tube in N2 + ~1% H2 at 1900 °C for 1 min.
+          - Cooled down in the same gas stream within 2 min.
+          - Introduced into the cell under the protecting gas stream.
       description: Preparation most probably yields reconstructed Ir(100)-(5x1) surfaces.
 experimental:
   tags:

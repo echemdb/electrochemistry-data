@@ -38,6 +38,10 @@ system:
       crystallographicOrientation: poly
       material: Au
       description: Electrode area determined with the Randles-Sevcik equation from CVs of 5 mM ferrocene / 0.1 M TBAPF6 / acetonitrile.
+      preparationProcedure:
+        steps:
+          - Polished with 0.05 µm Al2O3.
+          - Ultrasonically cleaned.
   electrolyte:
     components:
       - name: PMPyr-TFSI

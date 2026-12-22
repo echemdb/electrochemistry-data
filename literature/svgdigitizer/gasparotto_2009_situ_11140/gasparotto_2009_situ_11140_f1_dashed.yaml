@@ -15,7 +15,10 @@ system:
       function: counter electrode
       material: Pt
       shape:
-        type: wire
+        type: ring
+      preparationProcedure:
+        steps:
+          - Heated in a hydrogen flame to remove organic contaminations.
     - name: RE
       function: reference electrode
       material: Pt
@@ -23,6 +26,9 @@ system:
         type: wire
       type: pseudo-reference
       comment: Named "Pt quasi reference electrode" in the paper.
+      preparationProcedure:
+        steps:
+          - Heated in a hydrogen flame to remove organic contaminations.
     - name: WE
       function: working electrode
       type: highly oriented thin film
@@ -37,8 +43,12 @@ system:
           value: 300
           unit: nm
           comment: Film thickness.
+        type: film on mica
       source:
         supplier: Agilent Technologies
+      preparationProcedure:
+        steps:
+          - Carefully heated in a hydrogen flame prior to use.
   electrolyte:
     components:
       - name: BMPyr-TFSI

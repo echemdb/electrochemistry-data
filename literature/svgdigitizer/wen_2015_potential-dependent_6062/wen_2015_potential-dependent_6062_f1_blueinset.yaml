@@ -31,9 +31,8 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Flame annealing in butane flame.
-      shape:
-        type: disk
+          - Flame annealed in a butane flame before use.
+          - Immediately transferred into an Ar-filled glove box to avoid contamination.
   electrolyte:
     components:
       - name: BMPyr-TFSI

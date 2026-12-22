@@ -8,6 +8,10 @@ system:
       material: Pt
       shape:
         type: coiled wire
+      preparationProcedure:
+        steps:
+          - Flame annealed for cleaning.
+          - Quenched with ultrapure water.
     - name: RE
       function: reference electrode
       type: Ag/AgCl-sat
@@ -25,8 +29,10 @@ system:
           comment: Approximate value, reported as '~2 mm in diameter'.
         type: bead
       preparationProcedure:
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+        steps:
+          - Annealed in a propane flame.
+          - Cooled in a reducing Ar/H2 (3:1) atmosphere.
+          - A drop of ultrapure water saturated with the cooling gas protected the surface on the way to the cell.
       source:
         manufacturer: homemade
   electrolyte:

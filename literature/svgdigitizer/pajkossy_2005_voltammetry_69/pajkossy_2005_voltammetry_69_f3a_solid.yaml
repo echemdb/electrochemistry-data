@@ -46,9 +46,13 @@ system:
       crystallographicOrientation: '111'
       preparationProcedure:
         steps:
-          - High temperature annealing at about 1900°C in a nitrogen hydrogen atmosphere for 100s.
-          - Moved to the electrochemical cell either in a stream of 6N nitrogen or under 5N argon.
-          - Hanging meniscus configuration.
+          - Annealed at about 1900 °C for 100 s in a quartz tube in a N2 + H2 gas stream by induction heating.
+          - Temperature checked by a pyrometer.
+          - Transferred to the electrochemical cell under 5N argon or in a 6N nitrogen stream.
+      shape:
+        diameter:
+          value: 4
+          unit: mm
 experimental:
   tags:
     - BCV

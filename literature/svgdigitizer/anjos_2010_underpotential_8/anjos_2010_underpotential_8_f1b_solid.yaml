@@ -40,11 +40,9 @@ system:
         supplier: MaTecK GmbH
       preparationProcedure:
         steps:
-          - flame annealed in a hydrogen/oxygen flame.
-          - cooled in argon-hydrogen atmosphere.
-          - details see https://doi.org/10.1016/S0022-0728(79)80022-4
-        references:
-          - https://doi.org/10.1016/S0022-0728(79)80022-4
+          - Flame annealed in a hydrogen-oxygen flame (Clavilier method).
+          - Cooled above the surface of water under an argon-hydrogen (2:1) atmosphere.
+          - Transferred to the electrochemical cell protected by water.
     - name: RE
       function: reference electrode
       type: Ag/AgCl-3M

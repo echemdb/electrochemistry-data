@@ -8,6 +8,10 @@ system:
       material: Pt
       shape:
         type: coil
+      preparationProcedure:
+        steps:
+          - Flame annealed for cleaning.
+          - Quenched with ultrapure water before it was placed in the cell.
     - name: RE
       function: reference electrode
       type: RHE
@@ -18,10 +22,19 @@ system:
       crystallographicOrientation: '111'
       material: Pt
       preparationProcedure:
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+        steps:
+          - Annealed before each experiment in a propane-oxygen flame.
+          - Cooled in Ar/H2 (3:1).
+          - Protected by a drop of ultrapure water saturated with the same gas mixture.
+          - Moved to the electrochemical cell without delay.
+          - Electrolyte contact made at 0.1 V under potential control.
       source:
         manufacturer: homemade
+      shape:
+        diameter:
+          value: 2.1
+          unit: mm
+        type: bead
   electrolyte:
     components:
       - concentration:

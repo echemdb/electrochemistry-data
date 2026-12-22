@@ -22,14 +22,10 @@ system:
         comment: 'effectiveElectrodeSurfaceArea: area of the crystal exposed to the electrolyte, defined by the O-ring gasket (diameter 6 mm, Kalrez) of the flow cell.'
       preparationProcedure:
         steps:
-          - Sputtering and flash annealing under UHV conditions with repeated cycles of oxygen adsorption and desorption.
-        references:
-          - https://doi.org/10.1016/s0039-6028(98)00286-6
-      shape:
-        height:
-          unit: mm
-          value: 2
-        type: hat shaped
+          - Cleaned in UHV by cycles of Ar+ ion sputtering and annealing to temperatures above 1100 K.
+          - Oxygen adsorption/desorption cycles followed by final annealing to about 1750 K to remove residual oxygen.
+          - Surface checked by STM (terraces 20-200 nm wide) and AES (contaminations below 0.01 ML).
+          - Transferred into a pre-chamber filled with clean N2 to ambient pressure and contacted from below by the flow cell.
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.

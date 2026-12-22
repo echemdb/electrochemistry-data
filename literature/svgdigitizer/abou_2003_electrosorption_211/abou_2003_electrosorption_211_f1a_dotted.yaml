@@ -19,11 +19,12 @@ system:
       material: Ag
       preparationProcedure:
         steps:
-          - Electrode etched with a cyanide solution.
+          - Etched in a cyanide solution until shiny.
           - Rinsed with Milli-Q water.
-          - Annealed in an H2 flame for 30 s.
-        references:
-          - https://doi.org/10.1016/s0022-0728(75)80172-0
+          - Annealed for about 30 s in a hydrogen flame.
+          - Cooled under flowing argon.
+          - Moved to the electrochemical cell without delay.
+          - Immersed under potential control near the potential of zero charge (-0.900 V vs. SCE).
       shape:
         diameter:
           value: 4

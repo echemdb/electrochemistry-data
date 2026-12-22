@@ -37,8 +37,9 @@ system:
       material: Pt
       preparationProcedure:
         steps:
-          - The electrode was prepared under UHV conditions by sputtering the electrode surface and subsequent controlled heating and cooling cycles, including oxygen adsorption during the cooling process.
-          - The final step only involved controlled heating and cooling.
+          - Cleaned in UHV by Ar+ sputtering (0.6 kV, 4 mA cm-2) and cycles of heating to 1000 K at 4 K s-1 and cooling to room temperature at 2 K s-1.
+          - Exposed to 10 L of oxygen at 800 K during the last cooling step, followed by a final heating to 900 K and cooling cycle.
+          - Characterized by STM in UHV before transfer to the electrochemical flow cell via the transfer chamber.
         comment: Preparation described in Bergbreiter, PhD thesis, Ulm University (2011) (ref. 57, https://doi.org/10.18725/OPARU-1911) and Roos et al., J. Am. Chem. Soc. 133 (2011) 9208 (ref. 58, https://doi.org/10.1021/ja2025855).
       shape:
         height:

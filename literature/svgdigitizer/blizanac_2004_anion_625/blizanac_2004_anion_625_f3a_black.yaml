@@ -36,11 +36,6 @@ system:
       function: working electrode
       material: Au
       crystallographicOrientation: '100'
-      shape:
-        type: cylinder
-        length:
-          value: 0.4
-          unit: cm
       preparationProcedure:
         steps:
           - flame annealed in a propane flame
@@ -48,8 +43,6 @@ system:
           - mounted in the RRDE setup
           - contact electrolyte under potentiostatic control at ≈0.1 V vs. SCE
           - electrode was not rotated (0 rpm) during measurement
-        references:
-          - https://doi.org/10.1016/s0013-4686(02)00347-x
       geometricElectrolyteContactArea:
         value: 0.283
         unit: cm2

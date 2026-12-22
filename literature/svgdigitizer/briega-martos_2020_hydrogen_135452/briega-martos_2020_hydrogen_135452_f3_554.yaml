@@ -30,6 +30,10 @@ system:
       material: Pt
       shape:
         type: coiled wire
+      preparationProcedure:
+        steps:
+          - Flame annealed for cleaning.
+          - Quenched with ultrapure water.
     - name: RE
       function: reference electrode
       type: RHE
@@ -47,11 +51,9 @@ system:
         type: bead
       preparationProcedure:
         steps:
-          - Annealed in a propane-flame
-          - cooled in Ar/H2 (3:1) reducing atmosphere
-          - protected with an ultrapure water drop.
-        references:
-          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - Flame annealed in a propane flame.
+          - Cooled in an Ar/H2 (3:1) reducing atmosphere.
+          - Protected with a drop of ultrapure water saturated with these gases during transfer to the cell.
       source:
         manufacturer: homemade
   electrolyte:

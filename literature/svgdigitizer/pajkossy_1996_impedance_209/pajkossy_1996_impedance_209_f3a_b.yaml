@@ -14,9 +14,9 @@ system:
       material: Au
       preparationProcedure:
         steps:
-          - Annealed with a Bunsen burner
-          - Cooled in air.
-          - Quenched with Milli-Q water.
+          - Annealed in a Bunsen burner flame before each experiment.
+          - Cooled shortly in air and quenched in Milli-Q water.
+          - Contact with the electrolyte established under potential control at -0.60 V (neutral solutions) or -0.20 V (acidic solutions) vs. SCE.
       shape:
         diameter:
           unit: mm
@@ -24,6 +24,7 @@ system:
         height:
           unit: mm
           value: 4
+        type: cylinder
       description: A gold wire was attached to the rear for mounting.
   electrolyte:
     components:

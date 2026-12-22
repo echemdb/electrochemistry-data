@@ -40,22 +40,16 @@ system:
       material: Ir
       crystallographicOrientation: '111'
       shape:
-        type: Ir wire
-        diameter:
-          value: 0.8
-          unit: mm
+        type: bead
       source:
-        purity:
-          value: 99.999
-          unit: pct
         manufacturer: homemade
+        comment: The bead was made by melting a pure Ir wire (0.8 mm diameter) in a hydrogen-oxygen flame.
       preparationProcedure:
         steps:
-          - Made out of a molten ball formed at the end of a Ir wire in a hydrogen-oxygen flame.
-          - Mechanical polishing of the '111' surface.
-          - For an ordered and clean surface a flame-annealing-quenching technique was used.
-          - The detailed procedure is described in the source publication.
-        references:
-          - https://doi.org/10.1021/j100023a031
-      description: Bead melted from a pure Ir wire of 0.8 mm diameter in a hydrogen-oxygen flame.
+          - Orientation determined by laser-beam diffraction.
+          - The (111) plane exposed and mechanically polished with successively finer diamond paste down to 0.05 µm.
+          - Annealed in a hydrogen-oxygen flame at about 2000 °C for 1 min.
+          - Brought into a hydrogen stream for a few seconds.
+          - Immersed into ultrapure water saturated with hydrogen.
+          - Transferred into the cell protected by a droplet of ultrapure water.
 echemdbSchemaVersion: 0.12.0

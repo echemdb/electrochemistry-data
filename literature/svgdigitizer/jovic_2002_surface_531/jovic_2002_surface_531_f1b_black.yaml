@@ -84,9 +84,9 @@ system:
         unit: cm2
       preparationProcedure:
         steps:
-          - Mechanically polished on fine grade emery papers.
-          - Electrochemically polished in a phosphoric acid solution at constant voltage.
-          - Thoroughly washed with pure water, cleaned in H2SO4 and washed again with pure water.
+          - Mechanically polished on emery papers (1200, 2400 and 4000) and on polishing cloths with alumina (1, 0.3 and 0.05 µm).
+          - Electrochemically polished in 85 % phosphoric acid at a constant voltage of 1.7 V vs. Pt counter electrode until the current density dropped to about 10 mA cm-2.
+          - Washed with pure water (Barnstead EASY pure UV), cleaned for 30 s in 10 vol.% H2SO4, washed again with pure water and transferred into the cell.
       description: Embedded in epoxy resin (EPON 828 + hardener TETA). Only the disc face was in contact with the solution.
   electrochemicalCell:
     cellDescription: The counter electrode is placed parallel to the working electrode.
