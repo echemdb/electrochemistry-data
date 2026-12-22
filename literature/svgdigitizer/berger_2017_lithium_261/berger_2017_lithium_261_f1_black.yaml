@@ -40,7 +40,8 @@ system:
         diameter:
           unit: mm
           value: 12
-        type: disk
+        type: cylinder
+        comment: The curators know that the crystal is a cylinder, which the publication does not state.
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.

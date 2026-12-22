@@ -43,7 +43,8 @@ system:
         height:
           unit: mm
           value: 2
-        type: head shaped
+        type: hat shaped
+        comment: The curators know that the crystal is hat shaped, which the publication does not state.
       source:
         manufacturer: Mateck
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
