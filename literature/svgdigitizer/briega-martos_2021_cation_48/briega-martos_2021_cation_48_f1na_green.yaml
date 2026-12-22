@@ -67,6 +67,14 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 2.3
     type: aqueous

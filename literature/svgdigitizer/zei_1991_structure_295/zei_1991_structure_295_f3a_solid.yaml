@@ -32,6 +32,14 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Zei, Qiao, Lehmpfuhl, Kolb, Ber. Bunsenges. Phys. Chem. 91 (1987) 349 (ref. 6, https://doi.org/10.1002/bbpc.19870910423) and Zei, Lehmpfuhl, Kolb, Surf. Sci. 221 (1989) 156 (ref. 7).

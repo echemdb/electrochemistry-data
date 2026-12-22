@@ -68,14 +68,6 @@ system:
           inchi: InChI=1S/Cu/q+2
           smiles: '[Cu+2]'
         comment: The Cu2+ source is not stated in the paper.
-      - name: Ar
-        pressure:
-          unit: bar
-          value: 1
-        proportion:
-          unit: volume percent
-          value: 100
-        type: gas
     type: aqueous
   electrochemicalCell:
     cellDescription: Fig. 1a was recorded in a standard cell with the working electrode in dipping geometry.

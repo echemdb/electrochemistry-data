@@ -42,6 +42,9 @@ system:
             grade: ultrahigh purity
       - name: N2
         type: gas
+        proportion:
+          value: 100
+          unit: volume percent
       - name: NaOH
         type: base
         chemicalIdentifiers:

@@ -57,6 +57,10 @@ system:
           purity:
             value: 99.999
             unit: pct
+            grade: high purity
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: CE
       function: counter electrode

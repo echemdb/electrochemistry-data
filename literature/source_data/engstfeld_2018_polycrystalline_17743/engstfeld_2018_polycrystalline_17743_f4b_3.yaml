@@ -80,6 +80,18 @@ system:
         chemicalIdentifiers:
           cas: 1310-58-3
           smiles: '[K+].[OH-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          supplier: AGA
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     type: flow cell

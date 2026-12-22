@@ -75,6 +75,14 @@ system:
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 11
     type: aqueous
