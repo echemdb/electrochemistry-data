@@ -50,6 +50,17 @@ system:
       source:
         manufacturer: MaTecK GmbH
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
+    - name: CE
+      function: counter electrode
+      material: Au
+      shape:
+        type: wire
+      source:
+        supplier: Alfa Aesar
+        purity:
+          value: 99.9995
+          unit: pct
+      description: Additional Au electrodeposited to increase the surface area.
   electrolyte:
     components:
       - name: H2O

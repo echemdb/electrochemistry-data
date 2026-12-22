@@ -11,19 +11,6 @@ experimental:
 system:
   type: electrochemical
   electrodes:
-    - name: CE
-      function: counter electrode
-      crystallographicOrientation: poly
-      material: Pt
-      shape:
-        type: wire
-    - name: RE
-      function: reference electrode
-      material: Ag
-      source:
-        manufacturer: homemade
-      shape:
-        type: wire, quasi-reference
     - name: WE
       function: working electrode
       type: single crystal

@@ -3,13 +3,6 @@
 system:
   type: electrochemical
   electrodes:
-    - name: CE
-      function: counter electrode
-      crystallographicOrientation: poly
-    - name: RE
-      function: reference electrode
-      source:
-        manufacturer: homemade
     - name: WE
       function: working electrode
       crystallographicOrientation: poly

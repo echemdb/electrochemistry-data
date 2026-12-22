@@ -56,6 +56,16 @@ system:
           value: 5
           unit: mm
       description: Surface roughness 30 nm, orientation accuracy better than 0.1°.
+    - name: RE
+      function: reference electrode
+      comment: Named "Hg/HgSO4 electrode" in the paper.
+    - name: CE
+      function: counter electrode
+      material: Pt
+      shape:
+        type: wire
+      source:
+        supplier: GoodFellow
   electrochemicalCell:
     comment: Cell described in Tymoczko, Schuhmann, Bandarenka, Phys. Chem. Chem. Phys. 15 (2013) 12998 (ref. 30, https://doi.org/10.1039/c3cp51998h) and Bondarenko, Stephens, Chorkendorff, Electrochem. Commun. 23 (2012) 33 (ref. 31, https://doi.org/10.1016/j.elecom.2012.06.030).
 

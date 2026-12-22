@@ -3,9 +3,6 @@
 system:
   type: electrochemical
   electrodes:
-    - name: RE
-      function: reference electrode
-      type: Ag/AgCl
     - name: WE
       function: working electrode
       type: single crystal

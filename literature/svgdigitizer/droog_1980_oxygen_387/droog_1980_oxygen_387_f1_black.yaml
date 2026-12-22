@@ -35,13 +35,6 @@ system:
             grade: analytical reagent
     comment: measurements were performed in an argon atmosphere.
   electrodes:
-    - name: CE
-      function: counter electrode
-      type: platinum plate
-      geometricElectrolyteContactArea:
-        value: 20
-        unit: cm2
-      material: Pt
     - name: RE
       function: reference electrode
       type: Ag/AgCl-3M
