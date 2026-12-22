@@ -68,7 +68,7 @@ system:
           purity:
             value: 99.98
             grade: metals basis
-        type: base
+        type: salt
     type: aqueous
   electrochemicalCell:
     type: electrochemical microcalorimetry cell

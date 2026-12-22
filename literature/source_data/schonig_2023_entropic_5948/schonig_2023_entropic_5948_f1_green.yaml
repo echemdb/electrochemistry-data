@@ -67,7 +67,7 @@ system:
           supplier: Alfa Aesar
           purity:
             grade: puratronic
-        type: base
+        type: salt
     type: aqueous
   electrochemicalCell:
     type: electrochemical microcalorimetry cell

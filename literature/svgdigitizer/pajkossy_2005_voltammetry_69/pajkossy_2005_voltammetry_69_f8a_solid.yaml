@@ -22,7 +22,7 @@ system:
         purity:
           grade: ultrapure
       - name: HCl
-        type: salt
+        type: acid
         concentration:
           value: 0.1
           unit: mol / l

@@ -14,7 +14,7 @@ system:
           unit: mol / l
           value: 0.1
         name: KClO4
-        type: acid
+        type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
@@ -23,10 +23,7 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
-      - concentration:
-          unit: mmol / l
-          value: 0.1
-        name: KI
+      - name: KI
         type: salt
         chemicalIdentifiers:
           cas: 7681-11-0

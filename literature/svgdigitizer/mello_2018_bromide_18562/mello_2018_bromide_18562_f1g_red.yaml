@@ -21,18 +21,8 @@ system:
         manufacturer: homemade
   electrolyte:
     components:
-      - name: NaOH
-        type: base
-        chemicalIdentifiers:
-          cas: 1310-73-2
-          smiles: '[Na+].[OH-]'
       - name: H2O
         type: solvent
-      - name: KClO4
-        type: salt
-        chemicalIdentifiers:
-          cas: 7778-74-7
-          smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       - concentration:
           unit: mol / l
           value: 0.01
@@ -41,6 +31,24 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+      - name: Na2HPO4
+        type: salt
+        chemicalIdentifiers:
+          cas: 7558-79-4
+          smiles: OP(=O)([O-])[O-].[Na+].[Na+]
+        source:
+          supplier: Fluka Analytical
+          purity:
+            grade: traceSELECT
+      - name: NaH2PO4
+        type: salt
+        chemicalIdentifiers:
+          cas: 7558-80-7
+          smiles: OP(=O)(O)[O-].[Na+]
+        source:
+          supplier: Fluka Analytical
+          purity:
+            grade: traceSELECT
     ph:
       value: 8.2
     type: aqueous

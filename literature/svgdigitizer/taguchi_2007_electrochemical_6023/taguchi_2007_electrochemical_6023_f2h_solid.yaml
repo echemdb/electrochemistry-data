@@ -57,6 +57,9 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+        concentration:
+          value: 0.1
+          unit: mol / l
   electrodes:
     - name: RE
       function: reference electrode

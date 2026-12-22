@@ -42,6 +42,15 @@ system:
             grade: ultrahigh purity
       - name: N2
         type: gas
+      - name: NaOH
+        type: base
+        chemicalIdentifiers:
+          cas: 1310-73-2
+          smiles: '[OH-].[Na+]'
+        source:
+          supplier: Cica-Merck
+          purity:
+            grade: ultrahigh purity
     ph:
       value: 3
   electrodes:
