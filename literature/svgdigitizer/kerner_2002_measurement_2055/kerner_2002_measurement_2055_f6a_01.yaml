@@ -28,6 +28,9 @@ system:
           smiles: O
       - name: KI
         type: salt
+        concentration:
+          value: 0.1
+          unit: mmol / l
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
@@ -42,6 +45,7 @@ source:
   url: https://doi.org/10.1016/S0013-4686(02)00073-7
   techniques:
     - EIS
+  comment: The curve names 01 and 02 refer to the labels 0.1 mM I- and 0.2 mM I- next to the curves in Figure 6a, which give the KI concentrations.
 curation:
   process:
     - role: curator

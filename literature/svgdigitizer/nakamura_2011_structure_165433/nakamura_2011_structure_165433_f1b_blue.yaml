@@ -25,6 +25,13 @@ system:
           supplier: Aldrich
       - name: H2O
         type: solvent
+      - name: CsOH
+        type: base
+        source:
+          supplier: Aldrich
+        comment: The paper adjusted the pH of all CsBr solutions to 12.5 with CsOH. The caption of Figure 1b lists only CsBr and gives no CsOH concentration.
+    ph:
+      value: 12.5
     type: aqueous
 source:
   citationKey: nakamura_2011_structure_165433
