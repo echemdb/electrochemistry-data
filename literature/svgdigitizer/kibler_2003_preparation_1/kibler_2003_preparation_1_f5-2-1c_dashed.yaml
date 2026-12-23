@@ -38,10 +38,7 @@ system:
           - name: cell body
             material: glass
     cellDescription: The working electrode forms a meniscus with the electrolyte. Only the oriented and polished surface of the working electrode is in contact with the electrolyte (dipping technique).
-    preparationProcedure:
-      steps:
-        - Glassware, Teflon or Kel-F is best immersed in conc. H2SO4 + 30% H2O2 (Caro's acid) for several hours.
-        - The parts are rinsed or boiled repeatedly with Milli-Q water.
+    comment: The paper recommends to immerse glassware, Teflon or Kel-F in conc. H2SO4 + 30% H2O2 for several hours and to rinse or boil them repeatedly with Milli-Q water. It does not say that this was done for these measurements.
 source:
   citationKey: kibler_2003_preparation_1
   url: https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.080/mitarbeiter/Kibler/KiblerSingleCrystals2003.pdf

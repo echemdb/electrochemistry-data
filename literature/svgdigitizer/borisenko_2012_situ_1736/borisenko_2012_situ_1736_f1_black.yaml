@@ -91,6 +91,10 @@ system:
           supplier: Merck
           purity:
             grade: highest available quality
+        preparationProcedure:
+          steps:
+            - Dried under vacuum (1e-3 mbar) at 100 °C to a water content well below 1 ppm.
+            - Stored in a closed bottle in an argon-filled glove box with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres).
         type: solvent
     type: ionic liquid
   atmosphere:

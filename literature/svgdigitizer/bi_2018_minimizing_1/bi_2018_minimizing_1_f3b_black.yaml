@@ -50,12 +50,17 @@ system:
           purity:
             value: 99
             unit: pct
+        preparationProcedure:
+          steps:
+            - Vacuum-dried for several hours at 80 °C in a glovebox filled with ultra-pure Ar (99.999 %) before each measurement.
       - concentration:
           unit: ppm
           value: 3014
         name: H2O
         type: solute
     type: ionic liquid
+  electrochemicalCell:
+    cellDescription: The electrochemical cell was sealed and isolated from the environment. A CV measurement was typically completed within half an hour, so that the water concentration was kept stable.
 source:
   citationKey: bi_2018_minimizing_1
   url: https://doi.org/10.1038/s41467-018-07674-0

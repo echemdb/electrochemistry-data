@@ -40,7 +40,8 @@ system:
             unit: pct
         preparationProcedure:
           steps:
-            - Addition of 0.3 nm molecular sieve and vacuum dried at 80 °C for 8h in a argon-filled glovebox.
+            - Molecular sieve (0.3 nm) added before each measurement.
+            - Vacuum-dried for 8 h at 80 °C in a glovebox filled with ultra-pure Ar (99.999 %).
           references:
             - https://doi.org/10.1016/j.jelechem.2010.11.019
         type: solvent

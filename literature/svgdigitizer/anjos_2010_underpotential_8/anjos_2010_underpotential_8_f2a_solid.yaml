@@ -70,6 +70,8 @@ system:
   electrochemicalCell:
     cellDescription: The cell is the EC chamber of a combined XPS-electrochemistry instrument under argon.
     type: three-electrode electrochemical cell
+    references:
+      - https://doi.org/10.1007/s10008-004-0547-4
     parts:
       - name: cell body
         type: vessel
