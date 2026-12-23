@@ -52,6 +52,8 @@ def duplicate_keys(text):
         [('c', 4)]
         >>> duplicate_keys("a:\n  - c: 1\n  - c: 2\n")
         []
+        >>> duplicate_keys("a:\n  - c: 1\n    c: 2\n")
+        [('c', 3)]
         >>> duplicate_keys("")
         []
 
