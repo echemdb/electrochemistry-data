@@ -49,6 +49,12 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
       - name: Na2HPO4
         type: salt
         chemicalIdentifiers:

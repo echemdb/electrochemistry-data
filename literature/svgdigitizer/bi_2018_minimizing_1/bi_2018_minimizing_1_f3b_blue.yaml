@@ -45,6 +45,11 @@ system:
           unit: volume percent
           value: 100
         type: solvent
+        source:
+          supplier: Lanzhou Yulu Fine Chemical Co., Ltd
+          purity:
+            value: 99
+            unit: pct
       - concentration:
           unit: ppm
           value: 22800

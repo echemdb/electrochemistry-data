@@ -87,6 +87,8 @@ system:
         type: solvent
         source:
           supplier: MERCK
+          purity:
+            grade: highest available quality
     type: ionic liquid
   atmosphere:
     type: glovebox

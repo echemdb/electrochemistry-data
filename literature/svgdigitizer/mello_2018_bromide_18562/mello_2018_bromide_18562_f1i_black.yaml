@@ -36,6 +36,12 @@ system:
         chemicalIdentifiers:
           cas: 1310-73-2
           smiles: '[Na+].[OH-]'
+        source:
+          supplier: Sigma-Aldrich
+          purity:
+            grade: trace metals
+            value: 99.99
+            unit: pct
       - name: H2O
         type: solvent
         preparationProcedure:
@@ -51,6 +57,11 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          supplier: Merck
+          purity:
+            grade: EMSURE ACS for analysis
+            comment: Printed as 99.5%−100.5% after the grade.
     ph:
       value: 11.5
     type: aqueous

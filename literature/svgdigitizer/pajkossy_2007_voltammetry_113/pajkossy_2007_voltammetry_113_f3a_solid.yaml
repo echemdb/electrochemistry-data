@@ -21,9 +21,6 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-        source:
-          purity:
-            grade: suprapur
     ph:
       value: 4
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6

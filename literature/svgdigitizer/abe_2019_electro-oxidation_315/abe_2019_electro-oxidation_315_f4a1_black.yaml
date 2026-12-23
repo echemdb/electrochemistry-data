@@ -40,6 +40,10 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
+        source:
+          supplier: Kanto Chemical
+          purity:
+            grade: ultrapure
       - name: N2
         type: gas
         proportion:

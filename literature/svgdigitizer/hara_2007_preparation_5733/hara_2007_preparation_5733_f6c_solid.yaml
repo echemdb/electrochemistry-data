@@ -66,19 +66,18 @@ system:
       crystallographicOrientation: '110'
       source:
         manufacturer: homemade
-        comment: The bead was made from a Pd wire (99.999 %, Goodfellows).
+        comment: The bead was made from a Pd wire (99.999 %, Goodfellows). The wire was etched in aqua regia, rinsed with Milli-Q water, dried and melted to a bead with an electron beam in a vacuum chamber (base pressure <1e-6 mbar). The bead was etched with aqua regia, oriented with a He-Ne laser, polished mechanically to a hemispherical shape (1200 SiC, diamond paste, 0.03 µm Al2O3) and checked by X-ray diffraction. The freshly prepared electrode was annealed by inductive heating in 5N argon for 6 h at 900 °C.
       preparationProcedure:
         steps:
-          - Pd wire etched in aqua regia, rinsed with Milli-Q water and dried.
-          - Forming of liquid bead by using an electron beam in a vacuum chamber.
-          - Polishing of the bead to achieve the desired surface orientation.
-          - Inductive annealed for 6h at 900 °C in 5N argon.
-          - 15 min inductive annealing before each measurement.
+          - Annealed for 15 min by inductive heating in argon before each experiment.
+          - Cooled slowly to room temperature in a stream of argon.
+          - Transferred to the cell and immersed under potential control at 0.400 V vs. RHE.
       description: Single crystal bead, typical bead diameters 2 to 3 mm. Polished to a hemispherical shape.
       shape:
         type: bead
   electrochemicalCell:
     type: three compartment glass cell
+    cellDescription: The working electrode was contacted with the electrolyte in the hanging meniscus configuration.
     preparationProcedure:
       steps:
         - Cleaned in a hot 1:1 mixture of H2SO4 and HNO3.

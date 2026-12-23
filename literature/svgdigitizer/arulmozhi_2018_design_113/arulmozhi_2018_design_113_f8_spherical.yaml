@@ -33,7 +33,6 @@ system:
           value: 0.5
           unit: mol / l
         source:
-          supplier: Merck
           purity:
             grade: suprapur
       - name: Ar
@@ -55,9 +54,17 @@ system:
       crystallographicOrientation: poly
       preparationProcedure:
         steps:
-          - Flame and oxygen annealed before measurement.
-          - details see https://doi.org/10.1007/s12678-016-0331-0.
+          - Flame annealed in a hydrogen-oxygen flame enriched in hydrogen (H2/O2 10:1) for ca. 1 min.
+          - Cooled for 4 min in a cooling cell purged with Ar/H2 (2:1).
+          - Submerged in UHP water.
+          - Transferred with a droplet of UHP water to the induction-annealing cell.
+          - Induction annealed at ca. 1100 °C for 2 min in Ar/H2 (2:1).
+          - Cooled slowly (ca. 5 min) in the same atmosphere.
+          - Covered with UHP water.
+          - Transferred to the electrochemical cell protected by a droplet of UHP water.
         comment: Preparation described in Arulmozhi, Jerkiewicz, Electrocatalysis 7 (2016) 507 (ref. 1, https://doi.org/10.1007/s12678-016-0331-0) and Arulmozhi, Jerkiewicz, Electrocatalysis 8 (2017) 399 (ref. 2, https://doi.org/10.1007/s12678-017-0385-7).
+        references:
+          - https://doi.org/10.1007/s12678-017-0385-7
       description: Spherical, polyoriented monocrystalline Pt electrode, measured as a whole sphere. Held in a quartz-tube electrode holder with Pt wire contacts.
       comment: Labelled "Pt(spherical)" in the figure and "Pt(poly)" in the caption.
       shape:

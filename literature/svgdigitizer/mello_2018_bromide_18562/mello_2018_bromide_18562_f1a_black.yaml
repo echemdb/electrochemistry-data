@@ -39,6 +39,10 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
+        source:
+          supplier: Merck
+          purity:
+            grade: for analysis
       - name: H2O
         type: solvent
         preparationProcedure:

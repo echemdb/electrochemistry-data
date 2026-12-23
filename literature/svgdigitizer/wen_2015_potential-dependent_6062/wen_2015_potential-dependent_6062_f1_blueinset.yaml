@@ -45,6 +45,8 @@ system:
           value: 100
         source:
           supplier: IoLiTec
+          purity:
+            grade: highest available quality
         preparationProcedure:
           steps:
             - Vacuum dried at 100°C for 12 h, water content 225 ppm.

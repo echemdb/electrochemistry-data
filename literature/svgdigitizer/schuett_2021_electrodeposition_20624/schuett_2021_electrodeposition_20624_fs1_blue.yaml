@@ -75,7 +75,9 @@ system:
         source:
           supplier: IoLiTec
           purity:
-            grade: '>99%'
+            value: 99
+            unit: pct
+            comment: Purity stated as >99 %.
         preparationProcedure:
           steps:
             - Vacuum dried at 80°C for 24 h.

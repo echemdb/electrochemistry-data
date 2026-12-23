@@ -36,7 +36,8 @@ system:
         source:
           supplier: IoLiTec
           purity:
-            grade: 99%
+            value: 99
+            unit: pct
         preparationProcedure:
           steps:
             - Addition of 0.3 nm molecular sieve and vacuum dried at 80 °C for 8h in a argon-filled glovebox.
