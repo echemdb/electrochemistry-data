@@ -100,6 +100,7 @@ system:
         proportion:
           value: 100
           unit: volume percent
+    comment: The paper purged the electrolyte with N2, CO or O2 depending on the reaction. N2 is assumed for this base CV.
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Heinen, Chen, Jusys, Behm, Electrochim. Acta 52 (2007) 5634 (ref. 47, https://doi.org/10.1016/j.electacta.2007.01.055), Jusys, Massong, Baltruschat, J. Electrochem. Soc. 146 (1999) 1093 (ref. 52, https://doi.org/10.1149/1.1391726) and Jusys, Behm, J. Phys. Chem. B 105 (2001) 10874 (ref. 55, https://doi.org/10.1021/jp011510y).

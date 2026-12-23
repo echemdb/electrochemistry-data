@@ -57,14 +57,7 @@ system:
           supplier: Wako
           purity:
             grade: high purity
-      - name: Ar
-        type: gas
-        chemicalIdentifiers:
-          cas: 7440-37-1
-          smiles: '[Ar]'
-        proportion:
-          value: 100
-          unit: volume percent
+    comment: The paper states an Ar purge only for the solution of the XAFS experiments. It does not say whether the solutions of the voltammograms were purged.
     type: aqueous
   electrochemicalCell:
     type: conventional electrochemical cell

@@ -9,6 +9,7 @@ source:
   citationKey: wan_1999_situ_6978
   techniques:
     - CV
+  comment: The caption of Figure 1b does not state the electrolyte. The text describes the window-opening experiment as a change of the peaks at 0.9 V in 0.1 M HClO4 of Figure 1a.
 experimental:
   tags:
     - BCV

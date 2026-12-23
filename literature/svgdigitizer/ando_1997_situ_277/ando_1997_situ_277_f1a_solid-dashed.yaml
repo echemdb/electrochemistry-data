@@ -32,6 +32,7 @@ system:
           totalIonConductivity:
             value: 18
             unit: MOhm cm
+            comment: Resistivity stated as >18 MΩ cm.
       - name: Na2SO4
         comment: Formed from H2SO4 and NaOH by neutralization to pH 3.
         type: salt

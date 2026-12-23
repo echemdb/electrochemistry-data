@@ -32,6 +32,13 @@ system:
         type: salt
         source:
           supplier: Aldrich
+      - name: CsOH
+        type: base
+        source:
+          supplier: Aldrich
+        comment: The paper adjusted the pH of all CsBr solutions to 12.5 with CsOH. The caption of Figure 1b lists only CsBr and CsF and gives no CsOH concentration.
+    ph:
+      value: 12.5
     type: aqueous
 source:
   citationKey: nakamura_2011_structure_165433

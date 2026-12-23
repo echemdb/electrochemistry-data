@@ -24,9 +24,11 @@ system:
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
+            comment: Resistivity stated as at least 18.2 MΩ cm.
           totalOrganicCarbon:
             value: 10
             unit: ppb
+            comment: TOC stated as lower than 10 ppb.
       - name: H2SO4
         type: acid
         concentration:
@@ -43,9 +45,7 @@ system:
         proportion:
           value: 100
           unit: volume percent
-        source:
-          purity:
-            grade: '5.0'
+        comment: The paper recommends gases of at least 5.0 purity in general. It does not state the purity of the argon used.
   electrodes:
     - name: WE
       function: working electrode
