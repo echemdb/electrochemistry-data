@@ -78,7 +78,8 @@ system:
           supplier: IoLiTec
         preparationProcedure:
           steps:
-            - Vacuum dried at 50-80 °C for 24 h.
+            - Dried at 1e-6 mbar at 50-80 °C for at least 24 h.
+            - Handled and stored in inert gas atmosphere (N2 or Ar) in a glove box (LABStar, MBraun GmbH).
         type: solvent
     type: ionic liquid
   electrochemicalCell:

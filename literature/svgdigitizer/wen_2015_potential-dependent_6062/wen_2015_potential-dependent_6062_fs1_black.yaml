@@ -50,7 +50,11 @@ system:
           supplier: IoLiTec
           purity:
             grade: highest available quality
+        preparationProcedure:
+          steps:
+            - Dried under vacuum at 100 °C for 12 h to reduce the water content.
     type: ionic liquid
+    comment: The water content was about 225 ppm (Karl Fischer analysis) after the Video-STM measurement.
   atmosphere:
     type: glovebox
     components:

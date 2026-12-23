@@ -42,7 +42,7 @@ system:
   electrolyte:
     components:
       - name: EMIm-TFSI
-        comment: Named [EMIm]Tf2N in the paper.
+        comment: Named [EMIm]Tf2N in the paper. Made by the supplier in a metathesis reaction from [EMIm]Cl and LiTf2N.
         chemicalIdentifiers:
           cas: 174899-82-2
           inchi: InChI=1S/C6H11N2.C2F6NO4S2/c1-3-8-5-4-7(2)6-8;3-1(4,5)14(10,11)9-15(12,13)2(6,7)8/h4-6H,3H2,1-2H3;/q+1;-1
@@ -52,7 +52,9 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Metathesis with Li, Cl and washed with alumina and washed with water and dried under vacuum at 100°C for 10 h.
+            - Washed ten times with water by the supplier.
+            - Purified over fine-grained Al2O3 powder by the supplier to remove the yellowish colour.
+            - Dried in vacuum under stirring in a Pyrex vessel at 100 °C for 10 h in an inert gas glove box to a water content below 3 ppm.
         purity:
           grade: spectroscopically pure
         source:

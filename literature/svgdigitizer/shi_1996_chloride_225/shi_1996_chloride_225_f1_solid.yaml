@@ -30,6 +30,11 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        preparationProcedure:
+          steps:
+            - Purified as described in the reference.
+          references:
+            - https://doi.org/10.1149/1.2108505
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -39,6 +44,7 @@ system:
           totalIonConductivity:
             value: 18
             unit: MOhm cm
+            comment: Resistivity stated as >18 MΩ cm.
         preparationProcedure:
           steps:
             - Purified with a Millipore system.

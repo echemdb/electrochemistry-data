@@ -73,7 +73,7 @@ system:
             comment: Purity stated as >99 %.
         preparationProcedure:
           steps:
-            - Vacuum dried at 80°C for 24 h.
+            - Vacuum-dried for 24 h at 80 °C.
         type: solvent
     type: ionic liquid
   atmosphere:

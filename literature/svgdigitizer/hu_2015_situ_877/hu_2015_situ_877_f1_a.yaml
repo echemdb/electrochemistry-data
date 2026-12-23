@@ -62,9 +62,6 @@ system:
           purity:
             value: 99
             unit: pct
-        preparationProcedure:
-          steps:
-            - Vacuum dried at 80°C for 24 h.
         type: solvent
       - concentration:
           unit: mol / l
@@ -80,6 +77,9 @@ system:
             unit: pct
         type: salt
     type: ionic liquid
+    preparationProcedure:
+      steps:
+        - Dried under vacuum at 80 °C for 24 h in a closed bottle in an argon-filled glove box to remove the remaining atmosphere and water.
   atmosphere:
     type: glovebox
     components:
