@@ -23,6 +23,9 @@ system:
         type: wire
       source:
         supplier: Alfa
+        purity:
+          value: 99.99
+          unit: pct
     - name: RE
       function: reference electrode
       material: Pt
@@ -45,6 +48,8 @@ system:
         unit: cm2
         comment: 'effectiveElectrodeSurfaceArea: area of the Au film exposed to the electrolyte, defined by the O-ring of the electrochemical cell.'
       material: Au
+      shape:
+        type: film on mica
       preparationProcedure:
         steps:
           - Annealed at 350 °C for 4 h in a quartz ampule under vacuum.

@@ -54,17 +54,6 @@ system:
     ph:
       value: 3
   electrodes:
-    - name: CE
-      function: counter electrode
-      material: Pt
-      shape:
-        type: wire
-    - name: RE
-      function: reference electrode
-      material: Pt
-      shape:
-        type: wire
-      type: pseudo-reference
     - name: WE
       function: working electrode
       type: single crystal
@@ -85,4 +74,5 @@ system:
         comment: After the polish, the paper describes two preparations of the surface. One is annealing in a H2 flow at 640 K for 10 h, followed by cooling to room temperature under H2 and transfer through hydrogen-saturated water. The other is electropolishing in 85 wt% H3PO4 followed by anodic dissolution in the Na2SO4 solution. The paper does not say which one was used for this curve.
         references:
           - https://doi.org/10.1021/jp952818q
+      comment: The paper describes two Pt wires as reference and counter electrode of the STM cell. It does not say whether the voltammograms were recorded in that cell, so both electrodes are left out.
 echemdbSchemaVersion: 0.12.0

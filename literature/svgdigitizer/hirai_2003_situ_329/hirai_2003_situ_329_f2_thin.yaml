@@ -61,6 +61,7 @@ system:
       - name: cantilever mount
         type: holder
         description: The schematic in Fig. 1 shows the electrolyte inlet and outlet in the mount.
+    comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
 experimental:
   tags:
     - BCV
