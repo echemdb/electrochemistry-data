@@ -28,7 +28,7 @@ system:
           unit: mol / l
         source:
           purity:
-            grade: 69-72.0%
+            comment: Printed as 69-72%.
       - name: Ar
         type: gas
         chemicalIdentifiers:

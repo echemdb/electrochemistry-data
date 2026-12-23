@@ -67,10 +67,13 @@ system:
           cas: 7732-18-5
           smiles: O
         purity:
-          grade: nanopure
+          grade: ultrapure
           totalIonConductivity:
             value: 18
             unit: MOhm cm
+        preparationProcedure:
+          steps:
+            - Purified with a Nanopure system.
       - name: H2SO4
         type: acid
         chemicalIdentifiers:
@@ -81,7 +84,7 @@ system:
           unit: mol / l
         source:
           purity:
-            grade: BDH Aristar
+            grade: Aristar
           supplier: BDH
       - name: CuSO4*5H2O
         type: salt

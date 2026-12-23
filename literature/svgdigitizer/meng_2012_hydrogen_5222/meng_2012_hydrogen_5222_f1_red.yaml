@@ -69,10 +69,7 @@ system:
           purity:
             grade: ultrapure
         type: solvent
-      - concentration:
-          unit: mol / l
-          value: < 0.095
-        name: H-TFSI
+      - name: H-TFSI
         source:
           supplier: Fluka
           purity:

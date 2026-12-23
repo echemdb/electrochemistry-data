@@ -61,6 +61,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
+            - Purified with a Milli-Q system.
             - Purified with a Milli-Q plus UV system.
         purity:
           grade: ultrapure

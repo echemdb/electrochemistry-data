@@ -54,6 +54,10 @@ system:
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
+        preparationProcedure:
+          steps:
+            - Purified with a Milli-Q system.
+            - Purified with a Milli-Q plus UV system.
       - concentration:
           value: 0.1
           unit: mol / l

@@ -42,15 +42,9 @@ system:
         proportion:
           value: 100
           unit: volume percent
-      - name: NaOH
-        type: base
-        chemicalIdentifiers:
-          cas: 1310-73-2
-          smiles: '[OH-].[Na+]'
-        source:
-          supplier: Cica-Merck
-          purity:
-            grade: ultrahigh purity
+    preparationProcedure:
+      steps:
+        - Prepared from H2SO4 and NaOH of ultrahigh purity grade (Cica-Merck) by neutralization to pH 3.
     ph:
       value: 3
   electrodes:
