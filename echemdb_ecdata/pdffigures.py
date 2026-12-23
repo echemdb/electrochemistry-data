@@ -96,6 +96,10 @@ SHORT_LABEL_CHARS = 15
 #: Smallest height (in pt) of the figure area next to a caption on a scanned page.
 MIN_SCAN_GAP = 80
 
+#: Largest vertical gap (in pt) between two captions of a scanned page that are
+#: set as one block below (or above) the figures they describe side by side.
+MAX_CAPTION_BLOCK_GAP = 20
+
 #: Long edge (in pixels) of a rendered figure crop, and the dpi limits.
 CROP_PIXELS = 1600
 CROP_DPI = (150, 400)
@@ -586,12 +590,50 @@ def _beyond_caption(rect, region, caption):
     return False
 
 
+def _caption_block(caption, others):
+    """
+    Return the union of a caption and the other captions stacked directly above
+    or below it, and the captions that are not part of it.
+
+    Scanned papers often print the plots of several figures side by side and
+    their captions one below the other (Fig. 1, Fig. 2, Fig. 3). Each caption of
+    such a block describes a plot in the gap next to the block.
+
+    EXAMPLES::
+
+        >>> first = pymupdf.Rect(50, 580, 410, 600)
+        >>> second = pymupdf.Rect(50, 610, 320, 620)
+        >>> elsewhere = pymupdf.Rect(50, 100, 400, 120)
+        >>> block, rest = _caption_block(second, [first, elsewhere])
+        >>> [round(v) for v in block], rest == [elsewhere]
+        ([50, 580, 410, 620], True)
+
+    """
+    block = pymupdf.Rect(caption)
+    rest = list(others)
+    grown = True
+    while grown:
+        grown = False
+        for other in rest:
+            gap = max(other.y0 - block.y1, block.y0 - other.y1)
+            if (
+                gap <= MAX_CAPTION_BLOCK_GAP
+                and _overlap(other.x0, other.x1, block.x0, block.x1) > 0
+            ):
+                block |= other
+                rest.remove(other)
+                grown = True
+                break
+    return block, rest
+
+
 def _scan_region(page, caption, obstacles):
     """
     Return ``(rect, position)`` of the figure next to a caption on a scanned page.
 
     The figure is the gap between the caption and the nearest running text or
-    other caption above (or below) it, in the column of the caption.
+    other caption above (or below) it, in the column of the caption. Pass the
+    whole block of stacked captions (see :func:`_caption_block`) as ``caption``.
     """
     half = page.rect.width / 2
     if caption.width >= 0.6 * page.rect.width:
@@ -626,7 +668,8 @@ def locate_figure(page, figure):
     on the page; the figure is the union of the graphics of its caption plus the
     labels next to them (axis titles, tick values, panel letters, legends), as text
     or as outlines (see :func:`_add_labels`), up to the caption. On a scanned page,
-    the figure is the gap between the caption and the running text.
+    the figure is the gap between the caption and the running text. Captions
+    stacked one below the other share the gap next to the block.
 
     EXAMPLES::
 
@@ -671,6 +714,30 @@ def locate_figure(page, figure):
         >>> position, [round(v) for v in rect]
         ('above', [216, 56, 384, 211])
 
+    On a scanned page with the plots of three figures side by side and their
+    captions one below the other, each figure gets the gap above the captions::
+
+        >>> page = pymupdf.open().new_page(width=468, height=684)
+        >>> pixmap = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 4, 4))
+        >>> pixmap.clear_with(255)
+        >>> _ = page.insert_image(page.rect, stream=pixmap.tobytes("png"))
+        >>> text = "The voltammograms of the three faces differ in the underpotential range."
+        >>> for y in range(100, 330, 12):
+        ...     _ = page.insert_text((48, y), text, fontsize=10)
+        >>> captions = (
+        ...     "Fig. 1. Charging curves up to various potentials for Cu(111), 1 M NaOH.",
+        ...     "Fig. 2. Charging curves for Cu(110).",
+        ...     "Fig. 3. Charging curves for Cu(100).",
+        ... )
+        >>> for y, caption in zip((595, 622, 639), captions):
+        ...     _ = page.insert_text((48, y), caption, fontsize=9)
+        >>> for figure in "123":
+        ...     rect, position = locate_figure(page, figure)
+        ...     print(figure, position, [round(v) for v in rect])
+        1 scan, above [0, 331, 468, 585]
+        2 scan, above [0, 331, 468, 585]
+        3 scan, above [0, 331, 468, 585]
+
     """
     captions = find_caption_rects(page)
     ours = [i for i, (fig, _) in enumerate(captions) if fig.upper() == figure.upper()]
@@ -680,7 +747,8 @@ def locate_figure(page, figure):
 
     if is_scanned_page(page):
         others = [rect for i, (_, rect) in enumerate(captions) if i not in ours]
-        return _scan_region(page, captions[ours[0]][1], running_text + others)
+        block, others = _caption_block(captions[ours[0]][1], others)
+        return _scan_region(page, block, running_text + others)
 
     owner = _assign_graphics(page, captions, running_text)
     for index in ours:
