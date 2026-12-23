@@ -163,4 +163,14 @@
        id="tspan4824"
        x="-825.70325"
        y="232.01579">Figure: 1</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:85.3333px;line-height:1.25;font-family:sans-serif"
+     x="2066.5261"
+     y="853.6262"
+     id="text13423-comment"><tspan
+       sodipodi:role="line"
+       id="tspan13421-comment"
+       x="2066.5261"
+       y="853.6262">comment: The Results section describes Figure 1 as the voltammogram for Au(100) in 0.01 M KI. The title, the abstract, the description of the SXS measurements and the captions of Figures 1 to 3 give Au(110), so Au(100) is taken as a typo. The caption calls the curve a linear sweep voltammogram, but it shows a full cycle.</tspan></text>
 </svg>

@@ -76,6 +76,7 @@ system:
     ph:
       value: 9.1
     type: aqueous
+    comment: The paper uses phosphate buffers for pH 3 to 9. The phosphate buffer is assumed for pH 9.1, which lies just above this range. The paper compares the pztc values of phosphate buffer solutions up to pH 9.1.
   electrochemicalCell:
     comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at Platinum Single Crystal Electrodes, Electroanalytical Chemistry 24 (2011) 75 (ref. 25).
     type: glass electrochemical cell

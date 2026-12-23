@@ -60,6 +60,7 @@ system:
         source:
           purity:
             grade: highest available quality
+    comment: The paper repeated all electrochemical experiments with ferrocene added, to refer the potentials to Fc/Fc+. The caption of Figure 11 names only the dry liquid, so ferrocene is not listed.
     type: ionic liquid
   atmosphere:
     type: glovebox

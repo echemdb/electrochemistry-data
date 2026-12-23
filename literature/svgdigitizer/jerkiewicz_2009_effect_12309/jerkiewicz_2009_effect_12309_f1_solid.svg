@@ -162,4 +162,14 @@
        id="tspan853"
        x="2043.2021"
        y="230.72894">Figure: 1</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-weight:bold;font-size:48px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold Italic';letter-spacing:0px"
+     x="1582.3584"
+     y="752.9434"
+     id="text902-comment"><tspan
+       sodipodi:role="line"
+       x="1582.3584"
+       y="752.9434"
+       id="tspan904-comment">comment: The potentials were measured vs. RHE in 0.05 M H2SO4 and converted by the authors to the SHE scale with their eq 2, which is written for the RHE in 0.1 M H2SO4 (E_SHE = E_RHE - 0.075 V). The Experimental section quotes the potential range of the CV that verified the Pt(111) surface once as 0.05 to 0.84 V vs. SHE and once as 0.06 to 0.90 V vs. RHE. The two ranges do not differ by the 0.075 V of eq 2.</tspan></text>
 </svg>

@@ -87,4 +87,10 @@ experimental:
       value: 298.15
       unit: K
       comment: Room temperature, no value given in the paper. Stated for the X-ray measurements in the same cell.
+figureDescription:
+  type: digitized
+  fields:
+  - name: E
+    reference: Ag/AgCl-3M
+    comment: The figure gives the potential vs. Ag/AgCl. The experimental section references all electrode potentials to a Ag/AgCl (3 M KCl) electrode.
 echemdbSchemaVersion: 0.12.0
