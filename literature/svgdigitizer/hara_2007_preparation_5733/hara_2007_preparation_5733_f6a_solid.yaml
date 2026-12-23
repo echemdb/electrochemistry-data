@@ -76,7 +76,7 @@ system:
         type: bead
   electrochemicalCell:
     type: three compartment glass cell
-    cellDescription: The working electrode was contacted with the electrolyte in the hanging meniscus configuration.
+    cellDescription: The cell had an additional inlet for dosing CO. The working electrode was brought into contact with the electrolyte under potential control, typically at E ≈ 0.400 V vs. RHE, in the hanging meniscus configuration.
     preparationProcedure:
       steps:
         - Cleaned in a hot 1:1 mixture of H2SO4 and HNO3.

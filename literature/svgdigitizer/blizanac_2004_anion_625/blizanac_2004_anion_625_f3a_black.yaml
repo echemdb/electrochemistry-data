@@ -17,16 +17,7 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-      - name: Ar
-        type: gas
-        source:
-          supplier: Bay Gas
-          purity:
-            grade: Research Purity
-        proportion:
-          value: 100
-          unit: volume percent
-    comment: The electrolyte was at room temperature.
+    comment: The electrolyte was at room temperature. Chemicals stated for the electrochemical measurements (RRDE).
   electrodes:
     - name: RE
       function: reference electrode

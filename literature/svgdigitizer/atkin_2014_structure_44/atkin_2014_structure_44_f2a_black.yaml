@@ -97,7 +97,7 @@ system:
   atmosphere:
     type: glovebox
   electrochemicalCell:
-    cellDescription: The Teflon cell is clamped over a Teflon-covered Viton O-ring onto the working electrode.
+    cellDescription: The Teflon cell is clamped over a Teflon-covered Viton O-ring onto the working electrode. The cell is connected to the in situ STM setup.
     parts:
       - name: cell body
         type: vessel
