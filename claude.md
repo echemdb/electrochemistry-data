@@ -170,6 +170,10 @@ pixi run -e dev validate-citation-keys  # Check every YAML citationKey exists in
 # known, no duplicate DOIs, no entry citing itself, every bib entry used
 pixi run -e dev validate-cited-dois
 
+# No mapping in an input YAML may have the same key twice (parsers keep the last value
+# and drop the first without a warning, e.g. after a merge conflict kept both sides)
+pixi run -e dev validate-duplicate-keys
+
 # Every input YAML must end with echemdbSchemaVersion == SCHEMA_VERSION
 pixi run -e dev validate-schema-version-stamps
 
