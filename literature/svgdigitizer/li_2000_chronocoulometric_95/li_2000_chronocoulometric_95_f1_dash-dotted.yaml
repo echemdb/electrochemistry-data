@@ -56,8 +56,7 @@ system:
             unit: MOhm cm
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q system.
-            - Purified with a Milli-Q plus UV system.
+            - Purified with a tandem of a Milli-Q system and a Milli-Q plus UV system.
       - concentration:
           unit: mol / l
           value: 0.1
