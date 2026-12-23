@@ -31,6 +31,8 @@ system:
           value: 0.1
         name: CsBr
         type: salt
+        source:
+          supplier: Aldrich
       - name: H2O
         type: solvent
       - concentration:
@@ -38,12 +40,16 @@ system:
           value: 0.05
         name: CsOH
         type: base
+        source:
+          supplier: Aldrich
     ph:
       value: 12.5
     type: aqueous
   electrochemicalCell:
     references:
       - https://doi.org/10.1021/jp012960t
+    type: drop cell
+    cellDescription: The reference and counter electrodes were immersed in the electrolyte droplet on the surface of the working electrode. The same cell was used for in situ TRXD and electrochemical measurements.
 source:
   citationKey: nakamura_2014_structural_22136
   url: https://doi.org/10.1021/jp506979p

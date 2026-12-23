@@ -24,6 +24,8 @@ system:
           cas: 7732-18-5
           smiles: O
     type: aqueous
+  electrochemicalCell:
+    cellDescription: The cyclic voltammogram was obtained in a cell separate from the X-ray scattering cell.
 source:
   citationKey: ocko_1996_halide_55
   url: https://doi.org/10.1557/PROC-451-55

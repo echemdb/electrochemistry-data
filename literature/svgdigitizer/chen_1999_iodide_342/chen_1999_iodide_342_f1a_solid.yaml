@@ -20,6 +20,15 @@ system:
       preparationProcedure:
         steps:
           - Flame annealed and quenched with Millipore water before each experiment.
+    - name: CE
+      function: counter electrode
+      material: Au
+      shape:
+        type: coil
+      preparationProcedure:
+        steps:
+          - Cleaned by flame annealing before each experiment.
+          - Quenched with Millipore water.
   electrolyte:
     components:
       - concentration:
@@ -31,10 +40,6 @@ system:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       # purification: Purified by calcination, recrystallization, and drying.
-        source:
-          supplier: Fisher
-          purity:
-            grade: ACS Certified
         preparationProcedure:
           steps:
             - Purified as described in the reference.
@@ -56,7 +61,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q plus UV system.
+            - Purified with a tandem of a Milli-Q system and a Milli-Q plus UV system.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -71,10 +76,19 @@ system:
           purity:
             value: 99.99
             unit: pct
+            comment: Purity stated as >99.99 %.
         type: salt
         chemicalIdentifiers:
           cas: 7681-11-0
           smiles: '[K+].[I-]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 11
     type: aqueous

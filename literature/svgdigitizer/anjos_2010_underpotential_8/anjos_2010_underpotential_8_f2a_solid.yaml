@@ -27,9 +27,19 @@ system:
           value: 0.1
           unit: mol / l
         source:
-          supplier: Merck
           purity:
-            grade: 69-72.0%
+            comment: Printed as 69-72%.
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          purity:
+            grade: ultra-high purity
+        proportion:
+          value: 100
+          unit: volume percent
   electrodes:
     - name: WE
       function: working electrode
@@ -59,6 +69,19 @@ system:
         type: gas
   electrochemicalCell:
     cellDescription: The cell is the EC chamber of a combined XPS-electrochemistry instrument under argon.
+    type: three-electrode electrochemical cell
+    references:
+      - https://doi.org/10.1007/s10008-004-0547-4
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    preparationProcedure:
+      steps:
+        - Cleaned in a NOCHROMIX bath overnight.
+        - Rinsed thoroughly with ultrapure water.
 experimental:
   tags:
     - BCV

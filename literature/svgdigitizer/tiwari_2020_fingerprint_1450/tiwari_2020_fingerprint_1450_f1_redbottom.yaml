@@ -49,6 +49,13 @@ system:
         proportion:
           value: 100
           unit: volume percent
+    electrolyteContainer:
+      parts:
+        - name: flasks
+          type: flask
+          components:
+            - name: flask
+              material: PFA
     preparationProcedure:
       steps:
         - Prepared and transferred with PFA flasks and tubing to avoid contamination from glass.
@@ -59,11 +66,21 @@ system:
         type: gas
   electrochemicalCell:
     type: hanging meniscus cell
-    cellDescription: Hanging meniscus cell for UHV-EC transfer measurements; cell body material is Kel-F as documented by related manuscript context.
+    cellDescription: The cell is interfaced with an ultrahigh vacuum system.
     parts:
       - name: cell body
         type: vessel
-        description: Kel-F hanging meniscus cell body.
+        components:
+          - name: cell body
+            material: Kel-F
+      - name: tubing
+        type: tubing
+        description: Used for the preparation and transfer of the electrolyte.
+        components:
+          - name: tubing
+            material: PFA
+    references:
+      - https://doi.org/10.1002/cphc.201900588
   electrodes:
     - name: CE
       function: counter electrode

@@ -31,6 +31,8 @@ system:
           unit: mol / l
         source:
           supplier: Fisher
+          purity:
+            grade: Optima
     ph:
       value: 1
     comment: Measurement was done with a hanging meniscus configuration.
@@ -56,4 +58,7 @@ system:
         references:
           - https://doi.org/10.1016/0039-6028(75)90409-4
       description: Miscut from the (0001) face corrected to better than 0.1 deg. Bulk mosaic width 0.05 deg.
+  electrochemicalCell:
+    type: hanging meniscus cell
+    cellDescription: Measured in the hanging meniscus configuration.
 echemdbSchemaVersion: 0.12.0

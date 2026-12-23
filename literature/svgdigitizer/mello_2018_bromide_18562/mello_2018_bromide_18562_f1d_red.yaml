@@ -36,6 +36,10 @@ system:
         chemicalIdentifiers:
           cas: 7558-79-4
           smiles: '[Na+].[Na+].[O-]P(=O)(O)[O-]'
+        source:
+          supplier: Fluka
+          purity:
+            grade: TraceSELECT
       - name: H2O
         type: solvent
         preparationProcedure:
@@ -51,6 +55,10 @@ system:
         chemicalIdentifiers:
           cas: 7558-80-7
           smiles: '[Na+].[O-]P(=O)(O)O'
+        source:
+          supplier: Fluka
+          purity:
+            grade: TraceSELECT
       - concentration:
           unit: mol / l
           value: 0.01
@@ -59,11 +67,28 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          supplier: Merck
+          purity:
+            grade: Suprapur
+            value: 99.99
+            unit: pct
     ph:
       value: 4.5
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Korzeniewski, Climent, Feliu, Electrochemistry at Platinum Single Crystal Electrodes, Electroanalytical Chemistry 24 (2011) 75 (ref. 25).
+    type: glass electrochemical cell
+    cellDescription: Cell with three electrodes.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+    preparationProcedure:
+      steps:
+        - Glassware was cleaned with ultrapure water (Elga PureLab Ultra, 18.2 MΩ cm).
 source:
   citationKey: mello_2018_bromide_18562
   url: https://doi.org/10.1021/acs.jpcc.8b05685

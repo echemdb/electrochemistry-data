@@ -75,7 +75,9 @@ system:
         source:
           supplier: IoLiTec
           purity:
-            grade: '>99%'
+            value: 99
+            unit: pct
+            comment: Purity stated as >99 %.
         preparationProcedure:
           steps:
             - Vacuum dried at 80°C for 24 h.
@@ -101,6 +103,14 @@ system:
           value: 0.5
           unit: ppm
         comment: Below 0.5 ppm.
+  electrochemicalCell:
+    parts:
+      - name: cell
+        type: vessel
+        components:
+          - material: KelF
+          - material: Teflon
+    cellDescription: In-house designed cell for a volume of 200 µL.
 source:
   citationKey: schuett_2021_electrodeposition_20624
   url: https://doi.org/10.1002/anie.202107195

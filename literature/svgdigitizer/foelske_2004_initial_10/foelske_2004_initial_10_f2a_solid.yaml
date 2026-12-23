@@ -49,14 +49,18 @@ system:
       comment: Named "Pt pseudo-reference electrode" in the paper.
       preparationProcedure:
         steps:
-          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Cleaned together with the STM cell before each measurement.
+          - Cleaned in a 2:1 mixture of concentrated H2SO4 and H2O2.
+          - Cleaned in concentrated HNO3.
           - Rinsed thoroughly with Millipore water.
     - name: CE
       function: counter electrode
       material: Pt
       preparationProcedure:
         steps:
-          - Cleaned together with the STM cell before each measurement, first in concentrated H2SO4 and H2O2 (2:1), then in concentrated HNO3.
+          - Cleaned together with the STM cell before each measurement.
+          - Cleaned in a 2:1 mixture of concentrated H2SO4 and H2O2.
+          - Cleaned in concentrated HNO3.
           - Rinsed thoroughly with Millipore water.
     - name: WE
       function: working electrode
@@ -76,4 +80,18 @@ system:
           - Mounted in the electrochemical STM cell and exposed to the electrolyte at -1.0 V, scanned to -1.2 V and back to -1.0 V to reduce the air-formed oxide film.
   electrochemicalCell:
     cellDescription: The working electrode is mounted in a small electrochemical STM cell made of PCTFE (Kel-F).
+    type: electrochemical STM cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: PCTFE
+            description: Called Kel-F in the paper.
+    preparationProcedure:
+      steps:
+        - Cleaned with the two Pt electrodes prior to each measurement.
+        - Cleaned in a 2:1 mixture of concentrated H2SO4 and H2O2.
+        - Cleaned in concentrated HNO3.
+        - Rinsed thoroughly with Millipore water.
 echemdbSchemaVersion: 0.12.0

@@ -36,6 +36,14 @@ system:
           supplier: Wako
           purity:
             grade: Superior
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 6.5
   electrodes:
@@ -53,8 +61,21 @@ system:
         purity:
           value: 99.9
           unit: pct
+        comment: Prepared from a Fe single crystal rod. The orientation was verified within ±1° by Laue backscattering.
       preparationProcedure:
         steps:
-          - Created from a single crystalline rod.
-          - Orientation by Laue backscattering, mechanically polished and etched.
+          - Mechanically polished.
+          - Etched in 3% HF - 97% H2O2 solution for 10 min to remove the damaged layers.
+  electrochemicalCell:
+    type: EC-AFM cell
+    parts:
+      - name: cantilever mount
+        type: holder
+      - name: O-ring
+        type: seal
+      - name: spring clip
+        type: clamp
+        description: Holds the cantilever in the fluid space.
+    cellDescription: The space surrounded by the working electrode, the cantilever mount and the O-ring was filled with the electrolyte. The cell has a fluid inlet and a fluid outlet.
+    comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
 echemdbSchemaVersion: 0.12.0

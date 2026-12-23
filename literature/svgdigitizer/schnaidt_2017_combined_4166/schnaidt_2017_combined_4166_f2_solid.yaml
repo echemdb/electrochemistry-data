@@ -37,7 +37,7 @@ system:
       material: Pt
       preparationProcedure:
         steps:
-          - Cleaned in UHV by Ar+ sputtering (0.6 kV, 4 mA cm-2) and cycles of heating to 1000 K at 4 K s-1 and cooling to room temperature at 2 K s-1.
+          - Cleaned in UHV by Ar+ sputtering (0.6 kV, 4 µA cm-2) and cycles of heating to 1000 K at 4 K s-1 and cooling to room temperature at 2 K s-1.
           - Exposed to 10 L of oxygen at 800 K during the last cooling step, followed by a final heating to 900 K and cooling cycle.
           - Characterized by STM in UHV before transfer to the electrochemical flow cell via the transfer chamber.
         comment: Preparation described in Bergbreiter, PhD thesis, Ulm University (2011) (ref. 57, https://doi.org/10.18725/OPARU-1911) and Roos et al., J. Am. Chem. Soc. 133 (2011) 9208 (ref. 58, https://doi.org/10.1021/ja2025855).
@@ -97,10 +97,45 @@ system:
           supplier: MTI
           purity:
             grade: 6N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Heinen, Chen, Jusys, Behm, Electrochim. Acta 52 (2007) 5634 (ref. 47, https://doi.org/10.1016/j.electacta.2007.01.055), Jusys, Massong, Baltruschat, J. Electrochem. Soc. 146 (1999) 1093 (ref. 52, https://doi.org/10.1149/1.1391726) and Jusys, Behm, J. Phys. Chem. B 105 (2001) 10874 (ref. 55, https://doi.org/10.1021/jp011510y).
-    cellDescription: The working electrode is mounted on a tantalum sample holder and pressed face down by a copper rod against the O-ring of the dual thin-layer flow cell.
+    cellDescription: Thin-layer flow cell with two compartments. The electrolyte passes the working electrode in the first compartment and then flows into the second one. The reference electrode sits at the outlet. The cell is mounted on a tube and moved vertically into a transfer chamber that is connected to the main UHV chamber, where it is brought into contact with the electrode. A gate valve can seal the retracted cell off from the transfer chamber. The Kel-F cell body sits on a stainless steel tube, and the sample rests face down on it. The O-ring is held in a circular groove of the cell body and sealed by the working electrode pressing on it. A glass frit in the centre of the top of the cell body keeps the counter electrode apart from the cell compartment. Supply bottles outside the transfer chamber drive the electrolyte flow by their hydrostatic pressure. The working electrode is mounted on a tantalum sample holder and pressed face down onto the O-ring by a copper rod.
+    type: dual thin-layer flow cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: Kel-F
+      - name: O-ring
+        type: seal
+        description: 7 mm inner diameter and 0.5 mm thick.
+        components:
+          - name: O-ring
+            material: perfluoroelastomer
+            description: FPM grade.
+            source:
+              supplier: Arcus GmbH
+      - name: glass frit
+        type: frit
+        components:
+          - name: glass frit
+            material: glass
+      - name: supply bottles
+        type: reservoir
+      - name: capillaries
+        type: tubing
+        description: 1/16″ capillaries, enclosed in N2-flushed tubes so that less O2 diffuses through their walls.
+        components:
+          - name: capillaries
+            material: PFA+
+            source:
+              manufacturer: DuPont
+              supplier: IDEX
   atmosphere:
     type: inert chamber
     components:

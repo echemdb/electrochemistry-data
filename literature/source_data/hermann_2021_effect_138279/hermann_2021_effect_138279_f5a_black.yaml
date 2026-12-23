@@ -45,6 +45,7 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+          comment: Given by the authors with the data, not stated in the publication.
         chemicalIdentifiers:
           cas: 64-18-6
           smiles: OC=O
@@ -90,8 +91,21 @@ system:
           - Cleanliness and surface quality checked by voltammograms in 0.1 M H2SO4 (Merck, suprapur) in the double-layer region.
           - Rinsed thoroughly with ultrapure water to remove sulfate before immersion.
   electrochemicalCell:
-    type: beaker cell
-    cellDescription: The working electrode was immersed in the hanging meniscus configuration.
+    type: jacketed glass cell
+    cellDescription: Conventional three-electrode setup. The working electrode was immersed in a hanging meniscus configuration. The reference electrode was connected via a Haber-Luggin capillary. The cell body was surrounded by a water jacket.
+    parts:
+      - name: cell body
+        type: vessel
+        description: Surrounded by a water jacket.
+        components:
+          - name: cell body
+            material: glass
+      - name: Haber-Luggin capillary
+        type: capillary
+        description: Connects the reference electrode.
+    preparationProcedure:
+      steps:
+        - Ultrapure water (18.2 MOhm cm, TOC 3 ppb or less) was used for apparatus cleaning.
 source:
   citationKey: hermann_2021_effect_138279
   url: https://doi.org/10.1016/j.electacta.2021.138279

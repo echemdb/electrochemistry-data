@@ -18,7 +18,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q Integral Water Purification System.
+            - Purified with a Millipore system.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -33,9 +33,19 @@ system:
           value: 0.5
           unit: mol / l
         source:
-          supplier: Merck
           purity:
             grade: suprapur
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
+        source:
+          purity:
+            grade: '5.0'
   electrodes:
     - name: WE
       function: working electrode
@@ -44,9 +54,17 @@ system:
       crystallographicOrientation: poly
       preparationProcedure:
         steps:
-          - Flame and oxygen annealed before measurement.
-          - details see https://doi.org/10.1007/s12678-016-0331-0.
+          - Flame annealed in a hydrogen-oxygen flame enriched in hydrogen (H2/O2 10:1) for ca. 1 min.
+          - Cooled for 4 min in a cooling cell purged with Ar/H2 (2:1).
+          - Submerged in UHP water.
+          - Transferred with a droplet of UHP water to the induction-annealing cell.
+          - Induction annealed at ca. 1100 °C for 2 min in Ar/H2 (2:1).
+          - Cooled slowly (ca. 5 min) in the same atmosphere.
+          - Covered with UHP water.
+          - Transferred to the electrochemical cell protected by a droplet of UHP water.
         comment: Preparation described in Arulmozhi, Jerkiewicz, Electrocatalysis 7 (2016) 507 (ref. 1, https://doi.org/10.1007/s12678-016-0331-0) and Arulmozhi, Jerkiewicz, Electrocatalysis 8 (2017) 399 (ref. 2, https://doi.org/10.1007/s12678-017-0385-7).
+        references:
+          - https://doi.org/10.1007/s12678-017-0385-7
       description: Spherical, polyoriented monocrystalline Pt electrode, measured as a whole sphere. Held in a quartz-tube electrode holder with Pt wire contacts.
       comment: Labelled "Pt(spherical)" in the figure and "Pt(poly)" in the caption.
       shape:
@@ -64,7 +82,50 @@ system:
       shape:
         type: mesh
   electrochemicalCell:
-    cellDescription: The reference electrode assembly is fitted with a Luggin capillary.
+    cellDescription: The main cell body has five ports in the form of female joints and is placed inside a custom-built Faraday cage. The cell is equipped with Teflon stopcocks, gas inlets and a gas bubbler. The cell is filled with about 35 mL of electrolyte. The reference electrode is a reversible hydrogen electrode with a Luggin capillary. The working electrode is used in the hanging meniscus configuration.
+    type: jacketed Pyrex glass cell
+    parts:
+      - name: main cell body
+        type: vessel
+        description: Jacketed. Has five ports in the form of female joints.
+        components:
+          - name: main cell body
+            material: Pyrex glass
+      - name: stopcocks
+        type: valve
+        components:
+          - name: stopcocks
+            material: Teflon
+      - name: gas bubbler
+        type: gas outlet
+        description: Outgassing bubbler connected to the cell.
+      - name: Teflon tubes
+        type: tubing
+        description: Supply the gases to the cell.
+        components:
+          - name: Teflon tubes
+            material: Teflon
+      - name: wash bottles
+        type: reservoir
+        description: Part of the gas supply system.
+      - name: Luggin capillary
+        type: capillary
+        description: Part of the reference electrode assembly.
+      - name: Teflon connector
+        type: holder
+        description: Locks the position of the working electrode and the height of the hanging meniscus.
+        components:
+          - name: Teflon connector
+            material: Teflon
+    preparationProcedure:
+      steps:
+        - Degreased with hot acetone before the first cleaning.
+        - Soaked in acidified KMnO4 solution (about 3.0 g/L KMnO4 with 200 mL/L concentrated H2SO4).
+        - Treated with piranha solution (H2SO4, UHP water and H2O2 in 1:1:4 ratio by volume) and rinsed with UHP water, repeated at least three times.
+        - Rinsed with UHP water at least ten times.
+        - Soaked in vigorously boiling UHP water for at least 2 h followed by rinsing, repeated at least three times.
+        - Stored in a closed container submerged in H2SO4 solution and used within a week, with a final boiling step before use.
+        - Teflon and Viton parts were cleaned in an ultrasonic bath in acetone, ethanol and UHP water for at least 10 min each and rinsed at least ten times with flowing UHP water.
 experimental:
   tags:
     - BCV

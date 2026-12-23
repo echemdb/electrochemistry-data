@@ -81,6 +81,23 @@ system:
             - Vacuum dried at 50-80 °C for 24 h.
         type: solvent
     type: ionic liquid
+  electrochemicalCell:
+    parts:
+      - name: O-ring
+        type: seal
+        description: Clamped onto the working electrode by the PEEK cover. Prevents leakage of the cell and limits the active surface of the working electrode to 0.38 cm2.
+        components:
+          - name: O-ring
+            material: Viton
+            source:
+              supplier: Kremer GmbH
+      - name: cover
+        type: lid
+        components:
+          - name: cover
+            material: polyether ether ketone
+            description: Called PEEK in the paper.
+    cellDescription: The measurement cell consisted of a sample holder for the Microcell HC (rhd instruments) platform. The working electrode was fixed on a gold-plated copper base by a spring. The O-ring was clamped onto the working electrode by the PEEK cover and limited the active area. The cell had a volume of about 50 µL. The reference electrode was inserted through a small hole in the counter electrode.
 source:
   citationKey: wallauer_2013_differential_1143
   url: https://doi.org/10.5560/ZNB.2013-3153

@@ -52,4 +52,6 @@ system:
           - Brought into a hydrogen stream for a few seconds.
           - Immersed into ultrapure water saturated with hydrogen.
           - Transferred into the cell protected by a droplet of ultrapure water.
+  electrochemicalCell:
+    cellDescription: Measured in the hanging meniscus configuration, so that only the (111) face of the bead was in contact with the electrolyte.
 echemdbSchemaVersion: 0.12.0

@@ -31,6 +31,10 @@ system:
         chemicalIdentifiers:
           cas: 7601-89-0
           smiles: '[O-]Cl(=O)(=O)=O.[Na+]'
+        source:
+          supplier: Fluka
+          purity:
+            grade: puriss. p.a.
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -39,11 +43,22 @@ system:
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
+      - name: N2
+        type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          smiles: N#N
+        source:
+          purity:
+            grade: 5N
+        proportion:
+          value: 100
+          unit: volume percent
     type: aqueous
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
-    cellDescription: The electrochemical measurements were performed in Ulm in the hanging meniscus configuration.
+    cellDescription: Measured in Ulm with the hanging meniscus technique. Contact with the electrolyte was established under potential control.
 source:
   citationKey: wandlowski_1996_structural_10277
   url: https://doi.org/10.1021/jp9600064

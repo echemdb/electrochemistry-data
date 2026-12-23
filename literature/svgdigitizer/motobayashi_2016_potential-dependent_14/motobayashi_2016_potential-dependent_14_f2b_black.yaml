@@ -33,6 +33,8 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1021/jz401645c
+    type: spectroelectrochemical setup for SEIRAS
+    cellDescription: Spectroelectrochemical cell for SEIRAS with simultaneous CV measurement.
   atmosphere:
     type: vacuum
 source:

@@ -18,6 +18,9 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          purity:
+            grade: highest purity available
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -31,7 +34,12 @@ system:
         chemicalIdentifiers:
           cas: 7758-02-3
           smiles: '[K+].[Br-]'
+        source:
+          purity:
+            grade: highest purity available
     type: aqueous
+  electrochemicalCell:
+    cellDescription: The electrode was in contact with the electrolyte via a meniscus. The meniscus height slightly increased with time due to slow evaporation of the electrolyte.
 source:
   citationKey: kerner_2002_measurement_2055
   url: https://doi.org/10.1016/S0013-4686(02)00073-7

@@ -51,7 +51,10 @@ system:
         source:
           supplier: Air Products
           purity:
-            value: 5.0
+            grade: '5.0'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 13
   electrodes:
@@ -85,8 +88,5 @@ system:
     type: three-electrode cell
     preparationProcedure:
       steps:
-        - Boiled in ultra clean water.
-    parts:
-      - name: glass
-        type: cell
+        - The cell and glassware were boiled in ultra clean water (Millipore MilliQ gradient A10 system, 18.2 MΩ cm) before each experiment.
 echemdbSchemaVersion: 0.12.0

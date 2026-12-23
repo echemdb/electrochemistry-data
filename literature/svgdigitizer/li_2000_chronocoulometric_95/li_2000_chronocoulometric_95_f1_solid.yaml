@@ -43,6 +43,8 @@ system:
         chemicalIdentifiers:
           cas: 7601-90-3
           smiles: Cl(=O)(=O)(=O)O
+        source:
+          supplier: Seastar Chemicals
       - name: H2O
         type: solvent
         chemicalIdentifiers:
@@ -52,6 +54,9 @@ system:
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
+        preparationProcedure:
+          steps:
+            - Purified with a tandem of a Milli-Q system and a Milli-Q plus UV system.
       - concentration:
           unit: mol / l
           value: 0.1
@@ -60,9 +65,28 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     ph:
       value: 3
     type: aqueous
+  electrochemicalCell:
+    type: three-electrode glass cell
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
+      - name: salt bridge
+        type: salt bridge
+        description: Filled with saturated KCl solution. Connects the SCE to the electrolyte.
 source:
   citationKey: li_2000_chronocoulometric_95
   url: https://doi.org/10.1016/S0022-0728(00)00199-6

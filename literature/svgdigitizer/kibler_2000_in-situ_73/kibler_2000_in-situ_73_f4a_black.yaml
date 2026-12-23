@@ -12,8 +12,6 @@ system:
             - Purified with a Milli-Q system.
         purity:
           grade: ultrapure
-          totalIonConductivity: {value: 18.2, unit: MOhm cm}
-          totalOrganicCarbon: {value: 3, unit: "ppb"}
       - name: H2SO4
         type: acid
         source:

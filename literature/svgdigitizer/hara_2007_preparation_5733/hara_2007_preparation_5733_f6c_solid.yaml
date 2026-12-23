@@ -43,6 +43,14 @@ system:
           supplier: Merck
           purity:
             grade: suprapure
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        proportion:
+          value: 100
+          unit: volume percent
     comment: Every electrolyte was purged with Ar before and throughout each experiment.
   electrodes:
     - name: CE
@@ -58,20 +66,26 @@ system:
       crystallographicOrientation: '110'
       source:
         manufacturer: homemade
-        comment: The bead was made from a Pd wire (99.999 %, Goodfellows).
+        comment: The bead was made from a Pd wire (99.999 %, Goodfellows). The wire was etched in aqua regia, rinsed with Milli-Q water, dried and melted to a bead with an electron beam in a vacuum chamber (base pressure <1e-6 mbar). The bead was etched with aqua regia, oriented with a He-Ne laser, polished mechanically to a hemispherical shape (1200 SiC, diamond paste, 0.03 µm Al2O3) and checked by X-ray diffraction. The freshly prepared electrode was annealed by inductive heating in 5N argon for 6 h at 900 °C.
       preparationProcedure:
         steps:
-          - Pd wire etched in aqua regia, rinsed with Milli-Q water and dried.
-          - Forming of liquid bead by using an electron beam in a vacuum chamber.
-          - Polishing of the bead to achieve the desired surface orientation.
-          - Inductive annealed for 6h at 900 °C in 5N argon.
-          - 15 min inductive annealing before each measurement.
+          - Annealed for 15 min by inductive heating in argon before each experiment.
+          - Cooled slowly to room temperature in a stream of argon.
+          - Transferred to the cell and immersed under potential control at 0.400 V vs. RHE.
       description: Single crystal bead, typical bead diameters 2 to 3 mm. Polished to a hemispherical shape.
       shape:
         type: bead
   electrochemicalCell:
     type: three compartment glass cell
+    cellDescription: The cell had an additional inlet for dosing CO. The working electrode was brought into contact with the electrolyte under potential control, typically at E ≈ 0.400 V vs. RHE, in the hanging meniscus configuration.
     preparationProcedure:
       steps:
-        - Cleaned in hot H2SO4 and HNO3 (1:1), then rinsed repeatedly with Milli-Q water.
+        - Cleaned in a hot 1:1 mixture of H2SO4 and HNO3.
+        - Rinsed repeatedly with Milli-Q water.
+    parts:
+      - name: cell body
+        type: vessel
+        components:
+          - name: cell body
+            material: glass
 echemdbSchemaVersion: 0.12.0

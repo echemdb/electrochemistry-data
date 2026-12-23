@@ -21,14 +21,6 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-        source:
-          purity:
-            grade: suprapur
-      - name: N2
-        type: gas
-        source:
-          purity:
-            grade: 5N
     ph:
       value: 4
     comment: details see https://doi.org/10.1016/0022-0728(96)04700-6
@@ -50,6 +42,8 @@ system:
           - Cooled down in the same gas stream within 2 min.
           - Introduced into the cell under the protecting gas stream.
       description: Preparation most probably yields reconstructed Ir(100)-(5x1) surfaces.
+  electrochemicalCell:
+    cellDescription: The electrode was introduced into the cell under a protecting N2 + 1% H2 gas stream.
 experimental:
   tags:
     - BCV
