@@ -51,7 +51,7 @@ system:
     type: aqueous
   electrochemicalCell:
     comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
-    cellDescription: The working electrode is pressed onto an O-ring gasket (Kalrez, 6 mm diameter) on top of a miniaturized KEL-F flow cell inside a UHV-electrochemistry transfer system. Electrical contact to the working electrode is made with a wobble stick.
+    cellDescription: The miniaturized cell sits on a glass tube. It is raised through a gate valve into the pre-chamber of the UHV system and touches the crystal from below. The RHE is connected at the electrolyte inlet. The gasket sits at the top of the cell, and a wobble stick presses the crystal onto it. The wobble stick also makes the electrical contact to the working electrode.
     type: electrochemical flow cell
     parts:
       - name: cell body

@@ -64,4 +64,5 @@ system:
   electrochemicalCell:
     cellDescription: Total volume of 100-120 mL.
     type: two-compartment electrochemical cell
+    comment: The paper does not state which of its two cells recorded the CV. The CV was not part of the AC electrolysis, so the 100-120 mL cells are assumed.
 echemdbSchemaVersion: 0.12.0
