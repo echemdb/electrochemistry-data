@@ -50,7 +50,7 @@ system:
           smiles: Cl(=O)(=O)(=O)O
     type: aqueous
   electrochemicalCell:
-    comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24).
+    comment: Cell described in Hoster, Behm, in Fuel Cell Catalysis, a Surface Science Approach (Ed. Koper), Wiley (2009) 465 (ref. 24). The paper says that base voltammograms were recorded either in quiescent or in flowing electrolyte, and does not say which applies to this curve.
     cellDescription: The miniaturized cell sits on a glass tube. It is raised through a gate valve into the pre-chamber of the UHV system and touches the crystal from below. The RHE is connected at the electrolyte inlet. The gasket sits at the top of the cell, and a wobble stick presses the crystal onto it. The wobble stick also makes the electrical contact to the working electrode.
     type: electrochemical flow cell
     parts:

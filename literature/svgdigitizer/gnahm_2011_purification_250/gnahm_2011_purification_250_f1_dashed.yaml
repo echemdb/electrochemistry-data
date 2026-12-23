@@ -67,12 +67,13 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Vacuum-drying at 2E-4 mbar at 80°C for 24 h.
+            - Vacuum-dried for 24 h at typically 80 °C at 2e-4 mbar (Vacuubrand pump with a liquid nitrogen trap).
         source:
           supplier: Merck
           purity:
             grade: high purity
     type: ionic liquid
+    comment: The results section states drying over night at 80 °C.
   electrochemicalCell:
     references:
       - https://doi.org/10.1016/j.electacta.2009.08.031

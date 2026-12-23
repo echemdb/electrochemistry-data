@@ -64,7 +64,11 @@ system:
             value: 10
             unit: ppm
             comment: Chloride below 10 ppm.
-        comment: 'Named [BMP]Tf2N in the paper. Li-free synthesis. Stored in a closed bottle in an argon-filled glovebox with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres).'
+        preparationProcedure:
+          steps:
+            - Dried under vacuum at 120 °C to a water content well below 1 ppm.
+            - Stored in a closed bottle in an argon-filled glove box with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres).
+        comment: Named [BMP]Tf2N in the paper. Li-free synthesis.
         type: solvent
     type: ionic liquid
   electrochemicalCell:
@@ -86,6 +90,7 @@ system:
       steps:
         - All parts in contact with the electrolyte were cleaned in a 50:50 vol% mixture of H2SO4 and H2O2.
         - The parts were refluxed in pyrogen-free water prior to use.
+    comment: The paper does not say whether the voltammograms were recorded in a glovebox or in the Ar-filled STM cylinder.
 source:
   citationKey: borisenko_2006_situ_6250
   url: https://doi.org/10.1021/jp057337d

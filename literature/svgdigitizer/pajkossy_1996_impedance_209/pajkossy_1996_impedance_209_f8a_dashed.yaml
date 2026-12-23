@@ -40,6 +40,9 @@ system:
           supplier: Fluka
           purity:
             grade: puriss
+        preparationProcedure:
+          steps:
+            - Twice recrystallized.
       - name: H2O
         type: solvent
         chemicalIdentifiers:

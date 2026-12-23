@@ -64,6 +64,10 @@ system:
           supplier: IoLiTec
           purity:
             grade: highest available quality
+        preparationProcedure:
+          steps:
+            - Dried under vacuum at 120 °C to a water content well below 1 ppm.
+            - Stored in a closed bottle in an argon-filled glove box with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres).
     type: ionic liquid
   electrochemicalCell:
     parts:

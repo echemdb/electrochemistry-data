@@ -65,6 +65,11 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        preparationProcedure:
+          steps:
+            - Purified as described in the reference.
+          references:
+            - https://doi.org/10.1149/1.2108505
       - concentration:
           value: 0.0001
           unit: mol / l

@@ -60,6 +60,9 @@ system:
           supplier: Fluka
           purity:
             grade: puriss
+        preparationProcedure:
+          steps:
+            - Twice recrystallized.
       - name: N2
         type: gas
         chemicalIdentifiers:

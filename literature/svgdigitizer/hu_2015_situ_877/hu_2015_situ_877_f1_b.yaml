@@ -62,9 +62,6 @@ system:
           purity:
             value: 99
             unit: pct
-        preparationProcedure:
-          steps:
-            - Vacuum dried at 80°C for 24 h.
         type: solvent
       - concentration:
           unit: mol / l
@@ -80,6 +77,9 @@ system:
             unit: pct
         type: salt
     type: ionic liquid
+    preparationProcedure:
+      steps:
+        - Dried under vacuum at 80 °C for 24 h in a closed bottle in an argon-filled glove box to remove the remaining atmosphere and water.
   atmosphere:
     type: glovebox
     components:
@@ -89,6 +89,8 @@ system:
           unit: volume percent
         type: gas
     description: Trace amounts of oxygen and water could hardly be avoided even in the glove box.
+  electrochemicalCell:
+    cellDescription: Measured with the hanging meniscus method.
 source:
   citationKey: hu_2015_situ_877
   url: https://doi.org/10.1007/s11434-015-0746-7
