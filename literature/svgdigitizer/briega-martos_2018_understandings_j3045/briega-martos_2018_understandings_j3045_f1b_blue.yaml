@@ -59,6 +59,9 @@ system:
           totalIonConductivity:
             value: 18.2
             unit: MOhm cm
+        preparationProcedure:
+          steps:
+            - Purified with an Elga PureLab Ultra system.
       - concentration:
           unit: mmol / l
           value: 1

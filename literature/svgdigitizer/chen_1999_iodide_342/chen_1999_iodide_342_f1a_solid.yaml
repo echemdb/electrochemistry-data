@@ -61,7 +61,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q plus UV system.
+            - Purified with a tandem of a Milli-Q system and a Milli-Q plus UV system.
         purity:
           grade: ultrapure
           totalIonConductivity:

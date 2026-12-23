@@ -58,6 +58,9 @@ system:
         chemicalIdentifiers:
           cas: 7732-18-5
           smiles: O
+        preparationProcedure:
+          steps:
+            - Purified with an Elga PureLab Ultra system.
       - concentration:
           unit: mol / l
         name: HClO4

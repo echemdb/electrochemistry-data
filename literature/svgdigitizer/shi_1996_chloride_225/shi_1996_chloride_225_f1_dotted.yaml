@@ -39,6 +39,9 @@ system:
           totalIonConductivity:
             value: 18
             unit: MOhm cm
+        preparationProcedure:
+          steps:
+            - Purified with a Millipore system.
       - name: Ar
         type: gas
         chemicalIdentifiers:
