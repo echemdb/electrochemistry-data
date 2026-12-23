@@ -27,6 +27,7 @@ system:
           totalIonConductivity:
             value: 18
             unit: MOhm cm
+            comment: Resistivity stated as >18 MΩ cm.
       - name: NaOH
         type: base
         concentration:
