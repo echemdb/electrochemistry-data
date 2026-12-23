@@ -73,6 +73,7 @@ from echemdb_ecdata.bibliography import (
     validate_bib_keys,
     validate_bib_utf8,
 )
+from echemdb_ecdata.duplicates import validate_duplicate_keys
 
 logger = logging.getLogger("echemdb_ecdata")
 
@@ -984,11 +985,16 @@ def validate_new_input(base_ref="origin/main"):
     print("\nValidating units across all entries...")
     unit_errors = validate_units()
 
-    errors = ref_errors + doi_errors + unit_errors
+    # Cross-cutting: no YAML may have the same key twice in a mapping.
+    print("\nValidating duplicate keys across all entries...")
+    key_errors = validate_duplicate_keys()
+
+    errors = ref_errors + doi_errors + unit_errors + key_errors
     if errors:
         raise ValueError(
             f"Validation failed with {len(ref_errors)} citation-key reference "
-            f"error(s), {len(doi_errors)} DOI error(s) and "
-            f"{len(unit_errors)} unit error(s). "
+            f"error(s), {len(doi_errors)} DOI error(s), "
+            f"{len(unit_errors)} unit error(s) and "
+            f"{len(key_errors)} duplicate-key error(s). "
             f"See output above for details."
         )
