@@ -43,4 +43,10 @@ experimental:
   tags:
     - BCV
     - SHA
+figureDescription:
+  type: digitized
+  fields:
+  - name: E
+    reference: Ag/AgCl-3M-NaCl
+    comment: The figure gives the potential vs. Ag/AgCl. The experimental section references all potentials to a Ag/AgCl (3M NaCl) electrode.
 echemdbSchemaVersion: 0.12.0

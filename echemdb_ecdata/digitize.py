@@ -190,12 +190,96 @@ def _compute_sampling(svg_path, config, algorithm):
         return config.sampling_interval / x_unit.to(u.V)  # pylint: disable=no-member
 
 
+FIELD_OVERRIDE_KEYS = ("reference", "comment", "title")
+r"""
+Keys of a field in ``figureDescription.fields`` of an SVG's YAML that replace the
+values svgdigitizer reads from the SVG.
+
+The SVG keeps the reference as printed in the figure. When the publication names
+the reference electrode more specifically elsewhere (e.g. "Ag/AgCl" in the figure,
+"Ag/AgCl (3 M KCl)" in the experimental section), the YAML gives the specific one.
+The unit is not among these keys: changing it would change the meaning of the
+digitized values, so it must be fixed in the SVG.
+"""
+
+
+def _apply_field_overrides(metadata, overrides, yaml_name):
+    r"""
+    Apply the ``figureDescription.fields`` of an SVG's YAML (``overrides``) to
+    the fields svgdigitizer created from the SVG labels.
+
+    Each override is matched by ``name`` and updates both the field of the figure
+    (``figureDescription.fields``) and the field of the CSV
+    (``dataDescription.fields``), from which the resource schema is built.
+
+    EXAMPLES::
+
+        >>> metadata = {
+        ...     "figureDescription": {"fields": [
+        ...         {"name": "E", "unit": "V", "reference": "Ag/AgCl"},
+        ...         {"name": "j", "unit": "uA / cm2"}]},
+        ...     "dataDescription": {"fields": [
+        ...         {"name": "t", "unit": "s"},
+        ...         {"name": "E", "unit": "V", "reference": "Ag/AgCl"},
+        ...         {"name": "j", "unit": "A / m2"}]},
+        ... }
+        >>> _apply_field_overrides(metadata, [
+        ...     {"name": "E", "reference": "Ag/AgCl-3M", "comment": "Named in the text."}
+        ... ], "example.yaml")
+        >>> metadata["figureDescription"]["fields"][0]
+        {'name': 'E', 'unit': 'V', 'reference': 'Ag/AgCl-3M', 'comment': 'Named in the text.'}
+        >>> metadata["dataDescription"]["fields"][1]
+        {'name': 'E', 'unit': 'V', 'reference': 'Ag/AgCl-3M'}
+
+    Only the keys in ``FIELD_OVERRIDE_KEYS`` can be replaced::
+
+        >>> _apply_field_overrides(metadata, [{"name": "E", "unit": "mV"}], "example.yaml")
+        Traceback (most recent call last):
+        ...
+        ValueError: example.yaml: cannot set unit of E in figureDescription.fields.
+
+    The field must exist in the SVG::
+
+        >>> _apply_field_overrides(metadata, [{"name": "U", "reference": "SHE"}], "example.yaml")
+        Traceback (most recent call last):
+        ...
+        ValueError: example.yaml: figureDescription.fields has U, but the SVG has no such axis.
+
+    """
+    figure_fields = {f["name"]: f for f in metadata["figureDescription"]["fields"]}
+    data_fields = {f["name"]: f for f in metadata["dataDescription"]["fields"]}
+
+    for override in overrides:
+        name = override.get("name")
+        if name not in figure_fields:
+            raise ValueError(
+                f"{yaml_name}: figureDescription.fields has {name}, "
+                "but the SVG has no such axis."
+            )
+        keys = set(override) - {"name"}
+        invalid = sorted(keys - set(FIELD_OVERRIDE_KEYS))
+        if invalid:
+            raise ValueError(
+                f"{yaml_name}: cannot set {', '.join(invalid)} of {name} "
+                "in figureDescription.fields."
+            )
+        for key in FIELD_OVERRIDE_KEYS:
+            if key in override:
+                figure_fields[name][key] = override[key]
+        if "reference" in override and name in data_fields:
+            data_fields[name]["reference"] = override["reference"]
+
+
 def _digitize_single_svg(yaml_path, svg_path, outdir, config, bibdata):
     r"""Digitize a single SVG/YAML pair, writing CSV and JSON output."""
     algorithm = "mark-aligned" if config.skewed else "axis-aligned"
 
     with open(yaml_path, "r", encoding="utf-8") as fh:
         metadata = yaml.load(fh, Loader=yaml.SafeLoader)
+
+    # svgdigitizer replaces figureDescription.fields with the fields of the SVG
+    # labels, so the fields of the YAML are applied after digitizing.
+    field_overrides = (metadata.get("figureDescription") or {}).pop("fields", [])
 
     actual_sampling = None
     if config.sampling_interval is not None:
@@ -213,19 +297,20 @@ def _digitize_single_svg(yaml_path, svg_path, outdir, config, bibdata):
         )
 
     os.makedirs(outdir, exist_ok=True)
-    outdir_str = str(outdir)
-    csvname = _outfile(str(svg_path), suffix=".csv", outdir=outdir_str)
+    outdir = str(outdir)
+    csvname = _outfile(str(svg_path), suffix=".csv", outdir=outdir)
     svgfigure.df.to_csv(csvname, index=False)
 
     # Capture metadata once — CV.metadata is a property that returns a fresh
     # deep-copy on every access, so modifications must happen on the same dict
     # that is later passed to _create_package.
     metadata = svgfigure.metadata
+    _apply_field_overrides(metadata, field_overrides, yaml_path.name)
     _add_bib_to_metadata(metadata, bibdata, yaml_path.name)
     metadata["echemdbSchemaVersion"] = SCHEMA_VERSION
 
-    package = _create_package(metadata, csvname, outdir_str)
-    json_out = _outfile(str(svg_path), suffix=".json", outdir=outdir_str)
+    package = _create_package(metadata, csvname, outdir)
+    json_out = _outfile(str(svg_path), suffix=".json", outdir=outdir)
     with open(json_out, mode="w", encoding="utf-8") as json_file:
         _write_metadata(json_file, package.to_dict())
 
