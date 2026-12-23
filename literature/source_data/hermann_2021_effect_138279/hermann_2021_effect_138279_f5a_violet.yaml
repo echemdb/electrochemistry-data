@@ -96,7 +96,7 @@ system:
           - Rinsed thoroughly with ultrapure water to remove sulfate before immersion.
   electrochemicalCell:
     type: jacketed glass cell
-    cellDescription: The working electrode was immersed in the hanging meniscus configuration.
+    cellDescription: Conventional three-electrode setup. The working electrode was immersed in a hanging meniscus configuration. The reference electrode was connected via a Haber-Luggin capillary. The cell body was surrounded by a water jacket.
     parts:
       - name: cell body
         type: vessel

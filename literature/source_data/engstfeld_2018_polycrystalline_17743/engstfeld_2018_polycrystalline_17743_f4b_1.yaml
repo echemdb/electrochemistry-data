@@ -96,7 +96,7 @@ system:
     type: aqueous
   electrochemicalCell:
     type: hanging meniscus cell
-    cellDescription: The counter electrode is mounted in the first inlet of the hanging meniscus cell.
+    cellDescription: The cell is newly designed and is operated in the load lock chamber of a UHV-STM set-up. The Kel-F cell body contains a tube with an inner diameter of 5 mm to match the meniscus with the 6 mm sample. The cylinder has three in- and outlets for a Pt wire counter electrode, for the electrolyte supply from a glass bottle and towards the reference electrode and an electrolyte waste container. The cell is raised into the load lock and a droplet of electrolyte is formed on top of the cylinder before it is aligned with the sample facing down.
     parts:
       - name: cell body
         type: vessel
