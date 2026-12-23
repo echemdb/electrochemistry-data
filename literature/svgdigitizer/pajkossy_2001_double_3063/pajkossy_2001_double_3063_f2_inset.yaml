@@ -47,6 +47,7 @@ system:
     ph:
       value: 1
     type: aqueous
+    comment: The paper states that the chemicals and procedures were the same as in its ref. [2] (Pajkossy, Wandlowski, Kolb, J. Electroanal. Chem. 414 (1996) 209, https://doi.org/10.1016/0022-0728(96)04700-6) and gives no supplier, purity or water quality here.
   electrochemicalCell:
     cellDescription: The electrode was contacted with the electrolyte under potential control in the hanging meniscus configuration. The SCE reference electrode was placed in a separate compartment to prevent chloride contamination. A platinum wire in the main cell compartment was connected to the SCE through a capacitor for good high-frequency behavior.
 source:
