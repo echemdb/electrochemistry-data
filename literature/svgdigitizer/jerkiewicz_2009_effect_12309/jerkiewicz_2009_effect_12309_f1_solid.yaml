@@ -163,7 +163,7 @@ system:
       references:
         - https://doi.org/10.1039/f19787401373
         - https://doi.org/10.1021/ac60330a025
-    cellDescription: The Pt/Pt-black electrode was immersed in the reference electrode compartment of a two-compartment electrochemical cell.
+    cellDescription: The experiments were done in two identical two-compartment cells. H2 was bubbled through the reference electrode compartment, which held the Pt/Pt-black RHE. The working electrode was used in the hanging meniscus configuration.
     parts:
       - name: mercury thermometers
         type: thermometer
