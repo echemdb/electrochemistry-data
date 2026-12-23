@@ -49,9 +49,8 @@ system:
   electrodes:
     - name: WE
       function: working electrode
-      type: single crystal
+      type: polyoriented single crystal
       material: Pt
-      crystallographicOrientation: poly
       preparationProcedure:
         steps:
           - Flame annealed in a hydrogen-oxygen flame enriched in hydrogen (H2/O2 10:1) for ca. 1 min.
