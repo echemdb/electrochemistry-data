@@ -56,7 +56,9 @@ system:
           manufacturer: homemade
         preparationProcedure:
           steps:
-            - Washed several times with very hot water, purified by flash chromatography on activated alumina and dried under dynamic vacuum at 80 °C for 7 days.
+            - Washed several times with very hot water to remove water-soluble species.
+            - Purified by flash chromatography on activated alumina.
+            - Dried under dynamic vacuum at 80 °C for 7 days.
           references:
             - https://doi.org/10.1021/jp984145s
         type: solvent

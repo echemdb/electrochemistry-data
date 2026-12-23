@@ -50,6 +50,9 @@ system:
           purity:
             value: 99
             unit: pct
+        preparationProcedure:
+          steps:
+            - Vacuum-dried for several hours at 80 °C in a glovebox filled with ultra-pure Ar (99.999 %) before each measurement.
       - concentration:
           unit: ppm
           value: 3014

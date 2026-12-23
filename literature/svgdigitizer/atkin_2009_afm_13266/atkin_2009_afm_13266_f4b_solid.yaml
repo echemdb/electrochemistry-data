@@ -77,7 +77,8 @@ system:
             comment: Chloride below 10 ppm.
         preparationProcedure:
           steps:
-            - Vacuum dried at 120 °C.
+            - Dried under vacuum at 120 °C to a water content well below 1 ppm.
+            - Stored in closed bottles in a desiccator (Newcastle) and in an argon-filled glove box with water and oxygen contents below 2 ppm (OMNI-LAB from Vacuum-Atmospheres, Clausthal).
         type: solvent
     type: ionic liquid
   atmosphere:

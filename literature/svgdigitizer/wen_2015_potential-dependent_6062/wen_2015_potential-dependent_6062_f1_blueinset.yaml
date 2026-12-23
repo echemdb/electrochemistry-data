@@ -49,9 +49,10 @@ system:
             grade: highest available quality
         preparationProcedure:
           steps:
-            - Vacuum dried at 100°C for 12 h, water content 225 ppm.
+            - Dried under vacuum at 100 °C for 12 h to reduce the water content.
         type: solvent
     type: ionic liquid
+    comment: The water content was about 225 ppm (Karl Fischer analysis) after the Video-STM measurement.
   atmosphere:
     type: glovebox
     components:

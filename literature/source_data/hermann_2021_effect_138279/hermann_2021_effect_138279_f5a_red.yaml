@@ -24,6 +24,7 @@ system:
           totalOrganicCarbon:
             value: 3
             unit: ppb
+            comment: TOC stated as ≤3 ppb.
       - name: HNO3
         type: acid
         source:
