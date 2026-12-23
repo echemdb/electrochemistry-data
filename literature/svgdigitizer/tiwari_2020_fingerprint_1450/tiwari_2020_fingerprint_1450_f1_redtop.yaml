@@ -62,12 +62,19 @@ system:
       - name: Ar
         type: gas
   electrochemicalCell:
-    type: conventional PTFE cell
-    cellDescription: Conventional electrochemical PTFE cell used for the top-row measurements after brief air transfer.
+    type: conventional electrochemical cell
     parts:
       - name: cell body
         type: vessel
-        description: Conventional PTFE electrochemical cell body.
+        components:
+          - name: cell body
+            material: PTFE
+      - name: tubing
+        type: tubing
+        description: Used for the preparation and transfer of the electrolyte.
+        components:
+          - name: tubing
+            material: PFA
     references:
       - https://doi.org/10.1021/acsenergylett.9b01064
   electrodes:
