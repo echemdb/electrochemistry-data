@@ -90,6 +90,7 @@ system:
       steps:
         - All parts in contact with the electrolyte were cleaned in a 50:50 vol% mixture of H2SO4 and H2O2.
         - The parts were refluxed in pyrogen-free water prior to use.
+    comment: The paper does not say whether the voltammograms were recorded in a glovebox or in the Ar-filled STM cylinder.
 source:
   citationKey: borisenko_2006_situ_6250
   url: https://doi.org/10.1021/jp057337d

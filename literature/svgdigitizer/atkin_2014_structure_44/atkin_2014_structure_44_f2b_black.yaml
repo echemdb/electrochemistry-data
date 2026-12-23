@@ -112,6 +112,7 @@ system:
             material: Viton
           - name: coating
             material: Teflon
+    comment: The paper does not say in which of its cells the voltammograms were recorded.
 source:
   citationKey: atkin_2014_structure_44
   url: https://doi.org/10.1016/j.molliq.2013.08.006
