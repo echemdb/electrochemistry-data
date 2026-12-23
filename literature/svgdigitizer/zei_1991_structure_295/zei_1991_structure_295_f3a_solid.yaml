@@ -74,4 +74,10 @@ experimental:
   tags:
     - BCV
     - SHA
+figureDescription:
+  type: digitized
+  fields:
+  - name: E
+    reference: Ag/AgCl-sat
+    comment: The figure gives the potential vs. Ag/AgCl. The experimental section names the reference electrode Ag/AgCl/KCl (sat.).
 echemdbSchemaVersion: 0.12.0
