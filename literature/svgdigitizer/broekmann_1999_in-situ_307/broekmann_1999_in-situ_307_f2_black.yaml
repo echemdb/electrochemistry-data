@@ -23,7 +23,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q purification system.
+            - Purified with a Milli-Q system.
         purity:
           grade: high purity
           totalIonConductivity:
