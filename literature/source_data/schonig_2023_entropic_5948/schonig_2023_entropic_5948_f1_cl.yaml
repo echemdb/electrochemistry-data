@@ -69,7 +69,7 @@ system:
       - concentration:
           unit: mol / l
           value: 0.1
-        name: KBr
+        name: KCl
         source:
           supplier: Alfa Aesar
           purity:
@@ -105,8 +105,8 @@ source:
   citationKey: schonig_2023_entropic_5948
   url: https://doi.org/10.1039/D2CP04680F
   figure: '1'
-  curve: brown
-  originalFilename: schonig_2023_entropic_5948_f1_brown.csv
+  curve: cl
+  originalFilename: schonig_2023_entropic_5948_f1_green.csv
 figureDescription:
   type: raw
   measurementType: CV

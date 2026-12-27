@@ -3,7 +3,6 @@
 experimental:
   tags:
     - BCV
-    - SHA
   instrumentation:
     - name: PotentiostatIV
       type: potentiostat
@@ -69,14 +68,12 @@ system:
       - concentration:
           unit: mol / l
           value: 0.1
-        name: KI
+        name: H2SO4
         source:
-          supplier: Alfa Aesar
+          supplier: Merck
           purity:
-            value: 99.9
-            grade: metals basis
-            unit: pct
-        type: salt
+            grade: suprapur
+        type: acid
       - name: Ar
         type: gas
         chemicalIdentifiers:
@@ -107,8 +104,8 @@ source:
   citationKey: schonig_2023_entropic_5948
   url: https://doi.org/10.1039/D2CP04680F
   figure: '1'
-  curve: purple
-  originalFilename: schonig_2023_entropic_5948_f1_purple.csv
+  curve: so4
+  originalFilename: schonig_2023_entropic_5948_f1_orange.csv
 figureDescription:
   type: raw
   measurementType: CV

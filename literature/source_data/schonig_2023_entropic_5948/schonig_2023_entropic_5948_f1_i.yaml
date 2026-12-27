@@ -69,11 +69,13 @@ system:
       - concentration:
           unit: mol / l
           value: 0.1
-        name: KCl
+        name: KI
         source:
           supplier: Alfa Aesar
           purity:
-            grade: puratronic
+            value: 99.9
+            grade: metals basis
+            unit: pct
         type: salt
       - name: Ar
         type: gas
@@ -105,8 +107,8 @@ source:
   citationKey: schonig_2023_entropic_5948
   url: https://doi.org/10.1039/D2CP04680F
   figure: '1'
-  curve: green
-  originalFilename: schonig_2023_entropic_5948_f1_green.csv
+  curve: i
+  originalFilename: schonig_2023_entropic_5948_f1_purple.csv
 figureDescription:
   type: raw
   measurementType: CV
