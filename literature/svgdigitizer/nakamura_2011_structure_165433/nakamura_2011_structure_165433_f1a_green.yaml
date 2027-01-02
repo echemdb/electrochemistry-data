@@ -23,6 +23,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7758-02-3
+          inchi: InChI=1S/BrH.K/h1H;/q;+1/p-1
           smiles: '[K+].[Br-]'
         source:
           supplier: Aldrich
@@ -30,6 +31,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
       - concentration:
           unit: mol / l
@@ -38,7 +40,8 @@ system:
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
-          smiles: '[K+].[OH-]'
+          inchi: InChI=1S/K.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[K+]'
         source:
           supplier: Aldrich
     ph:

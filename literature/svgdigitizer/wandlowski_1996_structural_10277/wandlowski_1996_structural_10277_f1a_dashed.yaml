@@ -29,6 +29,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7601-89-0
+          inchi: InChI=1S/ClHO4.Na/c2-1(3,4)5;/h(H,2,3,4,5);/q;+1/p-1
           smiles: '[O-]Cl(=O)(=O)=O.[Na+]'
         source:
           supplier: Fluka
@@ -41,6 +42,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -49,6 +51,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7727-37-9
+          inchi: InChI=1S/N2/c1-2
           smiles: N#N
         source:
           purity:

@@ -30,8 +30,16 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - name: KOH
         type: base
+        chemicalIdentifiers:
+          cas: 1310-58-3
+          inchi: InChI=1S/K.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[K+]'
         concentration:
           value: 0.1
           unit: mol / l
@@ -42,6 +50,10 @@ system:
             unit: pct
       - name: N2
         type: gas
+        chemicalIdentifiers:
+          cas: 7727-37-9
+          inchi: InChI=1S/N2/c1-2
+          smiles: N#N
         proportion:
           value: 100
           unit: volume percent

@@ -12,6 +12,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -33,7 +34,8 @@ system:
             grade: Suprapur
         chemicalIdentifiers:
           cas: 7697-37-2
-          smiles: N(=O)(=O)O
+          inchi: InChI=1S/HNO3/c2-1(3)4/h(H,2,3,4)
+          smiles: '[N+](=O)(O)[O-]'
         concentration:
           value: 0.1
           unit: mol / l
@@ -46,7 +48,8 @@ system:
           comment: Given by the authors with the data, not stated in the publication.
         chemicalIdentifiers:
           cas: 64-18-6
-          smiles: OC=O
+          inchi: InChI=1S/CH2O2/c2-1-3/h1H,(H,2,3)
+          smiles: C(=O)O
         concentration:
           value: 0.1
           unit: mol / l

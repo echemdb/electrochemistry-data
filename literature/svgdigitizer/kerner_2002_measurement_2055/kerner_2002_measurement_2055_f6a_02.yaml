@@ -17,6 +17,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
+          inchi: InChI=1S/ClHO4.K/c2-1(3,4)5;/h(H,2,3,4,5);/q;+1/p-1
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
         source:
           purity:
@@ -25,6 +26,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
       - name: KI
         type: salt
@@ -33,6 +35,7 @@ system:
           unit: mmol / l
         chemicalIdentifiers:
           cas: 7681-11-0
+          inchi: InChI=1S/HI.K/h1H;/q;+1/p-1
           smiles: '[K+].[I-]'
         source:
           purity:
