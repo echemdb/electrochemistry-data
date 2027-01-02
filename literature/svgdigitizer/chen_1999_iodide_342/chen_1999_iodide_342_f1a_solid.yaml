@@ -92,6 +92,12 @@ system:
     ph:
       value: 11
     type: aqueous
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: Argon was passed over the top of the solution during the experiment.
 source:
   citationKey: chen_1999_iodide_342
   url: https://doi.org/10.1016/S0022-0728(98)00437-9

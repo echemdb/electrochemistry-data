@@ -76,6 +76,9 @@ system:
             value: 95
             unit: pct
             comment: Purity stated as >95 %.
+        preparationProcedure:
+          steps:
+            - Kept under an argon atmosphere during and after use.
         type: acid
     type: ionic liquid
     preparationProcedure:

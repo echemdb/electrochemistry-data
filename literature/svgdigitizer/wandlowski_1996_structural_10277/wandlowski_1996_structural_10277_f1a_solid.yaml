@@ -59,6 +59,12 @@ system:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
     cellDescription: Measured in Ulm with the hanging meniscus technique. Contact with the electrolyte was established under potential control.
+  atmosphere:
+    type: gas
+    components:
+      - name: N2
+        type: gas
+    description: Nitrogen was passed over the electrolyte during the electrochemical measurements.
 source:
   citationKey: wandlowski_1996_structural_10277
   url: https://doi.org/10.1021/jp9600064

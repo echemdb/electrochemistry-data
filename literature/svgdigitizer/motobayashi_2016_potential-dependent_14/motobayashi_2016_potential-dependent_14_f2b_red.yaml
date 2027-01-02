@@ -21,6 +21,8 @@ system:
         source:
           supplier: IoLiTec
         preparationProcedure:
+          steps:
+            - Exposed to water-saturated Ar gas for 40 min.
           references:
             - https://doi.org/10.1021/jz401645c
         type: solvent

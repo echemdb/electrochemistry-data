@@ -97,6 +97,12 @@ system:
         components:
           - name: cell body
             material: glass
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: After the electrolyte was purged, a flow of argon was introduced into the atmosphere above the electrolyte.
 source:
   citationKey: chen_2024_deconvolution_4958
   url: https://doi.org/10.1021/acs.jpclett.4c01056

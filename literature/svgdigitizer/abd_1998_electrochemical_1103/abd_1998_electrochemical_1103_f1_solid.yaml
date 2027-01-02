@@ -54,6 +54,7 @@ system:
           steps:
             - Doubly distilled.
     type: aqueous
+    comment: Each run was carried out in aerated stagnant solution.
   electrochemicalCell:
     parts:
       - name: bridge
