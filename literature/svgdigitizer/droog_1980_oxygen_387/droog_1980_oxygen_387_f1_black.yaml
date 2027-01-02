@@ -61,4 +61,4 @@ system:
           - Cleaned carefully after each process.
           - Electropolished at 0 °C in a solution of 2 parts methanol and 1 part HNO3 (65%) by the method of Kötz and Lewerenz.
       description: Embedded in acrylic resin (Technovite 4071). Only the top face was in contact with the solution.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

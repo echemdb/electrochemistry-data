@@ -142,4 +142,4 @@ experimental:
       type: thermostat
     - name: chiller
       type: thermostat
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

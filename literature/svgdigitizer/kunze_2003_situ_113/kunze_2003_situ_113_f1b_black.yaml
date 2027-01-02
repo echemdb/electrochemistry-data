@@ -56,4 +56,4 @@ system:
           - Scanned once from -0.25 to -1.30 V (SHE) to reduce the air-formed oxide.
   electrochemicalCell:
     type: classical electrochemical cell
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

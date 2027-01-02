@@ -43,4 +43,4 @@ system:
         supplier: R. Faure, Laboratoire d'Energétique Electrochimique, Grenoble
   electrochemicalCell:
     cellDescription: The Pt surface was brought in contact with the surface of the solution using the dipping technique.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

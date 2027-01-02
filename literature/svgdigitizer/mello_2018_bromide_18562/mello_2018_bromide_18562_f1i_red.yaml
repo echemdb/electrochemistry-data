@@ -126,4 +126,4 @@ experimental:
       type: data acquisition
       model: eDAQ ED401
       comment: Digital recorder.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

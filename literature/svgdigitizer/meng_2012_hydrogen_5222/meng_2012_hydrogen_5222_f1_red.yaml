@@ -119,4 +119,4 @@ experimental:
         unit: deg_C
       control:
         description: The cell was designed to work under thermostatic conditions.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

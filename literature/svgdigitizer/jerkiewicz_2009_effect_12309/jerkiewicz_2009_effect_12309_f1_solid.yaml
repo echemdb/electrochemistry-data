@@ -177,4 +177,4 @@ system:
             source:
               supplier: Fluke
               model: 80 TK
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

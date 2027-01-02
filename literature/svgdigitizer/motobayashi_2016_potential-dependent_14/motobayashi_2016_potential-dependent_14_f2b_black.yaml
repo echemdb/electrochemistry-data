@@ -60,4 +60,4 @@ curation:
 experimental:
   tags:
     - BCV
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

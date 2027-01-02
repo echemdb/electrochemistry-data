@@ -153,4 +153,4 @@ dataDescription:
       reference: MSE-sat
     - name: I
       unit: A
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1
