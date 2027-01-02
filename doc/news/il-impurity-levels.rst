@@ -4,6 +4,7 @@
 * Added the gas that the papers state over the electrolyte as `system.atmosphere`, and the handling of electrolytes and chemicals under inert gas as preparation steps or comments.
 * Added preparation details that the papers state and the YAMLs lacked: steps of growing and embedding single-crystal beads, immersion under potential control, the complete alternative UHV procedure and the humidification of ionic liquids.
 * Added the suppliers and purities of gases and chemicals used for the electrode preparation and the reference electrode, where the papers state them.
+* Added the instrument that measured the pH of the electrolyte to `ph.comment`, where the paper names it.
 
 **Changed:**
 

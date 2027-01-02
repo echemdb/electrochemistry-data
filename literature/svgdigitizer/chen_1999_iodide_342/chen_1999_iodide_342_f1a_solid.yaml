@@ -91,6 +91,7 @@ system:
           unit: volume percent
     ph:
       value: 11
+      comment: Measured with an Orion Research model EA 920 expandable ion analyzer.
     type: aqueous
   atmosphere:
     type: gas
