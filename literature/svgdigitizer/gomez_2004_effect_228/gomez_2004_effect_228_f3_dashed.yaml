@@ -59,7 +59,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q plus 185 system.
+            - Purified with a Millipore Milli-Q plus 185 system.
         purity:
           grade: ultrapure
       - name: HClO4
@@ -98,7 +98,10 @@ system:
           - Heated in a gas + air flame and cooled in a hydrogen + argon atmosphere before each voltammetric experiment.
           - Protected during transfer to the cell by a droplet of ultrapure water in equilibrium with the cooling atmosphere.
           - Contact with the electrolyte made at a controlled potential of 0.10 V.
-        comment: Preparation described in Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. 205 (1986) 267 (ref. 18, https://doi.org/10.1016/0022-0728(86)90237-8) and Clavilier, El Achi, Petit, Rodes, Zamakhchari, J. Electroanal. Chem. 295 (1990) 333 (ref. 19, https://doi.org/10.1016/0022-0728(90)85026-2).
+        references:
+          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - https://doi.org/10.1016/0022-0728(90)85026-2
+        comment: Preparation as in refs. 18 and 19.
   electrochemicalCell:
     type: two-compartment, all-Pyrex electrochemical cell
     parts:

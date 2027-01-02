@@ -58,7 +58,7 @@ system:
           smiles: O
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q plus 185 system.
+            - Purified with a Millipore Milli-Q plus 185 system.
         purity:
           grade: ultrapure
       - name: HClO4
@@ -94,7 +94,10 @@ system:
           - Cut.
           - Polished with diamond paste, finishing with 0.25 µm.
           - Annealed and cooled down in a hydrogen and argon reductive atmosphere before each experiment.
-        comment: The paper refers to its ref. 9 for the annealing and does not state how the electrode was heated. Preparation described in Clavilier, Armand, Sun, Petit, J. Electroanal. Chem. 205 (1986) 267 (ref. 8, https://doi.org/10.1016/0022-0728(86)90237-8) and Rodes, El Achi, Zamakhchari, Clavilier, J. Electroanal. Chem. 284 (1990) 245 (ref. 9, https://doi.org/10.1016/0022-0728(90)87077-w).
+        references:
+          - https://doi.org/10.1016/0022-0728(86)90237-8
+          - https://doi.org/10.1016/0022-0728(90)87077-w
+        comment: The paper refers to its ref. 9 for the annealing and does not state how the electrode was heated. Preparation as in refs. 8 and 9.
       shape:
         type: bead
   electrochemicalCell:

@@ -23,7 +23,10 @@ system:
           unit: mol / l
     ph:
       value: 4
-    comment: details see https://doi.org/10.1016/0022-0728(96)04700-6
+    preparationProcedure:
+      references:
+        - https://doi.org/10.1016/j.jelechem.2005.03.019
+    comment: The paper refers to the Experimental section of its ref. 5 for all details of the measurements.
   electrodes:
     - name: WE
       function: working electrode

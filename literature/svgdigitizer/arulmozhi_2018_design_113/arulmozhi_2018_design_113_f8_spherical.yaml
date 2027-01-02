@@ -61,8 +61,9 @@ system:
           - Cooled slowly (ca. 5 min) in the same atmosphere.
           - Covered with UHP water.
           - Transferred to the electrochemical cell protected by a droplet of UHP water.
-        comment: Preparation described in Arulmozhi, Jerkiewicz, Electrocatalysis 7 (2016) 507 (ref. 1, https://doi.org/10.1007/s12678-016-0331-0) and Arulmozhi, Jerkiewicz, Electrocatalysis 8 (2017) 399 (ref. 2, https://doi.org/10.1007/s12678-017-0385-7).
+        comment: Preparation as in refs. 1 and 2.
         references:
+          - https://doi.org/10.1007/s12678-016-0331-0
           - https://doi.org/10.1007/s12678-017-0385-7
       description: Spherical, polyoriented monocrystalline Pt electrode, measured as a whole sphere. Held in a quartz-tube electrode holder with Pt wire contacts.
       comment: Labelled "Pt(spherical)" in the figure and "Pt(poly)" in the caption.

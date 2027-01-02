@@ -12,7 +12,9 @@ source:
 experimental:
   tags:
     - BCV
-  comment: Experimental details described in Besocke, Surf. Sci. 181 (1987) 145 (ref. 11, https://doi.org/10.1016/0039-6028(87)90151-8) and Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
+  references:
+    - https://doi.org/10.1016/0039-6028(87)90151-8
+  comment: Experimental details as in ref. 11 and in Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
 system:
   type: electrochemical
   electrolyte:
@@ -22,7 +24,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Purified with a Milli-Q purification system.
+            - Purified with a Milli-Q system.
         purity:
           grade: high purity
           totalIonConductivity:
