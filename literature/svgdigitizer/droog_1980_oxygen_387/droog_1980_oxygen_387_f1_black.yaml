@@ -32,7 +32,6 @@ system:
         concentration:
           value: 1
           unit: mol / l
-    comment: measurements were performed in an argon atmosphere.
   electrodes:
     - name: RE
       function: reference electrode

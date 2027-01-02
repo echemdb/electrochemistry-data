@@ -65,6 +65,7 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+            comment: Printed as 60%.
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3

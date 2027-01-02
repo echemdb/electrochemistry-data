@@ -21,11 +21,6 @@ system:
         concentration:
           value: 0.01
           unit: mol / l
-      - name: N2
-        type: gas
-        source:
-          purity:
-            grade: 5N
     preparationProcedure:
       references:
         - https://doi.org/10.1016/0022-0728(96)04700-6

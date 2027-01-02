@@ -42,8 +42,6 @@ system:
           supplier: Gen-Apex
           purity:
             grade: ultrapure
-    ph:
-      value: 13
   electrodes:
     - name: WE
       function: working electrode

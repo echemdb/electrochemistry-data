@@ -10,7 +10,7 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-    comment: The electrolyte was at room temperature. The author states that solutions and chemicals of suprapure quality are standard in the lab.
+    comment: The author states that solutions and chemicals of suprapure quality are standard in the lab.
   electrodes:
     - name: WE
       function: working electrode

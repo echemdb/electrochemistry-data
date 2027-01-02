@@ -9,10 +9,6 @@ experimental:
       type: potentiostat
       model: CHI631A
       comment: Described as an electrochemical workstation.
-  operationParameters:
-    temperature:
-      unit: K
-      value: 298.15
 system:
   type: electrochemical
   electrodes:
@@ -43,11 +39,13 @@ system:
         steps:
           - Electrochemically polished and flame annealed prior to each experiment.
           - Quickly transferred into the glove box.
+        references:
+          - https://doi.org/10.1016/0022-0728(86)90237-8
       shape:
         type: bead
       source:
         manufacturer: homemade
-        comment: Bead oriented and polished to expose the (111) surface.
+        comment: Bead oriented and polished to expose the (111) surface. Made according to Clavilier's method.
   electrolyte:
     components:
       - name: EMIm-TFSI

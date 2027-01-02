@@ -118,8 +118,6 @@ system:
 source:
   citationKey: atkin_2014_structure_44
   url: https://doi.org/10.1016/j.molliq.2013.08.006
-  figure: 2a
-  curve: black
   techniques:
     - CV
     - EIS
