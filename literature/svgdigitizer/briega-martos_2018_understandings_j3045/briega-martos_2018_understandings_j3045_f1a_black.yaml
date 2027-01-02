@@ -27,7 +27,6 @@ system:
           - Cooled in Ar/H2 (3:1).
           - Protected by a drop of ultrapure water saturated with the same gas mixture.
           - Moved to the electrochemical cell without delay.
-          - Electrolyte contact made at 0.1 V under potential control.
       source:
         manufacturer: homemade
       shape:
@@ -80,7 +79,7 @@ system:
   electrochemicalCell:
     comment: Cell described in Korzeniewski, Climent, Feliu, in Electroanalytical Chemistry Vol. 24 (Eds. Bard, Zoski), CRC Press (2012) 75 (ref. 35).
     type: glass electrochemical cell
-    cellDescription: Three-electrode cell.
+    cellDescription: Three-electrode cell. The electrode was contacted with the electrolyte under potential control at 0.1 V.
     parts:
       - name: cell body
         type: vessel

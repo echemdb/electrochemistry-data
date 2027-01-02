@@ -24,7 +24,6 @@ system:
           - Chemically etched with NaCN + H2O2 solutions.
           - Hydrogen flame annealed under a gentle Ar stream.
           - Transferred with a drop of ultrapure water to the electrochemical cell.
-          - Immersed into the Ar-purged electrolyte under potential control at a potential below the pzc.
         references:
           - https://doi.org/10.1016/s0022-0728(98)00013-8
           - https://doi.org/10.1039/b110843n
@@ -81,7 +80,7 @@ system:
             material: Kel-F
       - name: Luggin capillary
         type: capillary
-    cellDescription: Hanging meniscus configuration. The cell was fitted with a Luggin capillary. The counter electrode was a Pt wire ring concentric to the working electrode.
+    cellDescription: Hanging meniscus configuration. The cell was fitted with a Luggin capillary. The counter electrode was a Pt wire ring concentric to the working electrode. The electrode was immersed into the Ar-purged electrolyte under potential control at a potential below the pzc.
     preparationProcedure:
       steps:
         - Cleaned with a 1:1 mixture of 25% NH3 and 30% H2O2.

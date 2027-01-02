@@ -17,7 +17,6 @@ system:
           - Annealed in a hydrogen or propane gas flame.
           - Cooled in nitrogen for about 1 min.
           - Immersed in water and transferred to the electrochemical cell with a protecting water droplet.
-          - Contacted with the electrolyte under potential control.
       source:
         supplier: MaTecK
       description: Platinum wire attached to the rear for mounting.
