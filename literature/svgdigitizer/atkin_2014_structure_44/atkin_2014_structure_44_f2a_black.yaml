@@ -89,6 +89,7 @@ system:
           supplier: MERCK
           purity:
             grade: highest available quality
+            comment: The liquid was custom-made. The purity protocol delivered by Merck showed that all detectable impurities were below 10 ppm. HF and oxide levels were below the detection limit of 10 ppm.
         preparationProcedure:
           steps:
             - Dried under vacuum (1e-3 mbar) at 100 °C to a water content well below 1 ppm.

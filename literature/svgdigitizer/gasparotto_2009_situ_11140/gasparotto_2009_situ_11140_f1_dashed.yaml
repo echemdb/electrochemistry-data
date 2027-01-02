@@ -64,6 +64,7 @@ system:
           supplier: IoLiTec
           purity:
             grade: highest available quality
+            comment: Chloride below 10 ppm. The liquid was made by a Li-free synthesis.
         preparationProcedure:
           steps:
             - Dried under vacuum at 120 °C to a water content well below 1 ppm.
