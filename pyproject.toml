@@ -93,6 +93,7 @@ verify-all = 'python -c "from echemdb_ecdata.digitize import verify_batch_conver
 # Two umbrella tasks run all relevant checks:
 #   validate-input     - YAML schema, filenames/identifiers, bib keys and DOIs, citation keys, cited DOIs, units, duplicate keys, schema version stamps, and label placement in SVGs (for input files in literature/).
 #                        It also moves tags labels of SVGs to their YAML (fix-svg-tags) and fails when an SVG label differs from the YAML list
+#                        or when experimental.tags differs from the tags derived from the electrolyte components (validate-tags)
 #   validate-generated - JSON schema and identifiers (for generated files in data/generated/)
 # To validate against a specific metadata-schema version use e.g. `--version 0.8.0` (a release tag) or `--version main` (a branch name).
 #
@@ -124,7 +125,7 @@ validate-duplicate-keys = 'python -c "from echemdb_ecdata.duplicates import vali
 # Label placement (svgdigitizer must take the end of each marker line away from its label as the axis point)
 validate-label-placement = 'python -c "from echemdb_ecdata.labels import validate_label_placement; raise SystemExit(1 if validate_label_placement() else 0)"'
 # Umbrella tasks (used in CI)
-validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-cited-dois", "validate-units", "validate-duplicate-keys", "validate-schema-version-stamps", "validate-label-placement", "fix-svg-tags", "validate-svg-tags"] }
+validate-input = { depends-on = ["validate-svgdigitizer-yaml", "validate-source-yaml", "validate-identifiers", "validate-bib-keys", "validate-bib-utf8", "validate-bib-dois", "validate-citation-keys", "validate-cited-dois", "validate-units", "validate-duplicate-keys", "validate-schema-version-stamps", "validate-label-placement", "fix-svg-tags", "validate-svg-tags", "validate-tags"] }
 validate-new-input = { args = [ { "arg" = "base_ref", "default" = "origin/main" } ], depends-on = ["validate-schema-version-stamps"], cmd = "python -c \"from echemdb_ecdata.validate import validate_new_input; validate_new_input('{{ base_ref }}')\"" }
 validate-generated = { depends-on = ["validate-svgdigitizer", "validate-raw", "validate-generated-identifiers"] }
 # Fix utilities
@@ -145,6 +146,8 @@ fix-svg-tags = 'python -c "from echemdb_ecdata.tags import move_svg_tags; raise 
 fix-svg-tags-dry-run = 'python -c "from echemdb_ecdata.tags import move_svg_tags; move_svg_tags(dry_run=True)"'
 # Fail on tags labels left in SVGs and on SVG curves without experimental.tags
 validate-svg-tags = 'python -c "from echemdb_ecdata.tags import validate_svg_tags; raise SystemExit(1 if validate_svg_tags() else 0)"'
+# Fail when experimental.tags of a YAML differs from the tags derived from its electrolyte components (echemdb_ecdata.tags.compare_tags)
+validate-tags = 'python -c "from echemdb_ecdata.tags import validate_tags; raise SystemExit(1 if validate_tags() else 0)"'
 # Move labels whose marker line svgdigitizer reads from the wrong end (see validate-label-placement)
 fix-label-placement = 'python -c "from echemdb_ecdata.labels import fix_label_placement; raise SystemExit(1 if fix_label_placement() else 0)"'
 fix-label-placement-dry-run = 'python -c "from echemdb_ecdata.labels import fix_label_placement; fix_label_placement(dry_run=True)"'

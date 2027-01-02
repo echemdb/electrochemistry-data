@@ -203,6 +203,8 @@ Unlike in that workflow, the BibTeX entry goes into the shared
    halide in the electrolyte, fluoride included), `UPD` (underpotential deposition, for
    a metal salt in the electrolyte), `COOR`, `FAOR`, `MOR`, `HER`, `OER` and `ORR`.
    `pixi run -e dev validate-input` moves a `tags:` label left in an SVG to the YAML.
+   It also fails when `BCV`, `SHA`, `UPD`, `COOR`, `FAOR` or `MOR` do not match the
+   electrolyte components (`pixi run -e dev validate-tags` prints the tags it proposes).
 4. **Check that the data converts:**
 
    ```sh
