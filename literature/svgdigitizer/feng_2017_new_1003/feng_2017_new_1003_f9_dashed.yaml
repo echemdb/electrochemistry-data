@@ -99,4 +99,4 @@ figureDescription:
   - name: E
     reference: RHE
     comment: The potential axis of Figure 9 reads V vs. SHE. The caption gives the conditions of Figure 8 (V vs. RHE), the reference electrode is an RHE and the hydrogen peaks lie at the potentials of Figure 8, so the label is read as a misprint and the potentials are given vs. RHE.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

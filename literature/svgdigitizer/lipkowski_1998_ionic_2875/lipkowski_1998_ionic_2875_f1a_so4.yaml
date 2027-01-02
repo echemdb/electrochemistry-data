@@ -55,4 +55,4 @@ experimental:
     - https://doi.org/10.1016/0022-0728(93)03008-d
     - https://doi.org/10.1016/0022-0728(95)03989-t
   comment: Experimental details as in refs. 5 and 6.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

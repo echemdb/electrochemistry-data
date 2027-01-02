@@ -98,4 +98,4 @@ system:
         components:
           - name: cell body
             material: glass
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

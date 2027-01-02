@@ -70,4 +70,4 @@ system:
           - https://doi.org/10.1016/0022-0728(86)90237-8
           - https://doi.org/10.1016/0301-0104(90)80014-O
         comment: Preparation as in Clavilier, Faure, Guinet, Durand, J. Electroanal. Chem. 107 (1980) 211, as printed (ref. 1), and in refs. 3, 12 and 13.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

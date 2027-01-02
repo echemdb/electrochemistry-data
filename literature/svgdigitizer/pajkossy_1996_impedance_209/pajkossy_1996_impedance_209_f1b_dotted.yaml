@@ -107,4 +107,4 @@ experimental:
     - name: homemade potentiostat
       type: potentiostat
       manufacturer: homemade
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -100,4 +100,4 @@ experimental:
           value: 0.5
           unit: ml / s
   comment: Experimental details described in Kopatzki, thesis, LMU Muenchen (1994) (ref. 37).
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

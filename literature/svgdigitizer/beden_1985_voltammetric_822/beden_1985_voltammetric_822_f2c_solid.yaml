@@ -81,4 +81,4 @@ system:
           - Transferred rapidly to the electrochemical cell, protected by a water droplet.
           - Contacted under potential control close to 0 V vs. RHE to minimize oxide formation.
       description: Oriented plane perpendicular to the cylinder axis.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

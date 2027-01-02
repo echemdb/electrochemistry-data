@@ -94,4 +94,4 @@ experimental:
       unit: K
       comment: Room temperature, no value given in the paper.
   comment: Experimental details described in Kopatzki, thesis, LMU Muenchen (1994) (ref. 37).
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1
