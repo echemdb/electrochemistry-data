@@ -46,6 +46,8 @@ system:
       source:
         supplier: Mateck
       preparationProcedure:
+        steps:
+          - Immersed into the electrolyte under potential control at 0.05 V vs. RHE.
         references:
           - https://doi.org/10.1039/c3cp51998h
           - https://doi.org/10.1021/la1042475
