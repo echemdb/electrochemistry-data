@@ -174,6 +174,10 @@ pixi run -e dev validate-cited-dois
 # and drop the first without a warning, e.g. after a merge conflict kept both sides)
 pixi run -e dev validate-duplicate-keys
 
+# Water purification systems are spelled Milli-Q (the product) and Millipore (the company) only;
+# the printed spelling may go into a comment sentence "Written MilliQ in the paper."
+pixi run -e dev validate-water-systems
+
 # Every input YAML must end with echemdbSchemaVersion == SCHEMA_VERSION
 pixi run -e dev validate-schema-version-stamps
 
