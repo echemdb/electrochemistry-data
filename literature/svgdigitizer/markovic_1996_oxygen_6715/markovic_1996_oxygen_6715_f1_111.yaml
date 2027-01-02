@@ -41,7 +41,7 @@ system:
           - Immersed into the electrolyte under potential control at 0.2 V.
         references:
           - https://doi.org/10.1021/j100011a001
-        comment: Preparation described in Markovic, Gasteiger, Ross, J. Phys. Chem. 99 (1995) 3411 (ref. 4, https://doi.org/10.1021/j100011a001) and Markovic, Hanson, McDougal, Yeager, J. Electroanal. Chem. 241 (1986) 309 (ref. 12).
+        comment: Preparation as in ref. 4 and in Markovic, Hanson, McDougal, Yeager, J. Electroanal. Chem. 241 (1986) 309 (ref. 12).
       shape:
         type: cylinder
   electrochemicalCell:
@@ -59,4 +59,4 @@ experimental:
           value: 1600
           unit: 1 / min
   comment: Experimental details described in Pine Instrument Co. (ref. 13).
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -13,7 +13,9 @@ experimental:
   tags:
     - BCV
     - SHA
-  comment: Experimental details described in Besocke, Surf. Sci. 181 (1987) 145 (ref. 11, https://doi.org/10.1016/0039-6028(87)90151-8) and Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
+  references:
+    - https://doi.org/10.1016/0039-6028(87)90151-8
+  comment: Experimental details as in ref. 11 and in Michely, PhD thesis, Forschungszentrum Juelich (1991) (ref. 12).
 system:
   type: electrochemical
   electrolyte:
@@ -67,4 +69,4 @@ system:
   electrochemicalCell:
     comment: Cell described in Wilms, Kruft, Bermes, Wandelt, Rev. Sci. Instr., submitted (ref. 13).
     cellDescription: Cell of a home-built electrochemical scanning tunneling microscope based on a modified Besocke type.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

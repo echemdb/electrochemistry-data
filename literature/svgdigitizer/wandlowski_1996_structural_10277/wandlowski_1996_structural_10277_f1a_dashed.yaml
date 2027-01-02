@@ -90,4 +90,4 @@ experimental:
       comment: The uncertainty is from the experimental section, which gives (20 ± 1) °C for most of the experiments. The caption states 20 °C for the NaBr curve of the same panel.
   references:
     - https://doi.org/10.1016/0013-4686(76)85072-4
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -86,4 +86,4 @@ system:
         references:
           - https://doi.org/10.1021/jp952818q
       comment: The paper describes two Pt wires as reference and counter electrode of the STM cell. It does not say whether the voltammograms were recorded in that cell, so both electrodes are left out.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

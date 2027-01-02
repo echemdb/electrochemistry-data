@@ -185,6 +185,11 @@ pixi run -e dev validate-schema-version-stamps
 # label (it measures the distance to the baseline of the label, svgdigitizer#287)
 pixi run -e dev validate-label-placement
 
+# experimental.tags of every input YAML must match the tags derived from its
+# electrolyte components (echemdb_ecdata.tags.compare_tags); prints the proposal
+# and the evidence for each curve that differs
+pixi run -e dev validate-tags
+
 # Use specific schema version (default: echemdb_ecdata.validate.SCHEMA_VERSION)
 # The version is a metadata-schema release tag (e.g. 0.8.0) or branch name (e.g. main)
 pixi run -e dev validate-input --version 0.8.0
@@ -318,12 +323,13 @@ Tag inference rules used for SVG curation:
 - Add `UPD` (not `Cu UPD`) when the electrolyte contains a salt of a metal deposited at underpotential (e.g., `CuSO4*5H2O`).
 - Add reactant tags based on component names: `FAOR` (formic acid/formate), `COOR` (CO), `MOR` (methanol).
 - `echemdb_ecdata.tags` implements these rules (`expected_tags`, `compare_tags`).
+- `pixi run -e dev validate-tags` (part of `validate-input`, so CI) fails when `experimental.tags` of a YAML (svgdigitizer or source data) misses a rule tag or has one the electrolyte does not justify. It prints the proposed tags and the evidence. Context tags (`HER`, `OER`, `ORR`, ...) are never reported.
 - Keep reaction-focused tags (e.g., `HER`, `OER`, `ORR`) only when explicitly justified by the entry context.
 
 Practical reproducible workflow (no tables in repo docs):
 - Read the electrolyte component names of each YAML and compare `experimental.tags` with `echemdb_ecdata.tags.compare_tags`.
 - Edit `experimental.tags` in the YAML (list, one tag per item), never an SVG label.
-- Run `pixi run -e dev validate-input` after bulk edits (it includes the tag checks).
+- Run `pixi run -e dev validate-input` after bulk edits (it includes the tag checks, `validate-tags` among them).
 
 ## News Files (Changelog Fragments)
 

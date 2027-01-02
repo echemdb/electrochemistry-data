@@ -44,7 +44,10 @@ system:
       source:
         manufacturer: homemade
       type: Ag/Ag+
-      comment: Reference electrode described in Huber, Roling, Electrochim. Acta 56 (2011) 6569 (ref. 56, https://doi.org/10.1016/j.electacta.2011.02.055). Named "custom-built micro-reference electrode based on Ag | AgTFSI | [EMIm]TFSI" in the paper.
+      preparationProcedure:
+        references:
+          - https://doi.org/10.1016/j.electacta.2011.02.055
+      comment: Reference electrode as in ref. 56. Named "custom-built micro-reference electrode based on Ag | AgTFSI | [EMIm]TFSI" in the paper.
       description: Its potential was checked after the EIS part of each experiment. For this, ferrocene (10 mmol L-1 solution in the IL) was added in a small portion and a CV recorded.
     - name: WE
       function: working electrode
@@ -119,4 +122,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-24
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

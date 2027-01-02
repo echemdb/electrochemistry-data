@@ -160,6 +160,10 @@ co-authors, given and family names swapped). The task reports leftover markup,
 spaced Miller indices such as `Pt (111)`, and DOIs for which doi.org returned
 another DOI of the same work (the requested one is kept). Works without a DOI
 are not added; mention them in a `comment` instead.
+Put DOI URLs into `references`, never into a `comment`. The comment of the same
+object keeps only the context, with the reference numbers of the paper, for example
+`Preparation as in refs. 4 and 14.` A work without a DOI keeps its full citation
+in the comment.
 
 `pixi run -e dev validate-cited-dois` (part of `validate-input`) checks that every
 cited DOI is in the bibliography, that no DOI appears twice, that no entry cites
@@ -203,6 +207,8 @@ Unlike in that workflow, the BibTeX entry goes into the shared
    halide in the electrolyte, fluoride included), `UPD` (underpotential deposition, for
    a metal salt in the electrolyte), `COOR`, `FAOR`, `MOR`, `HER`, `OER` and `ORR`.
    `pixi run -e dev validate-input` moves a `tags:` label left in an SVG to the YAML.
+   It also fails when `BCV`, `SHA`, `UPD`, `COOR`, `FAOR` or `MOR` do not match the
+   electrolyte components (`pixi run -e dev validate-tags` prints the tags it proposes).
 4. **Check that the data converts:**
 
    ```sh

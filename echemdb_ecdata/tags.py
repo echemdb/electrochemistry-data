@@ -409,7 +409,8 @@ def move_tags(svg_text, yaml_text):
     EXAMPLES::
 
         >>> svg = '<svg><text><tspan>tags: BCV, SHA</tspan></text></svg>'
-        >>> status, svg_text, yaml_text = move_tags(svg, "experimental:\n  operationParameters: {}\n")
+        >>> text = "experimental:\n  operationParameters: {}\n"
+        >>> status, svg_text, yaml_text = move_tags(svg, text)
         >>> status, svg_text
         ('moved', '<svg></svg>')
         >>> print(yaml_text)
@@ -503,3 +504,62 @@ def validate_svg_tags(literature_dir="literature/svgdigitizer"):
                     print(f"{yaml_file}: no experimental.tags")
     print(f"{problems} tag problems.")
     return problems
+
+
+def _components(data):
+    r"""
+    The names of the electrolyte components of a parsed YAML.
+
+    EXAMPLES::
+
+        >>> components = [{"name": "H2O"}, {"name": "KBr"}]
+        >>> _components({"system": {"electrolyte": {"components": components}}})
+        ['H2O', 'KBr']
+        >>> _components({"system": {}})
+        []
+
+    """
+    electrolyte = ((data or {}).get("system") or {}).get("electrolyte") or {}
+    return [str(c.get("name", "")) for c in electrolyte.get("components") or []]
+
+
+def validate_tags(literature_dir="literature"):
+    r"""
+    Compare ``experimental.tags`` of every YAML below ``literature_dir`` (SVG curves
+    and source data) with the tags derived from its electrolyte components
+    (:func:`compare_tags`). Prints each curve whose tags differ, with the proposed
+    tags and the evidence, and returns the files that differ.
+
+    EXAMPLES::
+
+        >>> import os, tempfile
+        >>> with tempfile.TemporaryDirectory() as tmp:  # doctest: +ELLIPSIS
+        ...     for name, tags, salt in [("ok", "[BCV, SHA]", "KBr"), ("bad", "[BCV]", "KCl")]:
+        ...         os.makedirs(os.path.join(tmp, name))
+        ...         with open(os.path.join(tmp, name, f"{name}.yaml"), "w") as f:
+        ...             _ = f.write(f"experimental:\n  tags: {tags}\nsystem:\n  electrolyte:\n"
+        ...                         f"    components:\n    - name: H2O\n    - name: {salt}\n")
+        ...     differs = validate_tags(tmp)
+        TAGS DIFFER: ...bad.yaml has BCV, the rules propose BCV, SHA (KCl is a halide (SHA)).
+        Validation of tags: checked 2 files, 1 differ.
+        >>> len(differs)
+        1
+
+    """
+    yaml_files = sorted(glob.glob(f"{literature_dir}/**/*.yaml", recursive=True))
+    differs = []
+    for yaml_file in yaml_files:
+        with open(yaml_file, encoding="utf-8") as f:
+            data = yaml.safe_load(f) or {}
+        tags = [str(t) for t in (data.get("experimental") or {}).get("tags") or []]
+        status, proposed, evidence = compare_tags(tags, _components(data))
+        if status == "differs":
+            differs.append(yaml_file)
+            print(
+                f"TAGS DIFFER: {yaml_file} has {', '.join(tags) or 'no tags'}, the rules "
+                f"propose {', '.join(proposed)} ({evidence})."
+            )
+    print(
+        f"Validation of tags: checked {len(yaml_files)} files, {len(differs)} differ."
+    )
+    return differs
