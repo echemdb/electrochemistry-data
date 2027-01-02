@@ -16,8 +16,16 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - name: NaF
         type: salt
+        chemicalIdentifiers:
+          cas: 7681-49-4
+          inchi: InChI=1S/FH.Na/h1H;/q;+1/p-1
+          smiles: '[F-].[Na+]'
         concentration:
           value: 0.01
           unit: mol / l

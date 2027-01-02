@@ -43,7 +43,8 @@ system:
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3
-          smiles: Cl(=O)(=O)(=O)O
+          inchi: InChI=1S/ClHO4/c2-1(3,4)5/h(H,2,3,4,5)
+          smiles: OCl(=O)(=O)=O
         source:
           supplier: Merck
           purity:
@@ -52,6 +53,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         purity:
           grade: ultrapure
@@ -68,6 +70,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
+          inchi: InChI=1S/ClHO4.K/c2-1(3,4)5;/h(H,2,3,4,5);/q;+1/p-1
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
         source:
           supplier: Merck
@@ -78,6 +81,10 @@ system:
           value: 0.078
         name: NaF
         type: salt
+        chemicalIdentifiers:
+          cas: 7681-49-4
+          inchi: InChI=1S/FH.Na/h1H;/q;+1/p-1
+          smiles: '[F-].[Na+]'
         source:
           supplier: Merck
           purity:
@@ -91,6 +98,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7758-02-3
+          inchi: InChI=1S/BrH.K/h1H;/q;+1/p-1
           smiles: '[K+].[Br-]'
         source:
           supplier: Merck
@@ -102,6 +110,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         source:
           supplier: Air Liquide

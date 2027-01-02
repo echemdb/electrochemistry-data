@@ -39,7 +39,8 @@ system:
         type: base
         chemicalIdentifiers:
           cas: 1310-73-2
-          smiles: '[Na+].[OH-]'
+          inchi: InChI=1S/Na.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[Na+]'
         source:
           supplier: Sigma-Aldrich
           purity:
@@ -48,6 +49,10 @@ system:
             unit: pct
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with an Elga PureLab Ultra system.
@@ -60,6 +65,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
+          inchi: InChI=1S/ClHO4.K/c2-1(3,4)5;/h(H,2,3,4,5);/q;+1/p-1
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
         source:
           supplier: Merck
@@ -73,6 +79,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7758-02-3
+          inchi: InChI=1S/BrH.K/h1H;/q;+1/p-1
           smiles: '[K+].[Br-]'
         source:
           supplier: Merck

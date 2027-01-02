@@ -66,6 +66,10 @@ system:
             unit: MOhm cm
             comment: The SI prints 18.2 Ωcm, a misprint for MΩ cm.
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - concentration:
           unit: mol / l
           value: 0.1
@@ -75,10 +79,15 @@ system:
           purity:
             grade: puratronic
         type: salt
+        chemicalIdentifiers:
+          cas: 7758-02-3
+          inchi: InChI=1S/BrH.K/h1H;/q;+1/p-1
+          smiles: '[K+].[Br-]'
       - name: Ar
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         proportion:
           value: 100

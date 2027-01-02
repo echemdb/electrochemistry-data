@@ -37,6 +37,10 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with an Elga PureLab Ultra system.
@@ -49,6 +53,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7558-79-4
+          inchi: InChI=1S/2Na.H3O4P/c;;1-5(2,3)4/h;;(H3,1,2,3,4)/q2*+1;/p-2
           smiles: OP(=O)([O-])[O-].[Na+].[Na+]
         source:
           supplier: Fluka Analytical
@@ -58,6 +63,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7558-80-7
+          inchi: InChI=1S/Na.H3O4P/c;1-5(2,3)4/h;(H3,1,2,3,4)/q+1;/p-1
           smiles: OP(=O)(O)[O-].[Na+]
         source:
           supplier: Fluka Analytical

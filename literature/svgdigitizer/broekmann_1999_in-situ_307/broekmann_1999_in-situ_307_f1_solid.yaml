@@ -22,6 +22,10 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
@@ -33,6 +37,10 @@ system:
             comment: Resistivity stated as >18 MΩ cm.
       - name: H2SO4
         type: acid
+        chemicalIdentifiers:
+          cas: 7664-93-9
+          inchi: InChI=1S/H2O4S/c1-5(2,3)4/h(H2,1,2,3,4)
+          smiles: OS(=O)(=O)O
         concentration:
           value: 5
           unit: mmol / l
@@ -43,6 +51,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         preparationProcedure:
           steps:

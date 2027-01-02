@@ -21,6 +21,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -34,7 +35,8 @@ system:
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3
-          smiles: Cl(=O)(=O)(=O)O
+          inchi: InChI=1S/ClHO4/c2-1(3,4)5/h(H,2,3,4,5)
+          smiles: OCl(=O)(=O)=O
         concentration:
           value: 0.1
           unit: mol / l
@@ -44,6 +46,10 @@ system:
             grade: Suprapur
       - name: Ar
         type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          inchi: InChI=1S/Ar
+          smiles: '[Ar]'
         proportion:
           value: 100
           unit: volume percent

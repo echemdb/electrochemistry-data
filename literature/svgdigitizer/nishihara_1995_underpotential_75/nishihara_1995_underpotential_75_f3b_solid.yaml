@@ -22,10 +22,15 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - name: H2SO4
         type: acid
         chemicalIdentifiers:
           cas: 7664-93-9
+          inchi: InChI=1S/H2O4S/c1-5(2,3)4/h(H2,1,2,3,4)
           smiles: OS(=O)(=O)O
         concentration:
           value: 0.5
@@ -34,6 +39,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7758-99-8
+          inchi: InChI=1S/Cu.H2O4S.5H2O/c;1-5(2,3)4;;;;;/h;(H2,1,2,3,4);5*1H2/q+2;;;;;;/p-2
           smiles: O.O.O.O.O.[O-]S(=O)(=O)[O-].[Cu+2]
         concentration:
           value: 0.2

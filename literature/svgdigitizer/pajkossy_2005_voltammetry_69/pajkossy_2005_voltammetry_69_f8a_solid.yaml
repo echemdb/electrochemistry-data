@@ -16,8 +16,16 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - name: HCl
         type: acid
+        chemicalIdentifiers:
+          cas: 7647-01-0
+          inchi: InChI=1S/ClH/h1H
+          smiles: Cl
         concentration:
           value: 0.1
           unit: mol / l

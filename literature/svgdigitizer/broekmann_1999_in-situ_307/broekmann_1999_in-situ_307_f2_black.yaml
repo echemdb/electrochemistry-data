@@ -23,6 +23,10 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
@@ -34,6 +38,10 @@ system:
             comment: Resistivity stated as >18 MΩ cm.
       - name: HCl
         type: acid
+        chemicalIdentifiers:
+          cas: 7647-01-0
+          inchi: InChI=1S/ClH/h1H
+          smiles: Cl
         concentration:
           value: 10
           unit: mmol / l
@@ -44,6 +52,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         preparationProcedure:
           steps:

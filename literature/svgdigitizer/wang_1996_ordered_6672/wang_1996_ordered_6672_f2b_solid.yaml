@@ -29,12 +29,20 @@ system:
           value: 0.01
         name: CsI
         type: salt
+        chemicalIdentifiers:
+          cas: 7789-17-5
+          inchi: InChI=1S/Cs.HI/h;1H/q+1;/p-1
+          smiles: '[I-].[Cs+]'
         source:
           supplier: Aldrich
           purity:
             grade: high purity
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with a Millipore Milli-Q system.
@@ -42,6 +50,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7727-37-9
+          inchi: InChI=1S/N2/c1-2
           smiles: N#N
         source:
           purity:

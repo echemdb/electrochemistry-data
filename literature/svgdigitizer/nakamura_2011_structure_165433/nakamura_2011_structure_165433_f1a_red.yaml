@@ -21,15 +21,27 @@ system:
           value: 0.1
         name: CsBr
         type: salt
+        chemicalIdentifiers:
+          cas: 7787-69-1
+          inchi: InChI=1S/BrH.Cs/h1H;/q;+1/p-1
+          smiles: '[Br-].[Cs+]'
         source:
           supplier: Aldrich
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - concentration:
           unit: mol / l
           value: 0.05
         name: CsOH
         type: base
+        chemicalIdentifiers:
+          cas: 21351-79-1
+          inchi: InChI=1S/Cs.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[Cs+]'
         source:
           supplier: Aldrich
     ph:

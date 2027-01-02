@@ -38,6 +38,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7778-74-7
+          inchi: InChI=1S/ClHO4.K/c2-1(3,4)5;/h(H,2,3,4,5);/q;+1/p-1
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
       # purification: Purified by calcination, recrystallization, and drying.
         preparationProcedure:
@@ -49,7 +50,8 @@ system:
         type: base
         chemicalIdentifiers:
           cas: 1310-58-3
-          smiles: '[K+].[OH-]'
+          inchi: InChI=1S/K.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[K+]'
         source:
           supplier: Merck
           purity:
@@ -58,6 +60,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -80,11 +83,13 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7681-11-0
+          inchi: InChI=1S/HI.K/h1H;/q;+1/p-1
           smiles: '[K+].[I-]'
       - name: Ar
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         proportion:
           value: 100

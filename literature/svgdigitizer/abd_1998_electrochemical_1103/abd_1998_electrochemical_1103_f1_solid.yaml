@@ -41,7 +41,8 @@ system:
         type: base
         chemicalIdentifiers:
           cas: 1310-73-2
-          smiles: '[Na+].[OH-]'
+          inchi: InChI=1S/Na.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[Na+]'
         source:
           purity:
             grade: analytical grade
@@ -49,6 +50,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
