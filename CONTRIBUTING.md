@@ -160,6 +160,10 @@ co-authors, given and family names swapped). The task reports leftover markup,
 spaced Miller indices such as `Pt (111)`, and DOIs for which doi.org returned
 another DOI of the same work (the requested one is kept). Works without a DOI
 are not added; mention them in a `comment` instead.
+Put DOI URLs into `references`, never into a `comment`. The comment of the same
+object keeps only the context, with the reference numbers of the paper, for example
+`Preparation as in refs. 4 and 14.` A work without a DOI keeps its full citation
+in the comment.
 
 `pixi run -e dev validate-cited-dois` (part of `validate-input`) checks that every
 cited DOI is in the bibliography, that no DOI appears twice, that no entry cites
