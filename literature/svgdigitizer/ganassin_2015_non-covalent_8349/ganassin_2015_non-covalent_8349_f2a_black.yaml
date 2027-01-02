@@ -47,8 +47,9 @@ system:
         supplier: Mateck
       preparationProcedure:
         references:
-          - https://doi.org/10.1039/C3CP51998H
-        comment: Preparation described in Bondarenko et al., Langmuir 27 (2011) 2058 (ref. 32, https://doi.org/10.1021/la1042475).
+          - https://doi.org/10.1039/c3cp51998h
+          - https://doi.org/10.1021/la1042475
+        comment: Preparation as in refs. 30 and 32.
       shape:
         diameter:
           value: 5
@@ -65,7 +66,10 @@ system:
       source:
         supplier: GoodFellow
   electrochemicalCell:
-    comment: Cell described in Tymoczko, Schuhmann, Bandarenka, Phys. Chem. Chem. Phys. 15 (2013) 12998 (ref. 30, https://doi.org/10.1039/c3cp51998h) and Bondarenko, Stephens, Chorkendorff, Electrochem. Commun. 23 (2012) 33 (ref. 31, https://doi.org/10.1016/j.elecom.2012.06.030).
+    references:
+      - https://doi.org/10.1039/c3cp51998h
+      - https://doi.org/10.1016/j.elecom.2012.06.030
+    comment: Cell as in refs. 30 and 31.
 
     cellDescription: The Pt(111) electrodes were characterized in the hanging meniscus configuration.
     preparationProcedure:

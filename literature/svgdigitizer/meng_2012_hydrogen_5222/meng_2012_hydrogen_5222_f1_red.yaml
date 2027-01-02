@@ -84,7 +84,10 @@ system:
       references:
         - https://doi.org/10.1021/je800678e
   electrochemicalCell:
-    comment: Cell described in Schroder et al. (Schroder, Wadhawan, Compton, Marken, Suarez, Consorti, de Souza, Dupont), New J. Chem. 24 (2000) 1009 (ref. 25, https://doi.org/10.1039/b007172m) and Evans et al. (Evans, Klymenko, Price, Davies, Hardacre, Compton), ChemPhysChem 6 (2005) 526 (ref. 26, https://doi.org/10.1002/cphc.200400549).
+    references:
+      - https://doi.org/10.1039/b007172m
+      - https://doi.org/10.1002/cphc.200400549
+    comment: Cell as in refs. 25 and 26.
     cellDescription: Previously reported cell specially designed to work under ultra-high vacuum or with a constant flow of gas. 20 µL or 40 µL of ionic liquid were placed under vacuum in the cell for about 120 min before each experiment.
   atmosphere:
     type: vacuum
