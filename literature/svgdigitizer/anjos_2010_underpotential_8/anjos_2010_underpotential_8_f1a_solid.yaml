@@ -85,5 +85,8 @@ system:
 experimental:
   tags:
     - BCV
-  comment: Experimental details described in Vericat et al., J. Solid State Electrochem. 8 (2004) 794 (ref. 51, https://doi.org/10.1007/s10008-004-0547-4) and Duong et al., J. Phys. Chem. C 111 (2007) 13460 (ref. 52, https://doi.org/10.1021/jp072586i).
+  references:
+    - https://doi.org/10.1007/s10008-004-0547-4
+    - https://doi.org/10.1021/jp072586i
+  comment: Experimental details as in refs. 51 and 52.
 echemdbSchemaVersion: 0.12.1
