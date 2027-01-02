@@ -31,7 +31,7 @@ system:
         type: solvent
         preparationProcedure:
           steps:
-            - Purified with a Millipore MilliQ gradient A10 system.
+            - Purified with a Millipore Milli-Q gradient A10 system.
         purity:
           grade: ultrapure
           totalIonConductivity:
@@ -88,5 +88,5 @@ system:
     type: three-electrode cell
     preparationProcedure:
       steps:
-        - The cell and glassware were boiled in ultra clean water (Millipore MilliQ gradient A10 system, 18.2 MΩ cm) before each experiment.
+        - The cell and glassware were boiled in ultra clean water (Millipore Milli-Q gradient A10 system, 18.2 MΩ cm) before each experiment.
 echemdbSchemaVersion: 0.12.1
