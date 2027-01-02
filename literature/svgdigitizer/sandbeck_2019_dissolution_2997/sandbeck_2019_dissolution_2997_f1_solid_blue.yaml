@@ -98,4 +98,10 @@ system:
         components:
           - name: cell body
             material: glass
-echemdbSchemaVersion: 0.12.0
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: After the electrolyte was purged, the atmosphere was continually purged with Ar.
+echemdbSchemaVersion: 0.12.1

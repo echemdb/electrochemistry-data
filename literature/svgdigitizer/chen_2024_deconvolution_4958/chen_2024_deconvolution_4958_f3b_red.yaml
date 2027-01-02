@@ -66,6 +66,7 @@ system:
           supplier: Merck
           purity:
             grade: Suprapur
+            comment: Printed as 60%.
         type: acid
         chemicalIdentifiers:
           cas: 7601-90-3
@@ -97,6 +98,12 @@ system:
         components:
           - name: cell body
             material: glass
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: After the electrolyte was purged, a flow of argon was introduced into the atmosphere above the electrolyte.
 source:
   citationKey: chen_2024_deconvolution_4958
   url: https://doi.org/10.1021/acs.jpclett.4c01056
@@ -110,4 +117,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-25
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -67,6 +67,7 @@ system:
           purity:
             value: 99.5
             unit: pct
+            comment: H2O below 500 ppm.
         preparationProcedure:
           steps:
             - Dried in vacuum at 60–80 °C.
@@ -117,4 +118,4 @@ figureDescription:
   - name: E
     reference: Ag/AgCl-3.4M
     comment: The figure gives the potential vs. Ag/AgCl. The experimental section names the reference electrode a leakless Ag/AgCl-3.4 M KCl electrode.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

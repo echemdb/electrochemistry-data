@@ -49,7 +49,7 @@ system:
         steps:
           - Heated to white heat for 1-5 min in a hydrogen flame or a small Bunsen burner.
           - Put into a flask with flowing cooling gas while still glowing orange-yellow.
-          - Cooling gas H2 + N2 (H2 added to the N2 stream).
+          - Cooled in a stream of N2 (99.999%, Linde) to which H2 (99.999%, Linde) was added.
           - Cooling time about 1 min (4 mm crystals).
           - Moved to the electrochemical cell under a drop of Milli-Q water (18.2 MOhm cm, 3 ppb TOC).
           - Immersed at a potential between -0.2 and 0.6 V vs. SCE.
@@ -66,4 +66,4 @@ curation:
 experimental:
   tags:
     - BCV
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

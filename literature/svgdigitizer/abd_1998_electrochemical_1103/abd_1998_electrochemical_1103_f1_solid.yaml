@@ -54,6 +54,7 @@ system:
           steps:
             - Doubly distilled.
     type: aqueous
+    comment: The measurement was carried out in aerated stagnant solution.
   electrochemicalCell:
     parts:
       - name: bridge
@@ -92,4 +93,4 @@ experimental:
     - name: Omnigraphic Series 2000
       type: X-Y recorder
       model: Omnigraphic Series 2000
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

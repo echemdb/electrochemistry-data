@@ -36,7 +36,7 @@ system:
           - Annealed at 1000 K for 1 hour.
           - Sputtered with Ar+ ions at 1000 K for 1 hour.
           - Annealed at 1000 K for 10 minutes.
-        comment: The paper describes a second UHV preparation procedure (ii) with 3 to 5 cycles of Ar+ ion sputtering of 5 to 10 monolayers and heating to 1000 K for 300 s.
+        comment: The paper describes a second UHV preparation procedure (ii) with 3 to 5 cycles of Ar+ ion sputtering of 5 to 10 monolayers at 4×10⁻⁵ mbar Ar and 2 keV, each followed by heating to 1000 K for 300 s. The first cycle is sputtered while the crystal is at room temperature. The following cycles are sputtered while the crystal is still cooling down from 1000 K to around 800 K.
       shape:
         diameter:
           unit: mm
@@ -173,4 +173,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2022-01-21
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -127,4 +127,4 @@ experimental:
     - name: EG&G PARC waveform generator
       type: waveform generator
       manufacturer: EG&G PARC
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

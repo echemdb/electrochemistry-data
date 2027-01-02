@@ -68,6 +68,12 @@ system:
           - name: glass frit
             material: glass
     cellDescription: The cell contained about 2 mL of solution. A fine glass frit connected the reference electrode solution to the main body of the cell.
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: Solutions were maintained under Ar.
 source:
   citationKey: bonhote_1996_hydrophobic_1168
   url: https://doi.org/10.1021/ic951325x
@@ -91,4 +97,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

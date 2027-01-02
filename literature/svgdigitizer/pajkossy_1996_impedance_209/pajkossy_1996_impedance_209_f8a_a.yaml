@@ -16,7 +16,6 @@ system:
         steps:
           - Annealed in a Bunsen burner flame before each experiment.
           - Cooled shortly in air and quenched in Milli-Q water.
-          - Contact with the electrolyte established under potential control at -0.60 V (neutral solutions) or -0.20 V (acidic solutions) vs. SCE.
       shape:
         diameter:
           unit: mm
@@ -73,7 +72,7 @@ system:
           unit: volume percent
     type: aqueous
   electrochemicalCell:
-    cellDescription: Contact of the crystal with the electrolyte was established under potential control by the hanging meniscus technique. The cell had several compartments with rather high resistances between them. Platinum wires serving as auxiliary a.c. electrodes were placed in the main compartment.
+    cellDescription: Contact of the crystal with the electrolyte was established under potential control at -0.60 V (neutral solutions) or -0.20 V (acidic solutions) vs. SCE by the hanging meniscus technique. The cell had several compartments with rather high resistances between them. Platinum wires serving as auxiliary a.c. electrodes were placed in the main compartment. They were connected to the counter and reference electrodes through capacitors of 1 and 20 µF, respectively.
 source:
   citationKey: pajkossy_1996_impedance_209
   url: https://doi.org/10.1016/0022-0728(96)04700-6
@@ -105,4 +104,4 @@ experimental:
     - name: homemade potentiostat
       type: potentiostat
       manufacturer: homemade
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

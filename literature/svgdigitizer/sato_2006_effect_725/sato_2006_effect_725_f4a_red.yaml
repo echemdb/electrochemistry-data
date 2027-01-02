@@ -16,7 +16,6 @@ system:
         concentration:
           value: 1.0
           unit: mol / l
-    comment: The electrolyte was at room temperature.
   electrodes:
     - name: WE
       function: working electrode
@@ -70,4 +69,4 @@ experimental:
       type: potentiostat
       manufacturer: HOKUTO
       model: HAB-151
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

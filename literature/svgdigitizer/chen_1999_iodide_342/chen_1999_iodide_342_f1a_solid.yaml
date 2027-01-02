@@ -91,7 +91,14 @@ system:
           unit: volume percent
     ph:
       value: 11
+      comment: Measured with an Orion Research model EA 920 expandable ion analyzer.
     type: aqueous
+  atmosphere:
+    type: gas
+    components:
+      - name: Ar
+        type: gas
+    description: Argon was passed over the top of the solution during the experiment.
 source:
   citationKey: chen_1999_iodide_342
   url: https://doi.org/10.1016/S0022-0728(98)00437-9
@@ -126,4 +133,4 @@ experimental:
       manufacturer: RC Electronics
       model: IS-160
       comment: Plug-in acquisition board.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

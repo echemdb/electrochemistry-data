@@ -63,7 +63,7 @@ system:
       source:
         manufacturer: homemade
         comment: Spherical single crystal prepared by melting a wire, oriented by an optical method using its (111) facets, cut and polished.
-      description: Final orientation within three minutes of the nominal one. Embedded in epoxy resin in two stages.
+      description: Final orientation within three minutes of the nominal one. Embedded in epoxy resin in two stages. In the first application part of the crystal stayed uncovered by the resin, which allowed the optical control of its position until the resin was hard. The final application of the resin ensured the flatness of the crystal surface up to its edge during the polishing.
       shape:
         diameter:
           value: 1.8
@@ -71,4 +71,4 @@ system:
         type: bead
   electrochemicalCell:
     cellDescription: The electrode surface was put in capillary contact with the surface of the electrolyte solution at a controlled potential.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

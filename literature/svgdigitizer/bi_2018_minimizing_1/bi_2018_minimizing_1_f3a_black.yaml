@@ -52,6 +52,7 @@ system:
         preparationProcedure:
           steps:
             - Vacuum-dried for several hours at 80 °C in a glovebox filled with ultra-pure Ar (99.999 %) before each measurement.
+          comment: To increase the water concentration, more water was added to 1000 µL of the ionic liquid and stirred. The paper does not say for which water contents of the figure this was done.
       - concentration:
           unit: ppm
           value: 1260
@@ -76,4 +77,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2025-08-23
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

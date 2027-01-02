@@ -71,9 +71,9 @@ system:
       - https://doi.org/10.1016/j.elecom.2012.06.030
     comment: Cell as in refs. 30 and 31.
 
-    cellDescription: The Pt(111) electrodes were characterized in the hanging meniscus configuration.
+    cellDescription: The Pt(111) electrodes were characterized in the hanging meniscus configuration. They were immersed into the electrolyte under potential control at 0.05 V vs. RHE.
     preparationProcedure:
       steps:
         - All glassware was cleaned with 0.01 M HF solution.
         - Rinsed multiple times with ultrapure water.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -141,4 +141,4 @@ experimental:
       manufacturer: RC Electronics
       model: IS-16
       comment: Plug-in acquisition board.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

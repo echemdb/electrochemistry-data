@@ -71,7 +71,7 @@ system:
         steps:
           - Annealed for 15 min by inductive heating in argon before each experiment.
           - Cooled slowly to room temperature in a stream of argon.
-          - Transferred to the cell and immersed under potential control at 0.400 V vs. RHE.
+          - Transferred to the cell.
       description: Single crystal bead, typical bead diameters 2 to 3 mm. Polished to a hemispherical shape.
       shape:
         type: bead
@@ -88,4 +88,4 @@ system:
         components:
           - name: cell body
             material: glass
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -80,6 +80,7 @@ system:
           supplier: Merck
           purity:
             grade: high purity
+            comment: Water at most 100 ppm and halides at most 100 ppm.
     type: ionic liquid
   electrochemicalCell:
     references:
@@ -116,4 +117,4 @@ curation:
       name: Albert Engstfeld
       orcid: https://orcid.org/0000-0002-9686-3948
       date: 2024-02-29
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

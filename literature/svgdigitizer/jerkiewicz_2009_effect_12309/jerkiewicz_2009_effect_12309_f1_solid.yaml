@@ -107,6 +107,7 @@ system:
         proportion:
           value: 100
           unit: volume percent
+        comment: The Ar was presaturated with water vapor and passed through the working electrode compartment.
   electrodes:
     - name: RE
       function: reference electrode
@@ -181,4 +182,4 @@ system:
             source:
               supplier: Fluke
               model: 80 TK
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1
