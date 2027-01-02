@@ -49,8 +49,8 @@ system:
           steps:
             - Purified with a Millipore system.
       - concentration:
-          unit: mmol / l
-          value: 1
+          unit: mol / l
+          value: 0.001
         name: KCl
         type: salt
         chemicalIdentifiers:

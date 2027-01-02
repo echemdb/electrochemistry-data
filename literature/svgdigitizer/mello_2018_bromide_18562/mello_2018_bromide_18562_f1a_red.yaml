@@ -58,6 +58,11 @@ system:
         chemicalIdentifiers:
           cas: 7778-74-7
           smiles: '[O-]Cl(=O)(=O)=O.[K+]'
+        source:
+          supplier: Merck
+          purity:
+            grade: EMSURE ACS for analysis
+            comment: Printed as 99.5%−100.5% after the grade.
       - concentration:
           unit: mol / l
           value: 0.01

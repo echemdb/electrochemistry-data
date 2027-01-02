@@ -38,6 +38,9 @@ system:
         type: salt
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          smiles: O
     type: aqueous
     preparationProcedure:
       references:
