@@ -13,7 +13,6 @@ system:
           - Flame annealed before each experiment.
           - Cooled in air for a short period and quenched in Milli-Q water.
           - Transferred into the electrochemical cell with a protecting droplet of water adhering to the polished surface.
-          - Contacted with the electrolyte under potential control at -0.800 V vs. SCE.
       shape:
         diameter:
           value: 4
@@ -58,7 +57,13 @@ system:
   electrochemicalCell:
     references:
       - https://doi.org/10.1103/physrevb.46.10321
-    cellDescription: Measured in Ulm with the hanging meniscus technique. Contact with the electrolyte was established under potential control.
+    cellDescription: Measured in Ulm with the hanging meniscus technique. Contact with the electrolyte was established under potential control at -0.800 V vs. SCE.
+  atmosphere:
+    type: gas
+    components:
+      - name: N2
+        type: gas
+    description: Nitrogen was passed over the electrolyte during the electrochemical measurements.
 source:
   citationKey: wandlowski_1996_structural_10277
   url: https://doi.org/10.1021/jp9600064

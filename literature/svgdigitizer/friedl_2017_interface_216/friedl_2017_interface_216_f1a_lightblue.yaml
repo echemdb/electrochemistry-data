@@ -63,6 +63,10 @@ system:
         name: H2O
         type: solute
     type: ionic liquid
+    preparationProcedure:
+      steps:
+        - Handled in an argon-purged glovebox.
+        - Water was added outside of the glovebox.
   electrochemicalCell:
     cellDescription: The Au(111) working electrode and the polycrystalline Au counter electrode were placed on opposite faces of the cell.
     type: symmetric electrochemical cell

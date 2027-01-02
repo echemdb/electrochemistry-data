@@ -31,7 +31,7 @@ system:
           unit: mol / l
     ph:
       value: 14
-    comment: Measurement was done with a hanging meniscus configuration.
+    comment: Measurement was done with a hanging meniscus configuration. The solutions were kept free from oxygen during the X-ray and electrochemical measurements.
   electrodes:
     - name: WE
       function: working electrode

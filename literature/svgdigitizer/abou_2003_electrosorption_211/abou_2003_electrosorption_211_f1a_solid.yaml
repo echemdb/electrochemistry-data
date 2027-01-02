@@ -24,7 +24,6 @@ system:
           - Annealed for about 30 s in a hydrogen flame.
           - Cooled under flowing argon.
           - Moved to the electrochemical cell without delay.
-          - Immersed under potential control near the potential of zero charge (-0.900 V vs. SCE).
       shape:
         diameter:
           value: 4
@@ -61,7 +60,7 @@ system:
       - https://doi.org/10.1016/s0022-0728(00)00380-6
       - https://doi.org/10.1016/0022-0728(96)04700-6
     comment: Cell as in refs. 5 and 19.
-    cellDescription: Measured in the hanging meniscus configuration. The reference electrode sat in a side compartment.
+    cellDescription: Measured in the hanging meniscus configuration. The reference electrode sat in a side compartment. The electrode was immersed under potential control near the potential of zero charge (-0.900 V vs. SCE).
 source:
   citationKey: abou_2003_electrosorption_211
   techniques:

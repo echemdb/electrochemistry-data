@@ -79,6 +79,7 @@ system:
           - Oriented surface polished with fine alumina down to 0.05 µm.
           - Rinsed thoroughly with ultrapure water.
           - Transferred rapidly to the electrochemical cell, protected by a water droplet.
-          - Contacted under potential control close to 0 V vs. RHE to minimize oxide formation.
       description: Oriented plane perpendicular to the cylinder axis.
+  electrochemicalCell:
+    cellDescription: The electrode was contacted with the electrolyte under potential control close to 0 V vs. RHE to minimize oxide formation.
 echemdbSchemaVersion: 0.12.1

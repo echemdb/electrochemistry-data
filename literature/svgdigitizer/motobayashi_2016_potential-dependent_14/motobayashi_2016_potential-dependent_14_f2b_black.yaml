@@ -26,8 +26,9 @@ system:
         type: solvent
       - concentration:
           unit: ppm
-          value: '< 1'
+          value: 1
         name: H2O
+        comment: Below 1 ppm.
         type: solute
     type: ionic liquid
   electrochemicalCell:

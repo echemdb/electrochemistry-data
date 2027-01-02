@@ -10,7 +10,7 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-    comment: The electrolyte was at room temperature. The author states that solutions and chemicals of suprapure quality are standard in the lab.
+    comment: The author states that solutions and chemicals of suprapure quality are standard in the lab.
   electrodes:
     - name: WE
       function: working electrode
@@ -20,11 +20,7 @@ system:
         manufacturer: MaTecK
         comment: The curators know that MaTecK made this crystal, which the publication does not state.
       preparationProcedure:
-        comment: For Au single crystals, the paper recommends heating to red heat for 2 to 3 minutes in a hydrogen flame or the blue flame of a Bunsen burner. The crystal then cools to below 100 °C in an inert gas stream or in air above Milli-Q water, and a Milli-Q water drop covers the surface.
-        steps:
-          - Flame annealed in the blue flame of a Bunsen burner or in a hydrogen flame for 2-3 minutes at red heat, moving the crystal repeatedly through the flame.
-          - Cooled in a stream of inert gas or in air just above the surface of Milli-Q water, below 100 °C before contact with water (no quenching).
-          - Protected by a drop of Milli-Q water and dipped into the electrolyte after about 10 minutes waiting time.
+        comment: For Au single crystals, the paper recommends annealing for 2 to 3 minutes at red heat in the blue flame of a Bunsen burner or in a hydrogen flame, moving the crystal repeatedly through the flame. The crystal is cooled in a stream of inert gas or in air just above the surface of Milli-Q water to below 100 °C before it is brought in contact with water, so that any quenching is avoided. A drop of Milli-Q water is then attached to the surface, or the electrode is immersed directly into the electrolyte under potential control. The author prefers dipping the crystal protected by the water drop after a waiting time of about 10 minutes, because the dewetting of the walls of the crystal can take a lot of time in the direct immersion. The booklet does not say how the crystals of this figure were prepared. For Au(110) the paper advises not to anneal the electrode at high temperatures, because Au(110) undergoes an order-disorder phase transition at about 700 K and well-ordered surfaces are only obtained if 700 K are not exceeded.
       type: single crystal
   electrochemicalCell:
     type: conventional electrochemical glass cell

@@ -43,7 +43,7 @@ system:
       crystallographicOrientation: '110'
       source:
         manufacturer: homemade
-        comment: The bead was grown by melting the end of a 1 mm Pt wire (5 N, Johnson Matthey, etched in aqua regia) in a hydrogen-oxygen flame, and the plane surface was cut from it.
+        comment: The bead was grown by melting the end of a 1 mm Pt wire (5 N, Johnson Matthey, etched in aqua regia) in a hydrogen-oxygen flame blown in the vertical direction, which increased the size of the single crystal to the detriment of its sphericity. The direction of cutting was roughly determined after etching the bead in aqua regia, which revealed its single-crystal structure. After a second wire was fused to the bead opposite to the plane of cutting, the first wire was cut as short as possible. The bead was partially melted and the drop was slowly recrystallized from the unmelted part of the bead to keep the orientation of the single crystal constant. The plane surface was then cut from the bead.
       preparationProcedure:
         steps:
           - Bead cut parallel to the (110) plane, polished and annealed in a hydrogen-oxygen flame near 1100 °C for about ten minutes.

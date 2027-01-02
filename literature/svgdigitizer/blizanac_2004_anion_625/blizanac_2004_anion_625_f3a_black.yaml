@@ -17,12 +17,25 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-    comment: The electrolyte was at room temperature. Chemicals stated for the electrochemical measurements (RRDE).
+      - name: Ar
+        type: gas
+        chemicalIdentifiers:
+          cas: 7440-37-1
+          smiles: '[Ar]'
+        source:
+          supplier: Bay Gas
+          purity:
+            grade: Research Purity
+        proportion:
+          value: 100
+          unit: volume percent
+    comment: Chemicals stated for the electrochemical measurements (RRDE).
   electrodes:
     - name: RE
       function: reference electrode
       type: Hg/Hg2Cl2-sat
       comment: Named "saturated calomel electrode (SCE)" in the paper.
+      description: Separated by a closed electrolyte bridge from the working electrode compartment to avoid chloride contamination.
     - name: WE
       function: working electrode
       material: Au
@@ -32,14 +45,13 @@ system:
           - Flame annealed in a propane flame.
           - Cooled in an Ar atmosphere.
           - Mounted in the RRDE setup.
-          - Immersed into the Ar-purged electrolyte under potentiostatic control at about 0.1 V vs. SCE.
       geometricElectrolyteContactArea:
         value: 0.283
         unit: cm2
       type: single crystal
       description: Miscut < 0.1 deg.
   electrochemicalCell:
-    type: X-ray electrochemical cell
+    cellDescription: The electrode was immersed into the Ar-purged electrolyte under potentiostatic control at about 0.1 V vs. SCE.
 source:
   citationKey: blizanac_2004_anion_625
   url: https://doi.org/10.1021/jp036483l
@@ -59,4 +71,9 @@ experimental:
     - https://doi.org/10.1103/physrevlett.77.4922
     - https://doi.org/10.1016/s0039-6028(99)01127-9
   comment: Experimental details as in refs. 11 to 14.
+  operationParameters:
+    temperature:
+      value: 298
+      unit: K
+      comment: Given as ≈298 K.
 echemdbSchemaVersion: 0.12.1

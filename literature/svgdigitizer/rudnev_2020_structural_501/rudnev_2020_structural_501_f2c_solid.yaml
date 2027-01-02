@@ -67,6 +67,7 @@ system:
           purity:
             value: 99.5
             unit: pct
+            comment: H2O below 500 ppm.
         preparationProcedure:
           steps:
             - Dried in vacuum at 60–80 °C.
