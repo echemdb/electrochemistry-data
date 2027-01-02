@@ -78,4 +78,4 @@ system:
         description: Holds the cantilever in the fluid space.
     cellDescription: The space surrounded by the working electrode, the cantilever mount and the O-ring was filled with the electrolyte. The cell has a fluid inlet and a fluid outlet.
     comment: The paper describes only an EC-AFM cell. It does not say whether the voltammograms were recorded in it.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

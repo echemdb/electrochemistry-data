@@ -70,4 +70,4 @@ experimental:
       type: potentiostat
       manufacturer: HOKUTO
       model: HAB-151
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

@@ -151,4 +151,4 @@ experimental:
       type: waveform generator
       manufacturer: EG&G
       model: PARC 175
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

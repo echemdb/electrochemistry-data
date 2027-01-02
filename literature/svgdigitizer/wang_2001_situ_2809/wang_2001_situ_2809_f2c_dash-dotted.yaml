@@ -58,4 +58,4 @@ system:
   electrochemicalCell:
     type: hanging meniscus cell
     cellDescription: Measured in the hanging meniscus configuration.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1

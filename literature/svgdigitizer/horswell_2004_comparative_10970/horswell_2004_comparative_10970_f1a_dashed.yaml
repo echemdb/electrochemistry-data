@@ -112,4 +112,4 @@ experimental:
       type: potentiostat
       manufacturer: homemade
       comment: Built in-house by E-LAB, Fritz Haber Institut. A computer recorded the CV.
-echemdbSchemaVersion: 0.12.0
+echemdbSchemaVersion: 0.12.1
