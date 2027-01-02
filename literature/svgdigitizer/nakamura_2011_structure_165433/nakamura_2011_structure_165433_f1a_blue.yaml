@@ -21,15 +21,27 @@ system:
           value: 0.1
         name: LiBr
         type: salt
+        chemicalIdentifiers:
+          cas: 7550-35-8
+          inchi: InChI=1S/BrH.Li/h1H;/q;+1/p-1
+          smiles: '[Li+].[Br-]'
         source:
           supplier: Aldrich
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
       - concentration:
           unit: mol / l
           value: 0.05
         name: LiOH
         type: base
+        chemicalIdentifiers:
+          cas: 1310-65-2
+          inchi: InChI=1S/Li.H2O/h;1H2/q+1;/p-1
+          smiles: '[Li+].[OH-]'
         source:
           supplier: Aldrich
     ph:

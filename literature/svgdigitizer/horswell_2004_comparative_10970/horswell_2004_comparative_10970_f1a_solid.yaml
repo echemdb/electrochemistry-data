@@ -37,6 +37,10 @@ system:
           value: 0.09
         name: NaF
         type: salt
+        chemicalIdentifiers:
+          cas: 7681-49-4
+          inchi: InChI=1S/FH.Na/h1H;/q;+1/p-1
+          smiles: '[F-].[Na+]'
         source:
           supplier: Merck
           purity:
@@ -45,6 +49,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -56,7 +61,8 @@ system:
         type: base
         chemicalIdentifiers:
           cas: 1310-73-2
-          smiles: '[Na+].[OH-]'
+          inchi: InChI=1S/Na.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[Na+]'
         source:
           supplier: Merck
           purity:
@@ -65,6 +71,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7440-37-1
+          inchi: InChI=1S/Ar
           smiles: '[Ar]'
         proportion:
           value: 100

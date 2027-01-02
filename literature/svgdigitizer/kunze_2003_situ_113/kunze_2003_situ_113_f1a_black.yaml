@@ -19,6 +19,10 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with a Millipore system.
@@ -30,6 +34,10 @@ system:
             comment: Resistivity stated as >18 MΩ cm.
       - name: NaOH
         type: base
+        chemicalIdentifiers:
+          cas: 1310-73-2
+          inchi: InChI=1S/Na.H2O/h;1H2/q+1;/p-1
+          smiles: '[OH-].[Na+]'
         concentration:
           value: 0.1
           unit: mol / l

@@ -17,11 +17,13 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7647-15-6
+          inchi: InChI=1S/BrH.Na/h1H;/q;+1/p-1
           smiles: '[Na+].[Br-]'
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
     type: aqueous
   electrochemicalCell:

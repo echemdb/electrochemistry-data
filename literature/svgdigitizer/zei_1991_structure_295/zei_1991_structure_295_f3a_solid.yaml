@@ -27,6 +27,7 @@ system:
         type: salt
         chemicalIdentifiers:
           cas: 7647-14-5
+          inchi: InChI=1S/ClH.Na/h1H;/q;+1/p-1
           smiles: '[Na+].[Cl-]'
         source:
           supplier: Merck
@@ -36,6 +37,7 @@ system:
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
         preparationProcedure:
           steps:
@@ -45,6 +47,7 @@ system:
         type: gas
         chemicalIdentifiers:
           cas: 7727-37-9
+          inchi: InChI=1S/N2/c1-2
           smiles: N#N
         proportion:
           value: 100

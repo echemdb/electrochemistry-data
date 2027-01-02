@@ -35,10 +35,15 @@ system:
           value: 0.1
         name: NaF
         type: salt
+        chemicalIdentifiers:
+          cas: 7681-49-4
+          inchi: InChI=1S/FH.Na/h1H;/q;+1/p-1
+          smiles: '[F-].[Na+]'
       - name: H2O
         type: solvent
         chemicalIdentifiers:
           cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
           smiles: O
     type: aqueous
     preparationProcedure:

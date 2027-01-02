@@ -5,6 +5,10 @@ system:
     components:
       - name: H2O
         type: solvent
+        chemicalIdentifiers:
+          cas: 7732-18-5
+          inchi: InChI=1S/H2O/h1H2
+          smiles: O
         preparationProcedure:
           steps:
             - Purified with a Milli-Q system.
@@ -18,6 +22,10 @@ system:
             unit: ppb
       - name: H3PO4
         type: acid
+        chemicalIdentifiers:
+          cas: 7664-38-2
+          inchi: InChI=1S/H3O4P/c1-5(2,3)4/h(H3,1,2,3,4)
+          smiles: OP(=O)(O)O
         source:
           supplier: Merck
           purity:
