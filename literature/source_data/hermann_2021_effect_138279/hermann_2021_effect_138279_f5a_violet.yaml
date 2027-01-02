@@ -39,7 +39,7 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-      - name: glycolic acid
+      - name: HOCH2COOH
         type: acid
         source:
           supplier: Sigma-Aldrich

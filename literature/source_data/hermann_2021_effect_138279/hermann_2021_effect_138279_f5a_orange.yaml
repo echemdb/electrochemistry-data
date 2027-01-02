@@ -56,7 +56,7 @@ system:
         concentration:
           value: 0.1
           unit: mol / l
-      - name: acetic acid
+      - name: CH3COOH
         type: acid
         source:
           supplier: Merck
