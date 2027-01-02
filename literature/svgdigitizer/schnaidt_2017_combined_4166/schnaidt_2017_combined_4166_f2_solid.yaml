@@ -72,7 +72,7 @@ system:
       - name: H2O
         preparationProcedure:
           steps:
-            - Purified with a Millipore Milli-Q system.
+            - Purified with a Milli-Q system.
         purity:
           grade: ultrapure
           totalIonConductivity:
